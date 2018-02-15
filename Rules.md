@@ -1,0 +1,2 @@
+The content should be written in english. If references are used they should include a citation. It is expected
+to have at least 6 different sections. The same grade will be shared by all team members.
