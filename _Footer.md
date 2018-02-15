@@ -1,1 +1,0 @@
-![](http://www.culturaneogeo.com/reviews/andro%20dunos/title.jpg)
