@@ -20,12 +20,12 @@ _Space Invaders arcade_
 
 ### Similar games
 As mentione before the Genre was very popular at the time. Some similar games were
-* **Asteroids** :
+* **Asteroids** 
     * Released on 1979
 
 ![Arcade Asteroids](https://upload.wikimedia.org/wikipedia/en/8/81/Asteroids-arcadegame.jpg)
 
-* **Space Invaders
+* **Space Invaders**
     * Released on 1978
 
 ![Space Invaders image](http://www.retrokroker.com/wp-content/uploads/2016/04/space-invaders-arcade-retrokroker.jpg)
