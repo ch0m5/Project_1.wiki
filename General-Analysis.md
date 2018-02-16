@@ -1,20 +1,68 @@
 ### Genre
-Andro Dunos is a shoot'em up
-> Shoot 'em up (also known as shmup or STG[1][2]) is a subgenre of the shooter genre of video games. In a shoot 'em up, the player character moves forward automatically, often in a flying vehicle such as a spacecraft or aircraft, shooting large numbers of enemies while dodging obstacles. There is no consensus as to which design elements compose a shoot 'em up. Some restrict the definition to games featuring spacecraft and certain types of character movement; others allow a broader definition including characters on foot and a variety of perspectives. Shoot 'em ups call for fast reactions and for the player to memorize levels and enemy attack patterns. "Bullet hell" games feature overwhelming numbers of enemy projectiles.
+Andro Dunos is a shoot'em up. The player controls a spaceship, that moves automatically throght a level, firering different types of proyectiles each one with a different properties like damage and angle of fire. The player needs to dodge enemies  while firing big amounts of enemy spacecraft. the game requires the player to play carious continous times to memorice enemy firing and appearing paterns and the movement of the camera throgh the level
 
-> The genre's origins can be traced back to Spacewar!, one of the earliest computer games, developed in 1962 and eventually released in amusement arcades in the early 1970s. Later in the 1970s, games such as Space Invaders and Asteroids popularized the genre. Shoot 'em ups were popular throughout the 1980s and early 1990s. In the mid-1990s, shoot 'em ups became a niche genre based on design conventions established in the 1980s, and increasingly catered to specialist enthusiasts, particularly in Japan.
+![Andro Dunos](http://www.obsolete-tears.com/photos/mvs-andro-dunos-jeu.jpg)
 
-Contents
-side scrolling shoot them up
+_Andro Dunos_
+
+the origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. it was eventually released on arcades in the 70s.
+
+![Spacewars!](http://4.bp.blogspot.com/-KbiY-78DWZw/TyEwp8mplLI/AAAAAAAAAHM/NHsCIPS1G7I/s1600/dec_spacewar.full.jpg)
+
+_Spacewars!_
+
+later on, games like  Space Invaders (1978) and Asteroids (1979) became viral popularicing the genre. by the 80s and the 90s this genre became popular encoraging developers to create a huge variety of  shoot'em up games, specially in japan.
+
+![Space Invaders](http://www.retrokroker.com/wp-content/uploads/2016/04/Space-invaders-1024x768.jpg)
+
+_Space Invaders arcade_
 
 
 ### Similar games
-* Salamander
-* Gradius
-* R-Type
-* Last resort
-* XMultiply
-* Tengai
+As mentione before the Genre was very popular at the time. Some similar games were
+* **Asteroids** :
+    * Released on 1979
+
+![Arcade Asteroids](https://upload.wikimedia.org/wikipedia/en/8/81/Asteroids-arcadegame.jpg)
+
+* **Space Invaders
+    * Released on 1978
+
+![Space Invaders image](http://www.retrokroker.com/wp-content/uploads/2016/04/space-invaders-arcade-retrokroker.jpg)
+
+* **Salamander**
+    * Released on 1986
+
+![Salamander](https://blog-imgs-88-origin.fc2.com/p/r/a/prays/salamander_1_01.png)
+
+* **Gradius**
+    * Released on 1985
+
+![Gradious](http://www.defunctgames.com/pic/review-gradiusnes-big-1.jpg)
+
+
+* **R-Type**
+    * Released on 1987
+
+![R-Type](http://cdn-static.denofgeek.com/sites/denofgeek/files/styles/main_wide/public/2017/12/rtype-main.jpg?itok=UOGziYUB)
+
+
+* **Last resort**
+    * Released on 1992
+
+![Last Resort](http://www.texturemonkey.com/HCG/blog/LastResort_%2814%29.png)
+
+
+* **X-Multiply**
+    * Released on 1989
+
+![X-Multiply](http://www.theisozone.com/images/screens/playstation-43150-31334417703.png)
+
+
+* **Tengai**
+    * Released on 1996
+
+![Tengai ](https://lh3.googleusercontent.com/-SNFwAmKs3EiAvAEwyg9HdoTkXADxjFlv9ngwYveJ_sbiNfPfQJZ2pzwUACyLIaECI-I=h900)
 
 ### Market positioning
 
