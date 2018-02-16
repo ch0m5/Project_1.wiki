@@ -77,6 +77,8 @@ HERE TEAM PHOTO
 * https://downloads.khinsider.com/game-soundtracks/album/andro-dunos-arcade
 * http://www.culturaneogeo.com/reviews/androrev.htm
 * https://www.vg-resource.com/thread-10779.html
+* https://github.com/lFreecss/Gunbird/wiki/General-Analysis
+* https://github.com/nicobabot/OutZone_AlchemistStudio/wiki/General-Analysis
 
 - [X] (Landing page) Welcome page (5%):
 - [ ] Game title and a short description with a screenshot.
