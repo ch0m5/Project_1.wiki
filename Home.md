@@ -39,9 +39,9 @@ NEO-GEO
 
 HERE TEAM PHOTO
 
-Xavi Marin
-*Role: Managment
-*Github: [Xavimarin35](https://github.com/xavimarin35)
+*Xavi Marin
+ *Role: Managment
+ *Github: [Xavimarin35](https://github.com/xavimarin35)
 
 Carles Homs 
 -Role: Code
