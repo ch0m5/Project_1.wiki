@@ -4,13 +4,12 @@ side scrolling shoot them up
 
 
 ### Similar games
-Salamander: http://game-oldies.com/play-online/salamander-nec-pc-engine#
-Gradius: http://game-oldies.com/play-online/gradius-nec-pc-engine#
-AndroDunos: http://www.neogeofun.com/game.php?id=555
-R-Type: http://game-oldies.com/play-online/r-type-coin-op-arcade#
-Last resort: http://game-oldies.com/play-online/last-resort-snk-neo-geo#
-XMultiply: http://game-oldies.com/play-online/x-multiply-coin-op-arcade#
-Tengai: 
+* Salamander
+* Gradius
+* R-Type
+* Last resort
+* XMultiply
+* Tengai
 
 ### Market positioning
 
