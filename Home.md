@@ -73,6 +73,10 @@ HERE TEAM PHOTO
 * https://wikivisually.com/wiki/Andro_Dunos
 * https://fr.wikipedia.org/wiki/Andro_Dunos
 * http://benishiro.blog.free.fr/index.php?tag/andro%20dunos
+* https://www.neogeokult.com/neo-geo-reviews-us/andro-dunos-us/ 
+* https://downloads.khinsider.com/game-soundtracks/album/andro-dunos-arcade
+* http://www.culturaneogeo.com/reviews/androrev.htm
+* https://www.vg-resource.com/thread-10779.html
 
 - [X] (Landing page) Welcome page (5%):
 - [ ] Game title and a short description with a screenshot.
