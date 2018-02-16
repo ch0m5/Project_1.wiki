@@ -79,6 +79,7 @@ HERE TEAM PHOTO
 * https://www.vg-resource.com/thread-10779.html
 * https://github.com/lFreecss/Gunbird/wiki/General-Analysis
 * https://github.com/nicobabot/OutZone_AlchemistStudio/wiki/General-Analysis
+* https://en.wikipedia.org/wiki/Shoot_%27em_up
 
 - [X] (Landing page) Welcome page (5%):
 - [ ] Game title and a short description with a screenshot.
