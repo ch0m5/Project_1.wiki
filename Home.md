@@ -1,4 +1,4 @@
-## Crispy Crunch: Andro Dunos
+# Crispy Crunch: Andro Dunos
 
 ![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
 
@@ -35,7 +35,7 @@ box back
 
 NEO-GEO
 
-### Members
+## Members
 
 HERE TEAM PHOTO
 
