@@ -40,8 +40,8 @@ NEO-GEO
 HERE TEAM PHOTO
 
 Xavi Marin
--Role: Managment
--Github: [Xavimarin35](https://github.com/xavimarin35)
+ -Role: Managment
+ -Github: [Xavimarin35](https://github.com/xavimarin35)
 
 Carles Homs 
 -Role: Code
@@ -73,3 +73,9 @@ Andres Saladrigas
 * https://wikivisually.com/wiki/Andro_Dunos
 * https://fr.wikipedia.org/wiki/Andro_Dunos
 * http://benishiro.blog.free.fr/index.php?tag/andro%20dunos
+
+- [X] (Landing page) Welcome page (5%):
+- [ ] Game title and a short description with a screenshot.
+- [X] The students involved (names and github accounts) and their responsibilities.
+- [X] And the index of sections (right bar does not count).
+- [ ] Team photo.
