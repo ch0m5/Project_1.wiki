@@ -43,17 +43,17 @@ HERE TEAM PHOTO
   * Role: Managment
   * Github: [Xavimarin35](https://github.com/xavimarin35)
 
-Carles Homs 
--Role: Code
--Github: [ch0m5](https://github.com/ch0m5)
+* Carles Homs 
+  * Role: Code
+  * Github: [ch0m5](https://github.com/ch0m5)
 
-Didac Romero
--Role: QA
--Github: [DidacRomero](https://github.com/DidacRomero)
+* Didac Romero
+  * Role: QA
+  * Github: [DidacRomero](https://github.com/DidacRomero)
 
-Andres Saladrigas
--Role: Art/Design
--Github: [TheArzhel](https://github.com/TheArzhel)
+* Andres Saladrigas
+  * Role: Art/Design
+  * Github: [TheArzhel](https://github.com/TheArzhel)
 
 ## Index
 * [Art](https://github.com/ch0m5/Project_1/wiki/Art)
