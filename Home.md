@@ -56,11 +56,12 @@ HERE TEAM PHOTO
   * Github: [TheArzhel](https://github.com/TheArzhel)
 
 ## Index
-* [Art](https://github.com/ch0m5/Project_1/wiki/Art)
-* [Audio](https://github.com/ch0m5/Project_1/wiki/Audio)
-* [Design](https://github.com/ch0m5/Project_1/wiki/Design)
+
 * [General Analysis](https://github.com/ch0m5/Project_1/wiki/General-Analysis)
+* [Design](https://github.com/ch0m5/Project_1/wiki/Design)
 * [User Interface](https://github.com/ch0m5/Project_1/wiki/UI)
+* [Audio](https://github.com/ch0m5/Project_1/wiki/Audio)
+* [Art](https://github.com/ch0m5/Project_1/wiki/Art)
 
 ## References
 * https://fr.wikipedia.org/wiki/Andro_Dunos
