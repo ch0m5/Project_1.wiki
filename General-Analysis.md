@@ -1,4 +1,4 @@
-### Genre
+# Genre
 Andro Dunos is a shoot'em up. The player controls a spaceship, that moves automatically throght a level, firering different types of proyectiles each one with a different properties like damage and angle of fire. The player needs to dodge enemies  while firing big amounts of enemy spacecraft. the game requires the player to play carious continous times to memorice enemy firing and appearing paterns and the movement of the camera throgh the level
 
 ![Andro Dunos](http://www.obsolete-tears.com/photos/mvs-andro-dunos-jeu.jpg)
@@ -18,7 +18,7 @@ later on, games like  Space Invaders (1978) and Asteroids (1979) became viral po
 _Space Invaders arcade_
 
 
-### Similar games
+## Similar games
 As mentione before the Genre was very popular at the time. Some similar games were
 * **Asteroids** 
     * Released on 1979
@@ -64,7 +64,7 @@ As mentione before the Genre was very popular at the time. Some similar games we
 
 ![Tengai ](https://lh3.googleusercontent.com/-SNFwAmKs3EiAvAEwyg9HdoTkXADxjFlv9ngwYveJ_sbiNfPfQJZ2pzwUACyLIaECI-I=h900)
 
-### Market positioning
+## Market positioning
 
 
 
