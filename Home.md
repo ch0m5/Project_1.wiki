@@ -7,6 +7,7 @@ Welcome to the Project_1 wiki!
 
 ## Game Title
 ![Andro Dunos](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
+
 Andro Dunos
 
 ## Game Desription 
@@ -21,11 +22,53 @@ the game difficulty is moderate and it was considered with great asthetics for t
 the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
 
 
+![adro dunos box front](https://flyers.arcade-museum.com/flyers_video/visco/55000101.jpg)
+
+box art front 
+
+![andro dunios box back](https://flyers.arcade-museum.com/flyers_video/visco/55000102.jpg)
+
+box back
 
 
 
+![NEO-GEO](https://www.emudesc.com/proxy.php?image=http%3A%2F%2Fwww.oltaciyukle.com%2Fimages%2F2015%2F12%2F09%2Fn15Hzb6.jpg&hash=6055df29af249c843fbf33978a4e0a4d)
 
-imagenes de visco, androdunos caja y juego, neogeo,snk.
+NEO-GEO
+
+### Members
+
+Xavi Marin
+-Role: Managment
+-Github: [Xavimarin35](https://github.com/xavimarin35)
+
+Carles Homs 
+-Role: Code
+-Github: [ch0m5](https://github.com/ch0m5)
+
+Didac Romero
+-Role: QA
+-Github: [DidacRomero](https://github.com/DidacRomero)
+
+Andres Saladrigas
+-Role: Art/Design
+-Github: [TheArzhel](https://github.com/TheArzhel)
+
+## Index
+* [Art](https://github.com/ch0m5/Project_1/wiki/Art)
+* [Audio](https://github.com/ch0m5/Project_1/wiki/Audio)
+* [Design](https://github.com/ch0m5/Project_1/wiki/Design)
+* [General Analysis](https://github.com/ch0m5/Project_1/wiki/General-Analysis)
+* [User Interface](https://github.com/ch0m5/Project_1/wiki/UI)
+
 ## References
 * https://fr.wikipedia.org/wiki/Andro_Dunos
-
+* https://www.emudesc.com/threads/coleccion-completa-neo-geo-cd-iso-multi-idioma-bfs.632338/#lg=_xfUid-1-1518740482&slide=0
+* https://flyers.arcade-museum.com/?page=thumbs&db=videodb&id=2298
+* https://es.wikipedia.org/wiki/Andro_Dunos
+* https://es.wikipedia.org/wiki/Neo-Geo#Aspectos_t%C3%A9cnicos
+* https://es.wikipedia.org/wiki/SNK
+* https://es.wikipedia.org/wiki/Visco_Corporation
+* https://wikivisually.com/wiki/Andro_Dunos
+* https://fr.wikipedia.org/wiki/Andro_Dunos
+* http://benishiro.blog.free.fr/index.php?tag/andro%20dunos
