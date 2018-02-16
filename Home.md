@@ -1,9 +1,8 @@
 ## Crispy Crunch: Andro Dunos
 
 ![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
-*Crispy Crunch logo*
 
-Welcome to the Project_1 wiki!
+*Crispy Crunch logo*
 
 ## Game Title
 ![Andro Dunos](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
@@ -37,6 +36,8 @@ box back
 NEO-GEO
 
 ### Members
+
+HERE TEAM PHOTO
 
 Xavi Marin
 -Role: Managment
