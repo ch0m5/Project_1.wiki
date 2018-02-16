@@ -5,6 +5,7 @@ Delivery
 Each team should upload a link to their home wiki page inside the folder “Game Analysis” of the campus
 website before Sunday March the 11th at 23:59 (folder closes automatically) .
 Grading Criteria (as in content)
+
 ● Structure : Wiki structure is fluid and clear. Navigation between pages is easy and intuitive
 
 ● Grammar : The writing is well structured, clear and without errors.
