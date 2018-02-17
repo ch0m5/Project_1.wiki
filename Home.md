@@ -68,3 +68,6 @@ HERE TEAM PHOTO
 - [X] The students involved (names and github accounts) and their responsibilities.
 - [X] And the index of sections (right bar does not count).
 - [ ] Team photo.
+
+creo que tamb deberia añadir
+- [ ] pie de pagina sobre derechos de autor
