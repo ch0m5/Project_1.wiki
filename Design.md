@@ -7,7 +7,9 @@
 ## Gameplay 
 
 ## Controls
+tengo una imagen con los controles pero tengo que averiguar como subirla. no tiene enlace, es raro.
 
+[basic info about game](https://www.arcade-history.com/?page=detail&id=82)
 
 - [ ] Design (30%):
 - [ ] Narrative structure: Description of the background storyline for the game
