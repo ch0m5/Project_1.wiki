@@ -72,10 +72,15 @@ As mentione before the Genre was very popular at the time. Some similar games we
 por lo que he visto de los ejemplos que ha dicho rick, tenemos que dar aspectos tecnicos de la consola y juego por lo que he visto. como esta para arcade y para consola he puesto aqui enlaces de ambas cosas.
 
 info [here](https://wiki.neogeodev.org/index.php?title=Andro_Dunos)
+
 technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main_Page)
+
  neogeo mvs info [here ](https://wiki.arcadeotaku.com/w/Beginners_Guide_To_SNK_Neo_Geo_MVS)
+
 [another ](https://en.wikipedia.org/wiki/Neo_Geo_(system))
+
 [game specs](http://video-games.wikia.com/wiki/Andro_Dunos)
+
 
 
 ## Hsitory of the game 
