@@ -81,6 +81,10 @@ technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main
 
 [game specs](http://video-games.wikia.com/wiki/Andro_Dunos)
 
+[Video de mvs](https://www.youtube.com/watch?v=FtG0LD6iKho)
+
+[basic info about game](https://www.arcade-history.com/?page=detail&id=82)
+
 
 
 ## Hsitory of the game 
