@@ -63,26 +63,6 @@ HERE TEAM PHOTO
 * [Audio](https://github.com/ch0m5/Project_1/wiki/Audio)
 * [Art](https://github.com/ch0m5/Project_1/wiki/Art)
 
-## References
-* https://fr.wikipedia.org/wiki/Andro_Dunos
-* https://www.emudesc.com/threads/coleccion-completa-neo-geo-cd-iso-multi-idioma-bfs.632338/#lg=_xfUid-1-1518740482&slide=0
-* https://flyers.arcade-museum.com/?page=thumbs&db=videodb&id=2298
-* https://es.wikipedia.org/wiki/Andro_Dunos
-* https://es.wikipedia.org/wiki/Neo-Geo#Aspectos_t%C3%A9cnicos
-* https://es.wikipedia.org/wiki/SNK
-* https://es.wikipedia.org/wiki/Visco_Corporation
-* https://wikivisually.com/wiki/Andro_Dunos
-* https://fr.wikipedia.org/wiki/Andro_Dunos
-* http://benishiro.blog.free.fr/index.php?tag/andro%20dunos
-* https://www.neogeokult.com/neo-geo-reviews-us/andro-dunos-us/ 
-* https://downloads.khinsider.com/game-soundtracks/album/andro-dunos-arcade
-* http://www.culturaneogeo.com/reviews/androrev.htm
-* https://www.vg-resource.com/thread-10779.html
-* https://github.com/lFreecss/Gunbird/wiki/General-Analysis
-* https://github.com/nicobabot/OutZone_AlchemistStudio/wiki/General-Analysis
-* https://en.wikipedia.org/wiki/Shoot_%27em_up
-* https://www.neogeokult.com/versus-us/andro-dunos-vs-axelay-us/
-
 - [X] (Landing page) Welcome page (5%):
 - [ ] Game title and a short description with a screenshot.
 - [X] The students involved (names and github accounts) and their responsibilities.
