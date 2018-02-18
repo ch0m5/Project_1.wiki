@@ -48,7 +48,7 @@ The genre was very popular at the time. Some similar games were:
 
 
 
-## Technical profile
+# Technical profile
 por lo que he visto de los ejemplos que ha dicho rick, tenemos que dar aspectos tecnicos de la consola y juego por lo que he visto. como esta para arcade y para consola he puesto aqui enlaces de ambas cosas.
 
 info [here](https://wiki.neogeodev.org/index.php?title=Andro_Dunos)
@@ -66,8 +66,7 @@ technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main
 [basic info about game](https://www.arcade-history.com/?page=detail&id=82)
 
 
-
-## Hsitory of the game 
+# History of the game 
 
 
 
