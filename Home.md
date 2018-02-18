@@ -1,11 +1,11 @@
-## Andro Dunos
+# Andro Dunos
 ![Andro Dunos Title](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 
 ![Andro Dunos Screenshot](https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Ftoplineslotmachines.com%2Fwp-content%2Fuploads%2F2014%2F05%2FAndro-Dunos.jpg&f=1)
 
 Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by SNK Corporation (Shin Nihon Kikaku) and published in the Neo-Geo by Visco in 1992.
 
-# The Team
+### The Team
 [Carles Homs (ch0m5)](https://github.com/ch0m5/)
 [Xavi Marín (xavimarin35)](https://github.com/xavimarin35)
 [Dídac Romero (DidacRomero)](https://github.com/DidacRomero)
