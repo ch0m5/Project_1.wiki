@@ -46,6 +46,7 @@ the neo-geo was a very powerfull console with an arcade like capacity. it had an
 * Home Console
 ![NEO-GEO](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/1920px-Neo-Geo-AES-Console-Set.png)
 
+
 * Arcade
 ![Neo Geo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/800px-Neo_Geo_full_on.png)
 
