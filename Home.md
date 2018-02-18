@@ -1,15 +1,9 @@
-# Crispy Crunch: Andro Dunos
-
-![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
-
-*Crispy Crunch logo*
-
 ## Game Title
 ![Andro Dunos](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 
 Andro Dunos
 
-## Game Desription 
+## Game Description 
 Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by SNK Corporation (Shin Nihon Kikaku) and published in the Neo-Geo by Visco in 1992.
 
 The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating other enemy star-ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
@@ -34,6 +28,12 @@ box back
 ![NEO-GEO](https://www.emudesc.com/proxy.php?image=http%3A%2F%2Fwww.oltaciyukle.com%2Fimages%2F2015%2F12%2F09%2Fn15Hzb6.jpg&hash=6055df29af249c843fbf33978a4e0a4d)
 
 NEO-GEO
+
+# Crispy Crunch: Andro Dunos
+
+![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
+
+*Crispy Crunch logo*
 
 ## Members
 
