@@ -1,9 +1,8 @@
 # Genre
-Andro Dunos is a shoot'em up, which means that it involves constant movement, fast-paced action and lots of enemies and obstacles that have to be dodged or destroyed.
+Andro Dunos is a shoot'em up, which means that it involves constant movement and fast-paced action. The player must advance through different scenarios while firing at enemies and dodging obstacles. It requires high reflexes and hand coordination, as the number of foes can result overwhelming at times, even with the power-ups that you can acquire along the levels and upgrade your combat capacities.
 
 
-
-## Similar games
+## Similar Games
 As mentione before the Genre was very popular at the time. Some similar games were
 * **Asteroids** 
     * Released on 1979
@@ -25,29 +24,26 @@ As mentione before the Genre was very popular at the time. Some similar games we
 
 ![Gradious](http://www.defunctgames.com/pic/review-gradiusnes-big-1.jpg)
 
-
 * **R-Type**
     * Released on 1987
 
 ![R-Type](http://cdn-static.denofgeek.com/sites/denofgeek/files/styles/main_wide/public/2017/12/rtype-main.jpg?itok=UOGziYUB)
-
 
 * **Last resort**
     * Released on 1992
 
 ![Last Resort](http://www.texturemonkey.com/HCG/blog/LastResort_%2814%29.png)
 
-
 * **X-Multiply**
     * Released on 1989
 
 ![X-Multiply](http://www.theisozone.com/images/screens/playstation-43150-31334417703.png)
 
-
 * **Tengai**
     * Released on 1996
 
 ![Tengai ](https://lh3.googleusercontent.com/-SNFwAmKs3EiAvAEwyg9HdoTkXADxjFlv9ngwYveJ_sbiNfPfQJZ2pzwUACyLIaECI-I=h900)
+
 
 ## Market positioning
 
