@@ -46,7 +46,7 @@ box back
 
 
 
-![NEO-GEO](https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fwiki.dolphin-emu.org%2Fimages%2Farchive%2F7%2F77%2F20130817184538!Neo_Geo_AES_Console.png&f=1)
+![NEO-GEO](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/1920px-Neo-Geo-AES-Console-Set.png)
 
 NEO-GEO
 
