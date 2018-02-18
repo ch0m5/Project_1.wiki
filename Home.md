@@ -1,4 +1,4 @@
-# Crispy Crunch
+# Crispy Crunch: The Andro Dunos Project
 ![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
 
 _Crispy Crunch logo_
