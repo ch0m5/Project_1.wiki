@@ -1,3 +1,6 @@
+# Crispy Crunch
+![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
+
 # Andro Dunos
 ![Andro Dunos Title](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
 
@@ -22,9 +25,9 @@ Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by 
   * Role: QA
   * Github: [DidacRomero](https://github.com/DidacRomero)
 
-LOGO + TEAM PHOTO
+TEAM PHOTO
 
-![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
+
 
 
 The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating other enemy star-ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
