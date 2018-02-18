@@ -1,5 +1,5 @@
 ## Narrative Structure 
-Deadly and unknown alien forces are threatening to destroy the galaxy and the player must stop them! (There wasn't a lot of plot development in some of this games as the main focus is on the action).
+Deadly and unknown alien forces are threatening to destroy the galaxy and the player must stop them! (The plot was quite poor in some of this games as the main focus is on the action).
 
 
 ## Levels
