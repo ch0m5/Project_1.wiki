@@ -23,16 +23,6 @@ Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by 
   * Github: [TheArzhel](https://github.com/TheArzhel)
 
 
-[Carles Homs (ch0m5): Code](https://github.com/ch0m5/)
-
-[Xavi Marín (xavimarin35): Management](https://github.com/xavimarin35)
-
-[Dídac Romero (DidacRomero): QA](https://github.com/DidacRomero)
-
-[Andrés Saladrigas (TheArzhel): Art/Design](https://github.com/TheArzhel)
-
-
-
 
 The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating other enemy star-ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
 
