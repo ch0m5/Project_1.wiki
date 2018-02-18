@@ -1,5 +1,5 @@
 ## Narrative Structure 
-Deadly and unknown alien forces are threatening to destroy the galaxy! And the player must stop them.
+Deadly and unknown alien forces are threatening to destroy the galaxy and the player must stop them!
 
 
 ## Levels
