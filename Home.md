@@ -6,18 +6,14 @@ _Crispy Crunch logo_
 
 ## Game Title
 ![Andro Dunos Title](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
+
 _Andro Dunos_
 
 Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by SNK Corporation (Shin Nihon Kikaku) and published in the Neo-Geo by Visco in 1992. The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating enemy ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
 
 ![Andro Dunos Screenshot](https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Ftoplineslotmachines.com%2Fwp-content%2Fuploads%2F2014%2F05%2FAndro-Dunos.jpg&f=1)
+
 _Screenshot of Andro Dunos_
-
-The game consist of a history where ... didac help... you save the earth from aliens?
-
-the game difficulty is moderate and it was considered with great asthetics for the time it came up.
-
-the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
 
 
 ## The Team: Crispy Crunch
@@ -40,21 +36,6 @@ the neo-geo was a very powerfull console with an arcade like capacity. it had an
 TEAM PHOTO
 
 
-### Box Art Front
-![Box Art Front](https://flyers.arcade-museum.com/flyers_video/visco/55000101.jpg)
-
-### Box Art Back
-![Box Art Back](https://flyers.arcade-museum.com/flyers_video/visco/55000102.jpg)
-
-### Neo Geo Systems
-
-![NEO-GEO](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/1920px-Neo-Geo-AES-Console-Set.png)
-_Neo Geo AES Console_
-
-![Neo Geo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/800px-Neo_Geo_full_on.png)
-_4-slot MVS Arcade Cabinet_
-
-
 ## Index
 
 * [General Analysis](https://github.com/ch0m5/Project_1/wiki/General-Analysis)
@@ -71,3 +52,28 @@ _4-slot MVS Arcade Cabinet_
 
 creo que tamb deberia añadir
 - [ ] pie de pagina sobre derechos de autor
+
+
+EXTRA:
+
+The game consist of a history where ... didac help... you save the earth from aliens?
+
+the game difficulty is moderate and it was considered with great asthetics for the time it came up.
+
+the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
+
+---------------
+
+### Box Art Front
+![Box Art Front](https://flyers.arcade-museum.com/flyers_video/visco/55000101.jpg)
+
+### Box Art Back
+![Box Art Back](https://flyers.arcade-museum.com/flyers_video/visco/55000102.jpg)
+
+### Neo Geo Systems
+
+![NEO-GEO](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/1920px-Neo-Geo-AES-Console-Set.png)
+_Neo Geo AES Console_
+
+![Neo Geo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/800px-Neo_Geo_full_on.png)
+_4-slot MVS Arcade Cabinet_
