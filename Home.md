@@ -12,7 +12,7 @@ Andro Dunos
 ## Game Desription 
 Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by SNK Corporation (Shin Nihon Kikaku) and published in the Neo-Geo by Visco in 1992.
 
-The player controls a spaceship that fires different kind of proyectiles wich he can change by defeting enemy starships and gathering power up. the main goal is to pass the # of levels and defet aech final boss.
+The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating other enemy star-ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
 
 The game consist of a history where ... didac help... you save the earth from aliens?
 
