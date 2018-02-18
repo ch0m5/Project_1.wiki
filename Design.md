@@ -1,8 +1,9 @@
-# Design
-
 ## Narrative Structure 
+Deadly and unknown alien forces are threatening to destroy the galaxy! And the player must stop them.
+
 
 ## Levels
+The game consists of 8 levels:
 
 ## Gameplay 
 
