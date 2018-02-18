@@ -6,6 +6,23 @@
 Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by SNK Corporation (Shin Nihon Kikaku) and published in the Neo-Geo by Visco in 1992.
 
 ## The Team: Crispy Crunch
+* Xavi Marin
+  * Role: Managment
+  * Github: [Xavimarin35](https://github.com/xavimarin35)
+
+* Carles Homs 
+  * Role: Code
+  * Github: [ch0m5](https://github.com/ch0m5)
+
+* Didac Romero
+  * Role: QA
+  * Github: [DidacRomero](https://github.com/DidacRomero)
+
+* Andres Saladrigas
+  * Role: Art/Design
+  * Github: [TheArzhel](https://github.com/TheArzhel)
+
+
 [Carles Homs (ch0m5): Code](https://github.com/ch0m5/)
 
 [Xavi Marín (xavimarin35): Management](https://github.com/xavimarin35)
@@ -50,21 +67,7 @@ NEO-GEO
 
 HERE TEAM PHOTO
 
-* Xavi Marin
-  * Role: Managment
-  * Github: [Xavimarin35](https://github.com/xavimarin35)
 
-* Carles Homs 
-  * Role: Code
-  * Github: [ch0m5](https://github.com/ch0m5)
-
-* Didac Romero
-  * Role: QA
-  * Github: [DidacRomero](https://github.com/DidacRomero)
-
-* Andres Saladrigas
-  * Role: Art/Design
-  * Github: [TheArzhel](https://github.com/TheArzhel)
 
 ## Index
 
