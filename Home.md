@@ -1,7 +1,7 @@
 # Crispy Crunch: The Andro Dunos Project
 ![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
 
-_Crispy Crunch logo_
+_Crispy Crunch Logo_
 
 
 ## Game Title
@@ -32,7 +32,7 @@ _Screenshot of Andro Dunos_
   * Role: QA
   * Github: [DidacRomero](https://github.com/DidacRomero)
 
-TEAM PHOTO
+- [ ] TEAM PHOTO
 
 
 ## Index
