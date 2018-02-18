@@ -1,6 +1,8 @@
 # Crispy Crunch
 ![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
+
 _Crispy Crunch logo_
+
 
 ## Game Title
 ![Andro Dunos Title](https://upload.wikimedia.org/wikipedia/fr/c/c9/Andro_Dunos_Logo.png)
