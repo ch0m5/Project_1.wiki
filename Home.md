@@ -35,24 +35,15 @@ the game difficulty is moderate and it was considered with great asthetics for t
 
 the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
 
+### Box Art Front
 ![Box Art Front](https://flyers.arcade-museum.com/flyers_video/visco/55000101.jpg)
 
-![adro dunos box front](https://flyers.arcade-museum.com/flyers_video/visco/55000101.jpg)
+### Box Art Back
+![Box Art Back](https://flyers.arcade-museum.com/flyers_video/visco/55000102.jpg)
 
-box art front 
-
-![andro dunios box back](https://flyers.arcade-museum.com/flyers_video/visco/55000102.jpg)
-
-box back
-
-
+### Neo Geo Systems
 
 ![NEO-GEO](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/1920px-Neo-Geo-AES-Console-Set.png)
-
-NEO-GEO
-
-
-
 
 
 ## Index
