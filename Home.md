@@ -53,7 +53,7 @@ creo que tamb deberia añadir
 - [ ] pie de pagina sobre derechos de autor
 
 
-EXTRA:
+## DOES NOT BELONG HERE, MOVE:
 
 The game consist of a history where ... didac help... you save the earth from aliens?
 
