@@ -1,5 +1,5 @@
 # Genre
-Andro Dunos is a shoot'em up. The player controls a spaceship, that moves automatically throght a level, firering different types of proyectiles each one with a different properties like damage and angle of fire. The player needs to dodge enemies  while firing big amounts of enemy spacecraft. the game requires the player to play carious continous times to memorice enemy firing and appearing paterns and the movement of the camera throgh the level
+Andro Dunos is a shoot'em up. The player controls a spaceship that moves automatically through a level firing different types of projectiles, each type with a different properties like damage and angle of fire. The player needs to dodge enemies  while firing big amounts of enemy spacecraft. the game requires the player to play carious continuous times to memorize enemy firing and appearing patterns and the movement of the camera through the level.
 
 ![Andro Dunos](http://www.obsolete-tears.com/photos/mvs-andro-dunos-jeu.jpg)
 
