@@ -7,8 +7,11 @@ Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by 
 
 ## The Team
 [Carles Homs (ch0m5)](https://github.com/ch0m5/)
+
 [Xavi Marín (xavimarin35)](https://github.com/xavimarin35)
+
 [Dídac Romero (DidacRomero)](https://github.com/DidacRomero)
+
 [Andrés Saladrigas (TheArzhel)](https://github.com/TheArzhel)
 
 
