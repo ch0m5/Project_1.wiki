@@ -46,7 +46,7 @@ box back
 
 
 
-![NEO-GEO](https://www.emudesc.com/proxy.php?image=http%3A%2F%2Fwww.oltaciyukle.com%2Fimages%2F2015%2F12%2F09%2Fn15Hzb6.jpg&hash=6055df29af249c843fbf33978a4e0a4d)
+![NEO-GEO](https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fwiki.dolphin-emu.org%2Fimages%2Farchive%2F7%2F77%2F20130817184538!Neo_Geo_AES_Console.png&f=1)
 
 NEO-GEO
 
