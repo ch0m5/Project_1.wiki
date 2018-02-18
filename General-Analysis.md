@@ -6,6 +6,7 @@ Andro Dunos is a shoot'em up, which means that it involves constant movement and
 The genre was very popular at the time. Some similar games were:
 
 * **Asteroids (1979)**
+
 ![Arcade Asteroids](https://upload.wikimedia.org/wikipedia/en/8/81/Asteroids-arcadegame.jpg)
 
 * **Space Invaders (1978)**
