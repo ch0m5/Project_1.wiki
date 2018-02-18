@@ -4,44 +4,29 @@ Andro Dunos is a shoot'em up, which means that it involves constant movement and
 
 ## Similar Games
 The genre was very popular at the time. Some similar games were:
-* **Asteroids (1979)**
-    * Released on 1979
 
+* **Asteroids (1979)**
 ![Arcade Asteroids](https://upload.wikimedia.org/wikipedia/en/8/81/Asteroids-arcadegame.jpg)
 
-* **Space Invaders**
-    * Released on 1978
-
+* **Space Invaders (1978)**
 ![Space Invaders image](http://www.retrokroker.com/wp-content/uploads/2016/04/space-invaders-arcade-retrokroker.jpg)
 
-* **Salamander**
-    * Released on 1986
-
+* **Salamander (1986)**
 ![Salamander](https://blog-imgs-88-origin.fc2.com/p/r/a/prays/salamander_1_01.png)
 
-* **Gradius**
-    * Released on 1985
-
+* **Gradius (1985)**
 ![Gradious](http://www.defunctgames.com/pic/review-gradiusnes-big-1.jpg)
 
-* **R-Type**
-    * Released on 1987
-
+* **R-Type (1987)**
 ![R-Type](http://cdn-static.denofgeek.com/sites/denofgeek/files/styles/main_wide/public/2017/12/rtype-main.jpg?itok=UOGziYUB)
 
-* **Last resort**
-    * Released on 1992
-
+* **Last resort (1992)**
 ![Last Resort](http://www.texturemonkey.com/HCG/blog/LastResort_%2814%29.png)
 
-* **X-Multiply**
-    * Released on 1989
-
+* **X-Multiply (1989)**
 ![X-Multiply](http://www.theisozone.com/images/screens/playstation-43150-31334417703.png)
 
-* **Tengai**
-    * Released on 1996
-
+* **Tengai (1996)**
 ![Tengai ](https://lh3.googleusercontent.com/-SNFwAmKs3EiAvAEwyg9HdoTkXADxjFlv9ngwYveJ_sbiNfPfQJZ2pzwUACyLIaECI-I=h900)
 
 
