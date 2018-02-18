@@ -11,6 +11,15 @@ _Crispy Crunch logo_
 
 Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by SNK Corporation (Shin Nihon Kikaku) and published in the Neo-Geo by Visco in 1992.
 
+The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating other enemy star-ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
+
+The game consist of a history where ... didac help... you save the earth from aliens?
+
+the game difficulty is moderate and it was considered with great asthetics for the time it came up.
+
+the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
+
+
 ## The Team: Crispy Crunch
 * Xavi Marin
   * Role: Managment
@@ -30,16 +39,6 @@ Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by 
 
 TEAM PHOTO
 
-
-
-
-The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating other enemy star-ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
-
-The game consist of a history where ... didac help... you save the earth from aliens?
-
-the game difficulty is moderate and it was considered with great asthetics for the time it came up.
-
-the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
 
 ### Box Art Front
 ![Box Art Front](https://flyers.arcade-museum.com/flyers_video/visco/55000101.jpg)
