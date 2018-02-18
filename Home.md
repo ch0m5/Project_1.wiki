@@ -47,11 +47,12 @@ TEAM PHOTO
 ![Box Art Back](https://flyers.arcade-museum.com/flyers_video/visco/55000102.jpg)
 
 ### Neo Geo Systems
-* Neo Geo AES Console
-![NEO-GEO](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/1920px-Neo-Geo-AES-Console-Set.png)
 
-* 4-slot MVS Arcade Cabinet
+![NEO-GEO](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/1920px-Neo-Geo-AES-Console-Set.png)
+_Neo Geo AES Console_
+
 ![Neo Geo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/800px-Neo_Geo_full_on.png)
+_4-slot MVS Arcade Cabinet_
 
 
 ## Index
