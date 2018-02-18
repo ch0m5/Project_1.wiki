@@ -10,6 +10,10 @@ _Crispy Crunch Logo_
 Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by SNK Corporation (Shin Nihon Kikaku) and published in the Neo-Geo by Visco in 1992. The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating enemy ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
 
 
+
+
+
+
 ![Andro Dunos Screenshot](https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Ftoplineslotmachines.com%2Fwp-content%2Fuploads%2F2014%2F05%2FAndro-Dunos.jpg&f=1)
 
 _Screenshot of Andro Dunos_
