@@ -10,6 +10,10 @@ Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by 
   * Role: Managment
   * Github: [Xavimarin35](https://github.com/xavimarin35)
 
+* Andres Saladrigas
+  * Role: Art/Design
+  * Github: [TheArzhel](https://github.com/TheArzhel)
+
 * Carles Homs 
   * Role: Code
   * Github: [ch0m5](https://github.com/ch0m5)
@@ -18,10 +22,7 @@ Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by 
   * Role: QA
   * Github: [DidacRomero](https://github.com/DidacRomero)
 
-* Andres Saladrigas
-  * Role: Art/Design
-  * Github: [TheArzhel](https://github.com/TheArzhel)
-
+LOGO + TEAM PHOTO
 
 
 The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating other enemy star-ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
@@ -52,10 +53,6 @@ NEO-GEO
 ![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
 
 *Crispy Crunch logo*
-
-## Members
-
-HERE TEAM PHOTO
 
 
 
