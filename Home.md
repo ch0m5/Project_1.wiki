@@ -37,7 +37,6 @@ TEAM PHOTO
 
 
 ## Index
-
 * [General Analysis](https://github.com/ch0m5/Project_1/wiki/General-Analysis)
 * [Design](https://github.com/ch0m5/Project_1/wiki/Design)
 * [User Interface](https://github.com/ch0m5/Project_1/wiki/UI)
