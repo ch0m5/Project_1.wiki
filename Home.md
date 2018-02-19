@@ -9,7 +9,7 @@ _Crispy Crunch Logo_
 
 _Andro Dunos Logo_
 
-Andro Dunos is a japanese arcade side scrolling shoot 'em up game. Developed by SNK Corporation (Shin Nihon Kikaku) and published in the Neo-Geo by Visco in 1992. The player controls a spaceship that fires 4 different kind of projectiles which he can upgrade by defeating enemy ships and gathering power ups. The main goal is to shoot your way through several levels and defeat each final boss.
+Andro Dunos is a side scrolling shoot 'em  up Japanese arcade game developed by Visco Games and published in the Neo-Geo by SNK Corporation (Shin Nihon Kikaku) in 1992. In Andro Dunos the player controls a spaceship that fires 4 different kind of projectiles which he/she can upgrade by defeating enemy ships and gathering power ups. Each type of shot also offers a different charged attack, which allows the player to deal with big numbers of enemies in very though situations. The main goal of the game is to shoot your way through several levels and defeat each final boss.
 
 ![Andro Dunos Screenshot](https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Ftoplineslotmachines.com%2Fwp-content%2Fuploads%2F2014%2F05%2FAndro-Dunos.jpg&f=1)
 
@@ -55,7 +55,9 @@ creo que tamb deberia añadir
 
 ## DOES NOT BELONG HERE, MOVE:
 
-The game consist of a history where ... didac help... you save the earth from aliens?
+## Background Story
+
+In close future mankind has developed the sufficient technology to conquer space. Even tough humans have developed such advanced pieces of tecnology the future of mankind is in great danger, as the Earth has been attacked by a misterious alien force. To finally end this war, humans develop the two most advanced spaceships with the most powerful weapons ever created in a hope to repel the alien threat forever. 
 
 the game difficulty is moderate and it was considered with great asthetics for the time it came up.
 
