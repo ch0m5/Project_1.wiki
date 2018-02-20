@@ -6,21 +6,59 @@ Deadly and unknown alien forces are threatening to destroy the galaxy and the pl
 The game consists of 7 levels:
 * The moon: 
 ![The moon](https://www.arcadeicons.com/media/djcatalog2/images/item/1/androdun1a_f.png)
+
+
 The player encounters ... type of enemy
-normal wave moving small ones
+
+normal wave moving small ones: 
+they come in groups of 4 and move up and down in wave like motion. the sprites spins
+
+powerup ship. alones, moves in single direction. when killed leves powerup start in S  poweup
+
 long airplanes with gold wings
-green smapwmer green flys
-spamwer turrets (or protection)
+grups of 3 in triangle formation or 5 same formation . one inm front to lined up back. dont seem to fire. spites moves like tilting air plane
+
+
+green smapwmer
+spamed 3 green flys, sprites open and closes
+
+ green flys
+groups of 3 moves strait foward and at the end of screen they turn back. the lastone moves first and soo on. no sprie movement
+
+round turrets  
+open to fire. 3 sphere proyectiles, ups and sideways. sprites opnes and closes
+
 silver spaceships with blue and red motor 
+line formation groups of 4. sprites spins
+
 yellow little flyes
+groups of 4. up and down loop move and the foward. sprite spins 
+
 spefere like spaceships
+fires 1 blue ball. slow movement toward the player. the fire shots in the direction of the player
+
 ground tanks
+moves in the ground 
+
 missile launching airplanes
+moves in groups of two ships, perfectliy aling, goes foward lauches missils and the turns back. prites turns back.
+
 pcircular shape shiops
+groups of 5 move fowarn and turn back
+
+
 lunar worms
+wiggle ups and then spirts 3 fire balls, one up and two sideways, sprites moves up and wiggle
+
 green airplanes
+group of 3 move a little up and down, spiretes tiltes.
+
 small turrets 
+aims at you and fires. sprite movemnt aiming.
+
 big turrets
+fires single lasser up front.
+
 mother ships spamer
 child shils circular and blue lines
 red dot launcher
