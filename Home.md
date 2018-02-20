@@ -33,7 +33,9 @@ _Screenshot of Andro Dunos_
   * Role: QA
   * Github: [DidacRomero](https://github.com/DidacRomero)
 
-- [ ] TEAM PHOTO
+![Team Photo](https://github.com/ch0m5/Project_1/blob/master/20180219_144229-02.jpeg)
+
+_Team Photo_
 
 
 ## Index
@@ -43,27 +45,9 @@ _Screenshot of Andro Dunos_
 * [Audio](https://github.com/ch0m5/Project_1/wiki/Audio)
 * [Art](https://github.com/ch0m5/Project_1/wiki/Art)
 
-- [X] (Landing page) Welcome page (5%):
-- [ ] Game title and a short description with a screenshot.
-- [X] The students involved (names and github accounts) and their responsibilities.
-- [X] And the index of sections (right bar does not count).
-- [ ] Team photo.
 
-creo que tamb deberia añadir
-- [ ] pie de pagina sobre derechos de autor
+### The team does not own any intelectual property or any informatiopn regarding the game. This wiki is made with the objective of creating the basis of the game. All the information about the game is own by Visco. Every content has non-comercial intentions.
 
-
-## DOES NOT BELONG HERE, MOVE:
-
-## Background Story
-
-In close future mankind has developed the sufficient technology to conquer space. Even tough humans have developed such advanced pieces of tecnology the future of mankind is in great danger, as the Earth has been attacked by a misterious alien force. To finally end this war, humans develop the two most advanced spaceships with the most powerful weapons ever created in a hope to repel the alien threat forever. 
-
-the game difficulty is moderate and it was considered with great asthetics for the time it came up.
-
-the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
-
----------------
 
 ### Box Art Front
 ![Box Art Front](https://flyers.arcade-museum.com/flyers_video/visco/55000101.jpg)
@@ -78,3 +62,11 @@ _Neo Geo AES Console_
 
 ![Neo Geo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/800px-Neo_Geo_full_on.png)
 _4-slot MVS Arcade Cabinet_
+
+
+- [X] (Landing page) Welcome page (5%):
+- [X] Game title and a short description with a screenshot.
+- [X] The students involved (names and github accounts) and their responsibilities.
+- [X] And the index of sections (right bar does not count).
+- [X] Team photo.
+- [X] pie de pagina sobre derechos de autor
