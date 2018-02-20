@@ -1,6 +1,20 @@
 # Genre
 Andro Dunos is a shoot'em up, which means that it involves constant movement and fast-paced action. The player must advance through different scenarios while firing at enemies and dodging obstacles. It requires high reflexes and hand coordination, as the number of foes can result overwhelming at times, even with the power-ups that you can acquire along the levels that upgrade your combat capacities.
 
+## Genre History
+
+the origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. it was eventually released on arcades in the 70s.
+
+![Spacewars!](http://4.bp.blogspot.com/-KbiY-78DWZw/TyEwp8mplLI/AAAAAAAAAHM/NHsCIPS1G7I/s1600/dec_spacewar.full.jpg)
+
+_Spacewars!_
+
+later on, games like  Space Invaders (1978) and Asteroids (1979) became viral popularicing the genre. by the 80s and the 90s this genre became popular encoraging developers to create a huge variety of  shoot'em up games, specially in japan.
+
+![Space Invaders](http://www.retrokroker.com/wp-content/uploads/2016/04/Space-invaders-1024x768.jpg)
+
+_Space Invaders arcade_
+
 
 ## Similar Games
 The genre was very popular at the time. Some similar games were:
@@ -45,6 +59,7 @@ The genre was very popular at the time. Some similar games were:
 
 
 ## Market positioning
+???
 
 
 
@@ -79,24 +94,4 @@ technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main
 
 Go [Back](https://github.com/ch0m5/Project_1/wiki)
 
-
-TO MOVE:
-
-The player controls a spaceship that moves automatically from left to right through a level firing different types of projectiles, each type with a different properties like damage and/or direction. The player needs to dodge both enemies and their attacks while shooting back to gain score points. the game requires the player to play carious continuous times to memorize enemy firing and appearing patterns and the movement of the camera through the level.
-
-![Andro Dunos](http://www.obsolete-tears.com/photos/mvs-andro-dunos-jeu.jpg)
-
-_Andro Dunos_
-
-the origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. it was eventually released on arcades in the 70s.
-
-![Spacewars!](http://4.bp.blogspot.com/-KbiY-78DWZw/TyEwp8mplLI/AAAAAAAAAHM/NHsCIPS1G7I/s1600/dec_spacewar.full.jpg)
-
-_Spacewars!_
-
-later on, games like  Space Invaders (1978) and Asteroids (1979) became viral popularicing the genre. by the 80s and the 90s this genre became popular encoraging developers to create a huge variety of  shoot'em up games, specially in japan.
-
-![Space Invaders](http://www.retrokroker.com/wp-content/uploads/2016/04/Space-invaders-1024x768.jpg)
-
-_Space Invaders arcade_
 
