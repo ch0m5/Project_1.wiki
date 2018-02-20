@@ -24,6 +24,7 @@ no los he usado todos
 * https://www.youtube.com/watch?v=Z2nuugwl0uQ
 * http://www.neogeosoft.com/?section=view&game=androdun
 * http://www.culturaneogeo.com/reviews/androrev.htm
+* http://redparsley.blogspot.com.es/2011/10/neo-geo-shmups-1.html
 
 
 for music
