@@ -23,3 +23,9 @@ no los he usado todos
 * https://www.neogeokult.com/versus-us/andro-dunos-vs-axelay-us/
 * https://www.youtube.com/watch?v=Z2nuugwl0uQ
 * http://www.neogeosoft.com/?section=view&game=androdun
+* http://www.culturaneogeo.com/reviews/androrev.htm
+
+
+for music
+* http://www.1emulation.com/forums/topic/4987-extract-music-from-neogeo-roms/
+* 
