@@ -35,7 +35,7 @@ _Screenshot of Andro Dunos_
 
 TRELLO LINK: (https://trello.com/b/qgcU26tf)
 
-![Team Photo](https://github.com/ch0m5/Project_1/blob/master/Team Photo.jpeg)
+![Team Photo](https://github.com/ch0m5/Project_1/blob/master/Team Photo.jpg)
 
 _Team Photo_
 
