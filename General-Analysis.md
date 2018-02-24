@@ -66,6 +66,8 @@ The genre was very popular at the time. Some similar games were:
 # Technical profile
 por lo que he visto de los ejemplos que ha dicho rick, tenemos que dar aspectos tecnicos de la consola y juego por lo que he visto. como esta para arcade y para consola he puesto aqui enlaces de ambas cosas.
 
+the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
+
 info [here](https://wiki.neogeodev.org/index.php?title=Andro_Dunos)
 
 technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main_Page)
