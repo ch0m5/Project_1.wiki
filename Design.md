@@ -42,8 +42,7 @@ The game consists of 7 levels:
 
 ![The moon](https://www.arcadeicons.com/media/djcatalog2/images/item/1/androdun1a_f.png)
 
-The spaceships travels through the moons surface, entering one of its craters and going out to fight the boss.
-The moon is and easy level that helps to get used to the controls and the game mechanics. Enemies proyectile and ship movement requires that the player moves continuously in the screen without hitting anything. They appear from  different positions, forcing the player to test all of its laser types. The movement of the screen its straight helping the player to get use to stay inside the levels bounderies.
+The space ships travel through the moon surface, entering one of its craters and going out to fight the boss. The moon is an easy level that helps getting used to the controls and the game mechanics. Enemies projectile and ship movement requires that the player moves continuously in the screen without hitting anything. Enemy ships appear from different positions, encouraging to test all different laser types. The movement of the screen is almost straight helping the player to get use to stay inside the levels boundaries.
 
 The player encounters ... type of enemy
 
@@ -51,9 +50,7 @@ The player encounters ... type of enemy
 
 ![Mechanised Unit](http://2.bp.blogspot.com/-N2h9WFRiq58/TotWSMNd0FI/AAAAAAAABu8/K48T_ECNscs/s1600/Andro_Dunos_04.png)
 
-The inside of a machine like scenario. The ships encounters waves of enemy ships and turrets. The camera goes down in an elevator and then faces an enemy sub-boss machine. continuing until finding the boss.
-MEchanized unit is a leel with an intermediate dificulty, the are more enemyes and requieres the player to focus and specialice the uses of laser types to continue with ease. the levels walls are not soo plain as befoure, the ship must move to dodge pillars without hitting the levels walls
-
+The inside of a machine like scenario. The ship encounters waves of enemy ships and turrets. The camera goes down in an elevator and then faces an enemy sub-boss machine. Continuing until finding the boss. Mechanized unit is a level with an intermediate difficulty, there are more enemies and requires the player to focus and understand the uses of laser types to continue with ease. The level walls start changing, the ship must move to dodge pillars without hitting the level walls.
 
 The player encounters ... enemies.
 
@@ -61,8 +58,7 @@ The player encounters ... enemies.
 
 ![Alien](http://1.bp.blogspot.com/-s0-UeGekVgE/To3tKzX1e5I/AAAAAAAABvQ/CE1lHtnpRvU/s1600/Andro_Dunos_05.png)
 
-Straight line movement level with organic like scenario with parasite enemies until reaching the enemy boss.
-Alien level has a high difficulty. now the player must move inside a narrow space, with level walls tahta change sizes, and the player must avoid touching them. in the other hand, enemies are totally new with unexpected movemnt and fireing patterns.
+Straight moving level with organic like scenario with parasite enemies and boss. Alien level has a high difficulty. The player must move inside a narrow space, with level walls that change sizes avoiding touching them. Enemies are totally new with unexpected movement and firing patterns.
 
 The player encounters ... enemies.
 
@@ -70,8 +66,7 @@ The player encounters ... enemies.
 
 ![Caven](http://1.bp.blogspot.com/-uR9d1-cCJEc/To3tLduFV4I/AAAAAAAABvU/D3d0tAzEutA/s1600/Andro_Dunos_06.png)
 
-Cavern like scenario with regular enemy ships. fighting big enemy ships sub-boss. and a train like boss. 
-Caven level has and intermediate level dificulty, with some new enemy ships and new moving patterns for already knon ones. movent is also limited by cavern bouderies and rocky spikes.
+Cavern scenario with regular enemy ships. Flying through the cave, Fighting a big sub-boss enemy ship, until arriving to a train like boss. Caven level has and intermediate level difficulty, with some new enemy ships and new moving patterns for known enemies. Movement is limited by cavern boundaries and rocky spikes.
 
 The player encounters ... enemies.
 
@@ -79,8 +74,7 @@ The player encounters ... enemies.
 
 ![Meteorite](https://github.com/ch0m5/Project_1/blob/master/androdunos%20mateor%20level.jpg?raw=true)
 
-Space scenario with meteorites.
-Meteriote level has an intermediate dificulty. in this level there are few new enemies. ship movement is limited by the moving asteroids with the player needs to shoot or dodge.
+Space scenario with asteroids. Meteorite level has an intermediate difficulty. At this level the player encounters a few new enemies. Ship movement is limited by moving asteroids which the player needs to shoot or dodge.
 
 The player encounters ... enemies.
 
@@ -88,8 +82,7 @@ The player encounters ... enemies.
 
 ![Secret Base](https://github.com/ch0m5/Project_1/blob/master/androdunos%20secret%20base%20level.jpg?raw=true)
 
-the ship infiltrates a secret base through a rocky cavern, reaching the base and its boss.
-Secret base has an high dificulty. most enemies are known ones but there are new ones that requiere the player to stay allert. enemy waves are numerous needing a high skilled pilot. the ships movement is limited by the rocks of the cavern until reaching the secret base where there is more space to manuever. 
+The ship infiltrates a secret base through a rocky cavern, reaching the base and its boss. Secret base has a high difficulty. Most enemies are known with a new few exceptions that require the player to stay alert. Enemy waves are numerous needing a high skilled pilot. The ships movement is limited by the rocks of the cavern until reaching the secret base where its easier to maneuver. 
 
 The player encounters ... enemies.
 
@@ -97,8 +90,7 @@ The player encounters ... enemies.
 
 ![Core level](https://github.com/ch0m5/Project_1/blob/master/androdunos%20Core%20level.jpg?raw=true)
 
-Last level, the ship arrives at the enemy base an infiltrates to its center to destroy the base core. after distroing it the player evacutes the base and encounters the final boss.
-Core level has a high dificulty level, that requeieres the the player to have knowledge of enemies, movements and laser types to makes his way throgh waves of enemys and dodging obstacles and proyectiles. . the movement is really limited throught out the level and the camarea moes aroound in diferent directions. its a long level with difiult sub boss and bossthis level requieres skills and precioson. 
+Last level, the ship arrives at the enemy base an infiltrates to its center destroying the base core. Later the player evacuates the base and encounters the final boss. Core level has a high difficulty level, that requires the player to have knowledge of enemies, movements and laser types to make his way through waves of enemies, dodging obstacles and projectiles. The movement is really limited and the camera moves around in different directions. Its a long level with difficult sub-boss and boss. This level requires skills and precision.
 
 The player encounters ... enemies.
 
