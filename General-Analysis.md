@@ -1,7 +1,7 @@
 # Genre
 Andro Dunos is a shoot'em up, which means that it involves constant movement and fast-paced action. The player must advance through different scenarios while firing at enemies and dodging obstacles. It requires high reflexes and hand coordination, as the number of foes can result overwhelming at times, even with the power-ups that you can acquire along the levels that upgrade your combat capacities.
 
-## Genre History
+### Genre History
 
 the origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. it was eventually released on arcades in the 70s.
 
@@ -16,7 +16,7 @@ later on, games like  Space Invaders (1978) and Asteroids (1979) became viral po
 _Space Invaders arcade_
 
 
-## Similar Games
+### Similar Games
 The genre was very popular at the time. Some similar games were:
 
 * **Asteroids (1979)**
@@ -58,7 +58,7 @@ The genre was very popular at the time. Some similar games were:
 ![Tengai ](https://lh3.googleusercontent.com/-SNFwAmKs3EiAvAEwyg9HdoTkXADxjFlv9ngwYveJ_sbiNfPfQJZ2pzwUACyLIaECI-I=h900)
 
 
-## Market positioning
+### Market positioning
 ???
 
 
@@ -89,7 +89,7 @@ technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main
 
 
 
-- [ ] General analysis (15%):
+-General analysis (15%):
 - [ ] Genre, similar games, market positioning.
 - [ ] Technical profile: hardware used (spu, memory), original resolution, fps, etc.
 - [ ] History of the game: Original creators, date of release, hardware, history of versions, etc.
