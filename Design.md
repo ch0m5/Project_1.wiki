@@ -35,13 +35,15 @@ circular moving patern and then opens the 4 shields and the core start shooting 
 
 ## Levels
 in all levels the playes encounters score bonuses and powerups.
+The player losses a life if it touches an enemy proyectile, enemy ship or the levels walls
 
 The game consists of 7 levels:
 1. The moon: 
 
 ![The moon](https://www.arcadeicons.com/media/djcatalog2/images/item/1/androdun1a_f.png)
 
-The spaceships travels throught the moons surface and entering one of its craters and going out to fight the boos.
+The spaceships travels through the moons surface, entering one of its craters and going out to fight the boss.
+The moon is and easy level that helps to get used to the controls and the game mechanics. Enemies proyectile and ship movement requires that the player moves continuously in the screen without hitting anything. They appear from  different positions, forcing the player to test all of its laser types. The movement of the screen its straight helping the player to get use to stay inside the levels bounderies.
 
 The player encounters ... type of enemy
 
@@ -49,7 +51,9 @@ The player encounters ... type of enemy
 
 ![Mechanised Unit](http://2.bp.blogspot.com/-N2h9WFRiq58/TotWSMNd0FI/AAAAAAAABu8/K48T_ECNscs/s1600/Andro_Dunos_04.png)
 
-The player goes throught the inside of a machine like scenario. he encounters waves of enemy ships and turrets. Then the ship goes down in an elevator and then faces an enemy sub-boss like machine. continuing until finding the boss.
+The inside of a machine like scenario. The ships encounters waves of enemy ships and turrets. The camera goes down in an elevator and then faces an enemy sub-boss machine. continuing until finding the boss.
+MEchanized unit is a leel with an intermediate dificulty, the are more enemyes and requieres the player to focus and specialice the uses of laser types to continue with ease. the levels walls are not soo plain as befoure, the ship must move to dodge pillars without hitting the levels walls
+
 
 The player encounters ... enemies.
 
@@ -57,7 +61,8 @@ The player encounters ... enemies.
 
 ![Alien](http://1.bp.blogspot.com/-s0-UeGekVgE/To3tKzX1e5I/AAAAAAAABvQ/CE1lHtnpRvU/s1600/Andro_Dunos_05.png)
 
-straight line movement level with organic like scenario with parasite enemies until reaching the enemy boss.
+Straight line movement level with organic like scenario with parasite enemies until reaching the enemy boss.
+Alien level has a high difficulty. now the player must move inside a narrow space, with level walls tahta change sizes, and the player must avoid touching them. in the other hand, enemies are totally new with unexpected movemnt and fireing patterns.
 
 The player encounters ... enemies.
 
@@ -66,6 +71,7 @@ The player encounters ... enemies.
 ![Caven](http://1.bp.blogspot.com/-uR9d1-cCJEc/To3tLduFV4I/AAAAAAAABvU/D3d0tAzEutA/s1600/Andro_Dunos_06.png)
 
 Cavern like scenario with regular enemy ships. fighting big enemy ships sub-boss. and a train like boss. 
+Caven level has and intermediate level dificulty, with some new enemy ships and new moving patterns for already knon ones. movent is also limited by cavern bouderies and rocky spikes.
 
 The player encounters ... enemies.
 
