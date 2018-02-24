@@ -77,9 +77,30 @@ The player encounters ... enemies.
 
 5. Meteriote
 
-Space scenario with meteorites.
+![Meteorite](https://github.com/ch0m5/Project_1/blob/master/androdunos%20mateor%20level.jpg?raw=true)
 
-6. 
+Space scenario with meteorites.
+Meteriote level has an intermediate dificulty. in this level there are few new enemies. ship movement is limited by the moving asteroids with the player needs to shoot or dodge.
+
+The player encounters ... enemies.
+
+6. Secret Base
+
+![Secret Base](https://github.com/ch0m5/Project_1/blob/master/androdunos%20secret%20base%20level.jpg?raw=true)
+
+the ship infiltrates a secret base through a rocky cavern, reaching the base and its boss.
+Secret base has an high dificulty. most enemies are known ones but there are new ones that requiere the player to stay allert. enemy waves are numerous needing a high skilled pilot. the ships movement is limited by the rocks of the cavern until reaching the secret base where there is more space to manuever. 
+
+The player encounters ... enemies.
+
+7. Core
+
+![Core level](https://github.com/ch0m5/Project_1/blob/master/androdunos%20Core%20level.jpg?raw=true)
+
+Last level, the ship arrives at the enemy base an infiltrates to its center to destroy the base core. after distroing it the player evacutes the base and encounters the final boss.
+Core level has a high dificulty level, that requeieres the the player to have knowledge of enemies, movements and laser types to makes his way throgh waves of enemys and dodging obstacles and proyectiles. . the movement is really limited throught out the level and the camarea moes aroound in diferent directions. its a long level with difiult sub boss and bossthis level requieres skills and precioson. 
+
+The player encounters ... enemies.
 
 ## Gameplay 
 
