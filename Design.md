@@ -3,54 +3,26 @@
 In close future mankind has developed the sufficient technology to conquer space. Even tough humans have developed such advanced pieces of tecnology the future of mankind is in great danger, as the Earth has been attacked by a misterious alien force. To finally end this war, humans develop the two most advanced spaceships with the most powerful weapons ever created in a hope to repel the alien threat forever. 
 
 ## Enemies
+Name should be the photo or sprite
 
-* normal wave moving small ones: 
-they come in groups of 4 and move up and down in wave like motion. the sprites spins
-
-* powerup ship. alones, moves in single direction. when killed leves powerup start in S  poweup
-
-* long airplanes with gold wings
-grups of 3 in triangle formation or 5 same formation . one inm front to lined up back. dont seem to fire. spites moves like tilting air plane
-
-
-* green smapwmer
-spamed 3 green flys, sprites open and closes
-
-* green flys
-groups of 3 moves strait foward and at the end of screen they turn back. the lastone moves first and soo on. no sprie movement
-
-* round turrets  
-open to fire. 3 sphere proyectiles, ups and sideways. sprites opnes and closes
-
-* silver spaceships with blue and red motor 
-line formation groups of 4. sprites spins
-
-* yellow little flyes
-groups of 4. up and down loop move and the foward. sprite spins 
-
-* spefere like spaceships
-fires 1 blue ball. slow movement toward the player. the fire shots in the direction of the player
-
-* ground tanks
-moves in the ground 
-
-* missile launching airplanes
-moves in groups of two ships, perfectliy aling, goes foward lauches missils and the turns back. prites turns back.
-
-* circular shape shiops
-groups of 5 move fowarn and turn back
-
-* lunar worms
-wiggle ups and then spirts 3 fire balls, one up and two sideways, sprites moves up and wiggle
-
-* green airplanes
-group of 3 move a little up and down, spiretes tiltes.
-
-* small turrets 
-aims at you and fires. sprite movemnt aiming.
-
-* big turrets
-fires single lasser up front.
+| Name | Groups | Action or Movement| Fire | Sprite movement| Observation |
+|------|--------|----------|------|----------------|-------------|
+|normal wave moving small one | they come in groups of 4 | move up and down in wave like motion| --- | the sprites spins| --- |
+| powerup ship| alones | moves in single direction toward player | --- | tilting to players direction | when killed leaves powerup start in S poweup |
+| long airplanes with gold wings | groups of 3 in triangle formation or 5 same formation. One inm front to lined up back | --- | NONE | spites moves like tilting air plane |
+|green smapwmer|alone|spamed 3 green flys|none| sprites open and closes|
+|green flys| groups of 3| moves strait foward and at the end of screen they turn back| none | no sprie movement| the lastone moves first and soo on|
+|round turrets| alone | open to fire| 3 sphere proyectiles, ups and sideways| sprites opnes and closes|
+|silver spaceships with blue and red motor |line formation groups of 4| | | sprites spins| |
+|yellow little flyes| groups of 4| up and down loop move and the foward| | sprite spins | | 
+|spefere like spaceships | alone | slow movement toward the player |fires 1 blue ball, the fire shots in the direction of the player| | |
+|ground tanks|alone||moves in the ground| --- | |
+|missile launching airplanes| moves in groups of two ships, perfectliy alinged| goes foward lauches missils and the turns back| missils, two. not at the same time, consecutive| prites turns back||
+|circular shape ships| groups of 5 |move fowarnd and turn back| --- | ---| ---|
+|lunar worms| alone |wiggle ups and then spirts 3 fire balls, goes down|fires 3 fire balls, one up and two sideways| sprites moves up and wiggle| |
+|green airplanes| group of 3 | move a little up and down| ---| spiretes tiltes| |
+| small turrets | ---| aims at you and fires| fire ---| sprite movemnt aiming| |
+|big turrets| alone | no | fires single lasser up front| no||
 
 * mother ships spamer
 * child shils circular and blue lines
