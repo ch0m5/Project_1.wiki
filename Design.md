@@ -6,7 +6,7 @@ the game difficulty is moderate and it was considered with great asthetics for t
 
 the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
 
-Deadly and unknown alien forces are threatening to destroy the galaxy and the player must stop them! (The plot was quite poor in some of these games as the main focus is on the action).
+
 
 ## Enemies
 
