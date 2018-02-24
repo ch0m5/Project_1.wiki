@@ -34,8 +34,8 @@ Name should be the photo or sprite
 circular moving patern and then opens the 4 shields and the core start shooting while  s`pining resulting in a  in spiral shape fire patern. thes the oporntunity to hit the core
 
 ## Levels
-in all levels the playes encounters score bonuses and powerups.
-The player losses a life if it touches an enemy proyectile, enemy ship or the levels walls
+
+In all levels the player encounters score bonuses and power-ups. The ship losses a life if it touches an enemy projectile, enemy ship or the level walls.
 
 The game consists of 7 levels:
 1. The moon: 
