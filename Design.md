@@ -2,12 +2,6 @@
 
 In close future mankind has developed the sufficient technology to conquer space. Even tough humans have developed such advanced pieces of tecnology the future of mankind is in great danger, as the Earth has been attacked by a misterious alien force. To finally end this war, humans develop the two most advanced spaceships with the most powerful weapons ever created in a hope to repel the alien threat forever. 
 
-the game difficulty is moderate and it was considered with great asthetics for the time it came up.
-
-the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
-
-
-
 ## Enemies
 
 * normal wave moving small ones: 
