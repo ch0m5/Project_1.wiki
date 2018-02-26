@@ -1,6 +1,7 @@
 # UI
+You can find the UI imatges in our [repository](). -> Link not yet added
 
-
+The game starts with black screen showing the NEO GEO and SNK (Shin Nihon Kikaku) logos, and as long as a coin is not inserted, a loop follows:
 
 - [ ] UI (15%):
 - [ ] Workflow of menus: attract player, high scores, end game, etc.
