@@ -5,33 +5,31 @@ In close future mankind has developed the sufficient technology to conquer space
 ## Enemies
 Name should be the photo or sprite
 
-| Name | Groups | Action or Movement| Fire | Sprite movement| Observation |
-|------|--------|----------|------|----------------|-------------|
-|normal wave moving small one | they come in groups of 4 | move up and down in wave like motion| --- | the sprites spins| --- |
-| powerup ship| alones | moves in single direction toward player | --- | tilting to players direction | when killed leaves powerup start in S poweup |
-| long airplanes with gold wings | groups of 3 in triangle formation or 5 same formation. One inm front to lined up back | --- | NONE | spites moves like tilting air plane |
-|green smapwmer|alone|spamed 3 green flys|none| sprites open and closes|
-|green flys| groups of 3| moves strait foward and at the end of screen they turn back| none | no sprie movement| the lastone moves first and soo on|
-|round turrets| alone | open to fire| 3 sphere proyectiles, ups and sideways| sprites opnes and closes|
-|silver spaceships with blue and red motor |line formation groups of 4| | | sprites spins| |
-|yellow little flyes| groups of 4| up and down loop move and the foward| | sprite spins | | 
-|spefere like spaceships | alone | slow movement toward the player |fires 1 blue ball, the fire shots in the direction of the player| | |
-|ground tanks|alone||moves in the ground| --- | |
-|missile launching airplanes| moves in groups of two ships, perfectliy alinged| goes foward lauches missils and the turns back| missils, two. not at the same time, consecutive| prites turns back||
-|circular shape ships| groups of 5 |move fowarnd and turn back| --- | ---| ---|
-|lunar worms| alone |wiggle ups and then spirts 3 fire balls, goes down|fires 3 fire balls, one up and two sideways| sprites moves up and wiggle| |
-|green airplanes| group of 3 | move a little up and down| ---| spiretes tiltes| |
-| small turrets | ---| aims at you and fires| fire ---| sprite movemnt aiming| |
-|big turrets| alone | no | fires single lasser up front| no||
-
-* mother ships spamer
-* child shils circular and blue lines
-* red dot launcher
-* extendable arm
-* flying turret
-* boss a core surrounded by 4 semi circular piecess. 
-* boss pattern: the cocection  of the pieces moves levaing a space you can fire. the whole boss moves arround in a 
-circular moving patern and then opens the 4 shields and the core start shooting while  s`pining resulting in a  in spiral shape fire patern. thes the oporntunity to hit the core
+| Name | Groups | Action or Movement| Fire | Sprite movement| Observation | 
+|------|--------|----------|------|----------------|-------------| 
+|normal wave moving small one | Groups of 4 | Move up and down in wave like motion| --- | Sprites spins| --- | 
+|power-up ship| Alone | Single direction toward player | --- | down, up, and then back| When killed leaves power-up, start in S power-up |
+|long airplanes with gold wings | Groups of 3 or 6 in different formations | --- | None | Sprites tilting airplane | --- | 
+|green spawner| Alone | Spams 4 green flies | None | Sprite open and close | --- | 
+|green flies| Group of 4 | Moves straight forward, at the end of the screen they turn back | None | Turning back | The last one moves first and so on | 
+|round turrets| Alone | Open to fire | 3 sphere projectiles, up and sideways | Open and closes| 
+|silver spaceships with blue and red motor | Groups of 4| Moves forward | --- | Spins| --- | 
+|yellow little flies| Groups of 4 | Up, down with a loop move and then forward| --- | Spins | --- | 
+|sphere like spaceships | Alone | Slow movement toward the player | 1 blue ball, the fire goes in the direction of the player | Fire on the motor turns off and on | --- | 
+|ground tanks| Alone | Moves in the ground | 3 red spheres | Top turret spins | --- | 
+|missile launching airplanes | Groups of 2 or 3 ships, perfectly aligned | forward, launches missiles and then turns back | First missile then fires second one | Sprites turns back | Ships moves on different directions | 
+|circular shape ships| Groups of 5 | Move forward and turn back| --- | ---| --- | 
+|lunar worms| Alone | Wiggles ups, then spits 3 balls, wiggles down| Fires 3 balls, one up and two sideways| Moves up and wiggle| Projectiles are different and spins| 
+|green airplanes| Group of 3 | Moves a bit up and down| ---| Tilts| --- | 
+|small turrets | --- | Aims at you | fire ---| Aiming| --- | 
+|big turrets| Alone | No | Fires single laser | No| --- | 
+|red stripes ships| Group # | Wave like motion |--- | --- | --- | 
+|mother ships spawner| Alone | Straight line movement in different directions| Single green laser| Open and closes hatch | Spawns 6 enemy flying drones|
+|child circular and blue lines (drones)| Group of 6 | Circular motion around mother ship | --- | Tilts | --- | 
+|red dot launcher | Alone | Rides on the ground | Fires multiple red dots up, they fall down | Cannon on back moves | --- | 
+|extendable arm| Alone | Up and down| Green laser | Extendable arm up and down| Height of turret follows player position| 
+|flying turret | Alone | --- | Blue circles in “x” shape | Engine spins| --- | 
+|boss a core surrounded by 4 semi circular pieces | Alone | Circular moving pattern and then opens the 4 shields | The core start shooting blue spheres while spinning resulting in an in spiral shape fire pattern | Core spins, outer ring spins and opens in 4 parts| Core needs to be hit to damage |
 
 ## Levels
 
