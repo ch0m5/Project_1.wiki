@@ -30,6 +30,14 @@ Name should be the photo or sprite
 |![extendable arm](https://github.com/ch0m5/Project_1/blob/enemies-img/enemies%20img/extendable%20arm.PNG?raw=true)| Alone | Up and down| Green laser | Extendable arm up and down| Height of turret follows player position| 
 |![flying turret ](https://github.com/ch0m5/Project_1/blob/enemies-img/enemies%20img/flying%20turret.PNG?raw=true)| Alone | --- | Blue circles in “x” shape | Engine spins| --- | 
 |![boss a core surrounded by 4 semi circular pieces](https://github.com/ch0m5/Project_1/blob/enemies-img/enemies%20img/First%20Boss.PNG?raw=true) | Alone | Circular moving pattern and then opens the 4 shields | The core start shooting blue spheres while spinning resulting in an in spiral shape fire pattern | Core spins, outer ring spins and opens in 4 parts| Core needs to be hit to damage |
+| doble motor | Alone | Foward | --- |Tilts and Turn Back| Come from the backround|
+| Ground Moving Turrets | Alone | Fire and Follow the player walking on ground| Blue spheres| walking and aiming | Walking followinf the player |
+| Energy beam | Alone | energy beam blocker ??| --- | going up | -- |
+| elevtor turrets | No | Fireand aim | Yellow Spheres| appearing and isapearing | --- |
+| Sub boss lvl 2| Alone | back and foward | blu spheres | screww turns | --- |
+| spawner | Alone | spawns enemy ? | no | no | --- | 
+| enemy misisile | --- | --- | ---- | ---- | --- |
+| Boss Level2 | Alone | Up and down,  pillar movement,| 2 Laser |  
 
 ## Levels
 
