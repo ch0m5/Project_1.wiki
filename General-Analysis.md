@@ -59,7 +59,10 @@ The genre was very popular at the time. Some similar games were:
 
 
 ### Market positioning
-???
+The market positioning is to define where your product or service is in relation to others that offer similar items or services in the market.
+A well done market positioning implies that your product is seen as unique.
+
+In a the videogame industry...
 
 
 
