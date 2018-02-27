@@ -9,7 +9,7 @@ The origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game
 
 _Spacewars!_
 
-later on, games like  Space Invaders (1978) and Asteroids (1979) became viral popularicing the genre. by the 80s and the 90s this genre became popular encoraging developers to create a huge variety of  shoot'em up games, specially in japan.
+Later on, games like  Space Invaders (1978) and Asteroids (1979) became viral popularicing the genre. By the 80s and the 90s this genre became popular encouraging developers to create a huge variety of  shoot'em up games, specially in Japan.
 
 ![Space Invaders](http://www.retrokroker.com/wp-content/uploads/2016/04/Space-invaders-1024x768.jpg)
 
