@@ -3,7 +3,7 @@ Andro Dunos is a shoot'em up, which means that it involves constant movement and
 
 ### Genre History
 
-the origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. it was eventually released on arcades in the 70s.
+The origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. it was eventually released on arcades in the 70s.
 
 ![Spacewars!](http://4.bp.blogspot.com/-KbiY-78DWZw/TyEwp8mplLI/AAAAAAAAAHM/NHsCIPS1G7I/s1600/dec_spacewar.full.jpg)
 
