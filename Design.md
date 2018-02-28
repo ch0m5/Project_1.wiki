@@ -30,14 +30,32 @@ Name should be the photo or sprite
 |![extendable arm](https://github.com/ch0m5/Project_1/blob/enemies-img/enemies%20img/extendable%20arm.PNG?raw=true)| Alone | Up and down| Green laser | Extendable arm up and down| Height of turret follows player position| 
 |![flying turret ](https://github.com/ch0m5/Project_1/blob/enemies-img/enemies%20img/flying%20turret.PNG?raw=true)| Alone | --- | Blue circles in “x” shape | Engine spins| --- | 
 |![boss a core surrounded by 4 semi circular pieces](https://github.com/ch0m5/Project_1/blob/enemies-img/enemies%20img/First%20Boss.PNG?raw=true) | Alone | Circular moving pattern and then opens the 4 shields | The core start shooting blue spheres while spinning resulting in an in spiral shape fire pattern | Core spins, outer ring spins and opens in 4 parts| Core needs to be hit to damage |
-| doble motor | Alone | Foward | --- |Tilts and Turn Back| Come from the backround|
-| Ground Moving Turrets | Alone | Fire and Follow the player walking on ground| Blue spheres| walking and aiming | Walking followinf the player |
-| Energy beam | Alone | energy beam blocker ??| --- | going up | -- |
-| elevtor turrets | No | Fireand aim | Yellow Spheres| appearing and isapearing | --- |
-| Sub boss lvl 2| Alone | back and foward | blu spheres | screww turns | --- |
-| spawner | Alone | spawns enemy ? | no | no | --- | 
-| enemy misisile | --- | --- | ---- | ---- | --- |
-| Boss Level2 | Alone | Up and down,  pillar movement,| 2 Laser |  
+| double motor | Alone | Forward | --- |Tilts and Turn Back| Come from the background|
+| Ground Moving Turrets | Alone | Fire and Follow the player walking on ground| Blue spheres| Walking and aiming | Walking follows the player |
+| Energy beam | Alone | Energy beam blocker ??| --- | Going up | -- |
+| elevator turrets | No | Fire and aim | Yellow Spheres| Appearing and disappearing | --- |
+| Sub boss lvl 2| Alone | Back and forward | Blue spheres | Gears turns | --- |
+| spawner | Alone | Spawns enemy | No | No | --- | 
+| enemy missile | --- | --- | ---- | ---- | --- |
+| Boss Level2 | Alone | Up and down,  pillar movement,| 2 Laser |  Shakes, gears spinning, up and down movement| Damages applies to main turret|
+| pebbles | Groups | Forward in a wave like motion|No|No|---|
+| parasite | Alone| Forward movement|Yellow spheres| Tail and head movement|---|
+|3 eye worm|Alone|Stays in position |3 fire spheres|Wiggles and open mouth to fire| ---|
+| acaro alienigena | Groups| Straight line forward| No| Opening and moving blades| Appearing in waves|
+| Tumor | Alone| Move up and stays in position | No| Tremble| ---|
+| Sperm|| Alone | Straight forward| Red spheres | Head and tail Wiggles| First movement slow, then it goes fast| 
+| flying worm | Alone| Slow movement. Wave like movement up and down| No| Turning around| ---|
+| pupa| Alone | Jumping movement through the screen | No | Wiggle| Comes in waves|
+| mostquito| Alone | Forward in wave like movement| Extends tongue| Wings, head and tongue out | Stops near player to extend tongue| 
+| piojo | Alone | Moves diagonally| No | Tail and Mouth| comes in waves|
+|sphere alien| Alone | Forward to middle screen and the goes back| Groups of 3 red spheres 3, 3 shots| Yes??? | Comes in Waves|
+|libelula alien| Alone | Short movement to player| 8 Yellow spheres, circular shot| Opening fire hatch| Comes in waves|
+|brown tumor| Groups| Shots| Fire 1 Yellow laser| Opens Hatch| ---|
+| regular ship in alien form| Groups | Straight line and Circular Motion| No | Changing direction| --| 
+| bees | Alone| Fall from above, charge at you | No | Wiggle| Comes in Waves|
+| green swim| Groups| Swimming motion up| No| Legs move like swimming| Comes in Waves| 
+| Boss lvl 3 | Alone | Mostly static, Arms stretch, up and down | Yellow Spheres with gravity | Eyes closes, Heart beat, Head opens|  First Head must be shot to damage, arms aims at players ship. Head opens and start shooting projectiles|
+|
 
 ## Levels
 
