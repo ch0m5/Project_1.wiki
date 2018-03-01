@@ -67,6 +67,13 @@ As we know, the videogame industry was "launched" with Atari by Nolan Bushnell i
 
 
 # Technical profile
+### Machines that run Andro Dunos
+
+
+
+
+
+
 por lo que he visto de los ejemplos que ha dicho rick, tenemos que dar aspectos tecnicos de la consola y juego por lo que he visto. como esta para arcade y para consola he puesto aqui enlaces de ambas cosas.
 
 the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
