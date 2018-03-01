@@ -88,11 +88,17 @@ technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main
 
 # History of the game 
 Andro Dunos was developed by Japanese software company Visco Corporation and published in 1992 by SNK Corporation. 
-Visco was founded by Tetsuo Akiyama in 1982. The company originally developed various games mainly for Arcade machines developed by Taito and other platforms such as NES, Nintendo 64 or NeoGeo.
+Visco was founded by Tetsuo Akiyama in 1982. The company originally developed various games for Arcade machines developed by Taito and other platforms such as NES, Nintendo 64 or NeoGeo.
 Nowadays Visco manufactures gambling electronic devices such as Slot machines.
 
-Andro Dunos was released both for the Neo Geo MVS (Arcade version) and the Neo Geo AES (home console version).The game was released at the same time both in Japan and USA.
+Andro Dunos was released both for the Neo Geo MVS (Arcade version) and the Neo Geo AES (home console version).The game was released at the same time both in Japan and USA. For more info about MVS and AES, check the Technical Profile point of this Wiki page.
 
+### Original development Team
+* Producer: Tetsuo Akyiama
+* Director: Don Gabacho
+* Assistant Director:Keisuke Usami
+* Programmer: R.Mutoh (Danna City)
+* Character design: Yuji Masuda, Tel.Y Yasushi
 
 Version of release: 7.17.92
 Date of Release: July 17, 1992.
