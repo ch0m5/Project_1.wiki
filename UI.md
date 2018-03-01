@@ -6,7 +6,7 @@ The game starts with black screen showing the NEO GEO logo, the version currentl
 
 ![Neo_Geo](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/0.neo_geo.png)
 
-
+![Neo_Geo](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/0.visco_games.png)
 
 
 - [ ] UI (15%):
