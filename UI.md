@@ -1,6 +1,6 @@
 You can find the UI imatges in our [repository](). -> Link not yet added
 
-# Menu Workflow~
+# Menu Workflow
 
 ## Title Screen
 The game's intro follows a constant loop, which starts with a black screen showing the NEO GEO logo, the version currently in use and the SNK (Shin Nihon Kikaku) logo. Afterwards, the Visco Games logo appears, and subsequently three more screens show: A gameplay sequence, a title screen, and a player scoreboard. All three of them are directly related to the same stage of the game, which changes in every sequence of this 3 screens with 3 stages being shown total on every loop.
