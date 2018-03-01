@@ -101,6 +101,7 @@ Andro Dunos was released both for the Neo Geo MVS (Arcade version) and the Neo G
 * Character design: Yuji Masuda, Tel.Y Yasushi
 
 Version of release: 7.17.92
+
 Date of Release: July 17, 1992.
 
 
