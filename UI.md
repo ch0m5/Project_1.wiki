@@ -10,44 +10,52 @@ If at any given moment of the loop a coin is inserted, the game skips to the mai
 ### Loop:
 1. NEO GEO + Visco Games
 
-![Neo_Geo](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/0.neo_geo.png)
-![Visco_Games](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/0.visco_games.png)
+![Neo_Geo](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/0.neo_geo.png)
+![Visco_Games](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/0.visco_games.png)
 
 2. Gameplay + Title + Scoreboard (Stage 2)
 
-![gameplay_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/1_1_gameplay.png)
-![menu_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/1_2_menu.png)
-![scoreboard_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/1_3_scoreboard.png)
+![gameplay_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/1_1_gameplay.png)
+![menu_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/1_2_menu.png)
+![scoreboard_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/1_3_scoreboard.png)
 
 3. NEO GEO + Visco Games
 4. Gameplay + Title + Scoreboard (Stage 4)
 
-![gameplay_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/2_1_gameplay.png)
-![menu_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/2_2_menu.png)
-![scoreboard_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/2_3_scoreboard.png)
+![gameplay_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/2_1_gameplay.png)
+![menu_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/2_2_menu.png)
+![scoreboard_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/2_3_scoreboard.png)
 
 5. NEO GEO + Visco Games
 6. Gameplay + Title + Scoreboard (Stage 1)
 
-![gameplay_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/3_1_gameplay.png)
-![menu_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/3_2_menu.png)
-![scoreboard_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots_Small/3_3_gameplay.png)
+![gameplay_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_1_gameplay.png)
+![menu_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_2_menu.png)
+![scoreboard_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_3_gameplay.png)
 
 7. Return to step 1.
 
 ## Main Menu
-When a coin is inserted, the player enters the main menu screen where a text pops up in intervals telling the player to press the 1st player button to start. This screen has a timer below, if 30 seconds pass the game starts automatically, but the timer can be reset by inserting another coin, and if such event happens, the pop up text will change and offer the possibility for a second player to join by pressing the 2nd player button instead.
+When a coin is inserted, the player enters the main menu screen where a text pops up in intervals telling the player to press the 1st player button to start. This screen has a timer below, if 30 seconds pass the game starts automatically, but the timer can be reset by inserting another coin, and if such event happens, the pop up text will change and offer the possibility for a second player to join by pressing the 2nd player button instead. Every time a player joins or revives voluntarily after dying without extra lives left, a coin is wasted .
 
-AT ANY POINT
+![1P](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/1.%201P_Player_Start.png)
+![2P](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/2.%202P_Player_Start.png)
 
+When the game starts, a tutorial video shows the different controls and usable features. Afterwards, an intro cutscene of the 1st player's ship launching into space from a hangar plays. If the 2nd player joined at any point before this sequence, his ship will also be shown in it. Both can be skipped by pressing the fire weapon button (one time each).
 
-When the game starts, a tutorial video shows the different controls and usable features. Afterwards, an intro sequence of the 1st player's ship launching into space from a hangar plays. If the 2nd player joined at any point before this sequence, his ship will also be shown.
+![Tutorial](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/3.%20Tutorial.png)
+![1P Intro](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/4.%20Intro_1P.png)
+![2P Intro](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/5.%20Intro_2P.png)
 
+Then, the 1st stage title screen appears before the playable part starts.
 
+![1st Stage](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/6.%20Stage_1_Moon.png)
 
-Then, the 1st stage title screen appears before the playable part starts, where the 1st player is given control of his ship. If a 2nd player joined before hand, both appear, nonetheless if he didn't he still can do so at any point by inserting a coin (if there's none left to use) and pressing the 2nd player button.
+Finally, the 1st player is given control of his ship when it appears. If a 2nd player joined beforehand, both appear, nonetheless if he didn't he still can do so at any point by inserting a coin (if there's none left to use) and pressing the 2nd player button.
 
-
+![Insert Coin](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/7.%20Insert_Coin.png)
+![Press 2P Button](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/8.%20Press_2P.png)
+![2P Gameplay](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/9.%202P_Gameplay.png)
 
 
 - [ ] UI (15%):
