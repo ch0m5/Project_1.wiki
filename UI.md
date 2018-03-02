@@ -36,9 +36,19 @@ If at any given moment of the loop a coin is inserted, the game skips to the mai
 7. Return to step 1.
 
 ## Main Menu
-When a coin is inserted, the player enters the main menu screen which shows the game title and a prompt text for the user to start playing, with a timer. If 30 seconds pass the game starts automatically, but the timer can be reset by inserting another coin, and if such event happens, the prompt text will change and offer the possibility for a second player to join.
+When a coin is inserted, the player enters the main menu screen where a text pops up in intervals telling the player to press the 1st player button to start. This screen has a timer below, if 30 seconds pass the game starts automatically, but the timer can be reset by inserting another coin, and if such event happens, the pop up text will change and offer the possibility for a second player to join by pressing the 2nd player button instead.
 
-When the game starts, a tutorial video shows the different controls and player-usable features. Afterwards, an intro sequence of the player's ship launching from a hangar plays, ending with a final Stage 1: ? screen before the playable level starts, where the player's ship appears and he is given control of it.
+AT ANY POINT
+
+
+When the game starts, a tutorial video shows the different controls and usable features. Afterwards, an intro sequence of the 1st player's ship launching into space from a hangar plays. If the 2nd player joined at any point before this sequence, his ship will also be shown.
+
+
+
+Then, the 1st stage title screen appears before the playable part starts, where the 1st player is given control of his ship. If a 2nd player joined before hand, both appear, nonetheless if he didn't he still can do so at any point by inserting a coin (if there's none left to use) and pressing the 2nd player button.
+
+
+
 
 - [ ] UI (15%):
 - [ ] Workflow of menus: attract player, high scores, end game, etc.
