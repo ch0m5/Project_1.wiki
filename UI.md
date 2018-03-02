@@ -35,6 +35,10 @@ If at any given moment of the loop a coin is inserted, the game skips to the mai
 
 7. Return to step 1.
 
+## Main Menu
+When a coin is inserted, the player enters the main menu screen which shows the game title and a prompt text for the user to start playing, with a timer. If 30 seconds pass the game starts automatically, but the timer can be reset by inserting another coin, and if such event happens, the prompt text will change and offer the possibility for a second player to join.
+
+When the game starts, a tutorial video shows the different controls and player-usable features. Afterwards, an intro sequence of the player's ship launching from a hangar plays, ending with a final Stage 1: ? screen before the playable level starts, where the player's ship appears and he is given control of it.
 
 - [ ] UI (15%):
 - [ ] Workflow of menus: attract player, high scores, end game, etc.
