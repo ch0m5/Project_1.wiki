@@ -68,7 +68,8 @@ As we know, the videogame industry was "launched" with Atari by Nolan Bushnell i
 
 # Technical profile
 ### Machines that run Andro Dunos
-
+Andro Dunos was developed for both MVS and AES versions of the NeoGeo, a machine to run games developed by SNK.
+It's important to note that the NeoGeo MVS (Multi Video System) was the Arcade version and that the NeoGeo AES (Advanced Entertainment System) was a console to play at home those games that were run in the NeoGeo Arcades.
 
 
 
