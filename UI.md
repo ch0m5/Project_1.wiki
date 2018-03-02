@@ -67,7 +67,7 @@ When both players are dead and out of lives (or only one if playing alone), shor
 
 
 
-If the large "CONTINUE?" timer reaches 0, the stage and game will both quit and a "GAME OVER" message will appear on screen. If any of the two players have a score worth a position on the scoreboard, he will be able to write his initials on a menu before the title screen loop starts, specifically with the Visco Games screen followed by one of the 3 stages possible.
+If the large "CONTINUE?" timer reaches 0, the stage and game will both quit and a "GAME OVER" message will appear on screen. If any of the two players have a score worth a position on the scoreboard, he will be able to write his initials on a menu before the title screen loop starts, specifically with the Visco Games screen followed by one of the 3 possible stages.
 
 
 
