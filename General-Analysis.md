@@ -62,9 +62,8 @@ The genre was very popular at the time. Some similar games were:
 The market positioning is to define where your product or service is in relation to others that offer similar items or services in the market.
 A well done market positioning implies that your product is seen as unique.
 
-As we know, the videogame industry was "launched" with Atari by Nolan Bushnell in 1972. Obviously at that time there wasn't a large range of games but as time went by, more and more games were being created.          .. (yo, xavi marin, acabo este apartado!)
-
-
+As we know, the videogame industry was "launched" with Atari by Nolan Bushnell in 1972. Obviously at that time there wasn't a large range of games but as time went by, more and more games were being created.
+When Andro Dunos was launched... 
 
 # Technical profile
 ### Machines that run Andro Dunos
