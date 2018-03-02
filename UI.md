@@ -3,35 +3,36 @@ You can find the UI imatges in our [repository](). -> Link not yet added
 # Menu Workflow
 
 ## Title Screen
-The game's intro follows a constant loop, which starts with a black screen showing the NEO GEO logo, the version currently in use and the SNK (Shin Nihon Kikaku) logo. Afterwards, the Visco Games logo appears, and subsequently three more screens show: A gameplay sequence, a title screen, and a player scoreboard. All three of them are directly related to the same stage of the game, which changes in every sequence of this 3 screens with 3 stages being shown total on every loop.
+The game's intro follows a constant loop, which starts with a black screen showing the NEO GEO logo, the version currently in use and the SNK (Shin Nihon Kikaku) logo. Afterwards, the Visco Games logo appears, and subsequently three more screens show: A gameplay sequence, a title screen, and a player top 10 scoreboard. All three of them are directly related to the same stage of the game, which changes in every sequence of this 3 screens with 3 stages being shown total on every loop.
 
 If at any given moment of the loop a coin is inserted, the game skips to the main menu screen.
 
 ### Loop:
+
 1. NEO GEO + Visco Games
 
 ![Neo_Geo](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/0.neo_geo.png)
 ![Visco_Games](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/0.visco_games.png)
 
-2. Gameplay + Title + Scoreboard (Stage 2)
+2. Gameplay + Title + Scoreboard (Stage 1)
+
+![gameplay_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_1_gameplay.png)
+![menu_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_2_menu.png)
+![scoreboard_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_3_gameplay.png)
+
+3. NEO GEO + Visco Games
+4. Gameplay + Title + Scoreboard (Stage 2)
 
 ![gameplay_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/1_1_gameplay.png)
 ![menu_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/1_2_menu.png)
 ![scoreboard_1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/1_3_scoreboard.png)
 
-3. NEO GEO + Visco Games
-4. Gameplay + Title + Scoreboard (Stage 4)
+5. NEO GEO + Visco Games
+6. Gameplay + Title + Scoreboard (Stage 4)
 
 ![gameplay_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/2_1_gameplay.png)
 ![menu_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/2_2_menu.png)
 ![scoreboard_2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/2_3_scoreboard.png)
-
-5. NEO GEO + Visco Games
-6. Gameplay + Title + Scoreboard (Stage 1)
-
-![gameplay_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_1_gameplay.png)
-![menu_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_2_menu.png)
-![scoreboard_3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Intro_Loop_Screenshots/3_3_gameplay.png)
 
 7. Return to step 1.
 
@@ -56,6 +57,18 @@ Finally, the 1st player is given control of his ship when it appears. If a 2nd p
 ![Insert Coin](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/7.%20Insert_Coin.png)
 ![Press 2P Button](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/8.%20Press_2P.png)
 ![2P Gameplay](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/9.%202P_Gameplay.png)
+
+## Continue?
+While playing, if there are two players and only one of them dies, he will have an individual 10 second countdown (9->0, 0 included) while the other still plays, if a coin is used he will revive with 2 extra lives, bonus firepower and the score restarted to 0, otherwise if the 10 second timer expires he will be "removed" from the game until he joins again. There is really no difference between reviving within the timer limit or later on.
+
+
+
+When both players are dead and out of lives (or only one if playing alone), shortly after dying the game will freeze and display a large "CONTINUE?" text with a 10 second countdown below, which can be skipped by 1 second for every time you press the fire button. If a coin is used for the 1st or 2nd player, the game resumes with the player which button has been pressed with the reviving bonuses (unless it's the 2nd player joining for the first time).
+
+
+
+If the large "CONTINUE?" timer reaches 0, the stage and game will both quit and a "GAME OVER" message will appear on screen. If any of the two players have a score worth a position on the scoreboard, he will be able to write his initials on a menu before the title screen loop starts, specifically with the Visco Games screen followed by one of the 3 stages possible.
+
 
 
 - [ ] UI (15%):
