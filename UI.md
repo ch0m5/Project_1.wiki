@@ -101,13 +101,7 @@ After the last boss is defeated, the credits start to roll:
 ![Credits3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/3.%20Programmer.png)
 ![Credits6](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/6.%20Special_Thanks_2.png)
 
-
-
-
-
-
-
-(*From left to right, row by row*)
+(*Top to bottom, read column by column*)
 
 After the credits end, the game starts over again from the first stage.
 
