@@ -93,13 +93,19 @@ If the large "CONTINUE?" timer reaches 0, the stage and game will both quit and 
 After the last boss is defeated, the credits start to roll:
 
 ![Credits1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/1.%20Andro_Dunos.png)
-![Credits2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/2.%20Directors.png)
-![Credits3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/3.%20Programmer.png)
 ![Credits4](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/4.%20Character_Design.png)
-![Credits5](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/5.%20Special_Thanks_1.png)
-![Credits6](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/6.%20Special_Thanks_2.png)
 ![Credits7](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/7.%20Presented.png)
+![Credits2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/2.%20Directors.png)
+![Credits5](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/5.%20Special_Thanks_1.png)
 ![Credits8](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/8.%20Next_Stage.png)
+![Credits3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/3.%20Programmer.png)
+![Credits6](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/6.%20Special_Thanks_2.png)
+
+
+
+
+
+
 
 (*From left to right, row by row*)
 
