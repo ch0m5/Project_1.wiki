@@ -109,10 +109,20 @@ After the credits end, the game starts over again from the first stage.
 
 ![HUD1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/1.%20HUD.png)
 ![HUD2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/2.%20HUD.png)
+
+* Power levels: There are 4 powers with a level counter each, higher level = stronger power. Each "Type" presents a different power variance (see below).
+* Weapon: Charged special attack that deals lots of damage in an area and changes depending on the current "Type" equipped.
+
 ![HUD3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/3.%20HUD.png)
 ![HUD4](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/4.%20HUD.png)
+
+
+
 ![HUD5](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/5.%20HUD.png)
 ![HUD6](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/6.%20HUD.png)
+
+
+
 ![HUD7](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/7.%20HUD.png)
 ![HUD8](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/8.%20HUD.png)
 
