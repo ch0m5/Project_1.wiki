@@ -111,6 +111,10 @@ Controls:
 
 ![Neo Geo MVS controls](http://pre05.deviantart.net/c69a/th/pre/i/2017/078/c/b/neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t612.jpg)
 
+Curiosities:
+* Andro Dunos is one of the smallest games in terms of memory (thirty-four megabits only)
+* Andro Dunos is by far the tinyest shooting game ever made for the system of SNK.
+
 info [here](https://wiki.neogeodev.org/index.php?title=Andro_Dunos)
 
 technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main_Page)
