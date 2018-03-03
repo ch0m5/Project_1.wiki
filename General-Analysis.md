@@ -62,9 +62,10 @@ The genre was very popular at the time. Some similar games were:
 The market positioning is to define where your product or service is in relation to others that offer similar items or services in the market.
 A well done market positioning implies that your product is seen as unique.
 
-As we know, the videogame industry was "launched" with Atari by Nolan Bushnell in 1972. Obviously at that time there wasn't a large range of games but as time went by, more and more games were being created.
-When Andro Dunos was launched.. 
+As we know, the videogame industry strated with Atari by Nolan Bushnell in 1972. Obviously at that time there wasn't a large range of games but as time went by, more and more games were being created.
+When Andro Dunos was launched in 1992 there already existed some important videogames as "Street Figther 2", "Mortal Kombat", Super Mario World", "Sonic the Hedgehog", etc... that's why Ando Dunos hadn't a huge impact, there was a lot of good competitiveness between them and, as we know, we are who determine the market when we have to decide between one game or another!
 
+ 
 # Technical profile
 ### The Neo Geo
 Andro Dunos was developed for both MVS and AES versions of the NeoGeo, which is an Arcade machine developed by SNK. Shortly after the release of the Arcade cabinets, SNK developed the Neo Geo home console Neo Geo AES.
