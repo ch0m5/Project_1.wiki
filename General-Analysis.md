@@ -79,35 +79,35 @@ As we will be making a tribute of the Andro Dunos Arcade version, here are the h
 ![Neo Geo MVS Arcade cabinet top](https://www.arcadeworks.net/image/cache/data/neo_geo_mvs_carts-700x258.jpg)
 
 CPU: Motorola 680000
-*Bit instructions: 16/32 bits
-*Clockrate: 12MHz
+* Bit instructions: 16/32 bits
+* Clockrate: 12MHz
 
 Coprocessor: 8-bit Zilog-80A
-*Clockrate: 2.5MHz
+* Clockrate: 2.5MHz
 
 RAM: 
-*Total RAM: 84 KB
+* Total RAM: 84 KB
 	Main VRAM: 64 KB
 	Pallette Memory: 16 KB
 	Fast Video sprite RAM: 4 KB
 
 Sound chip: Yamaha YM2610
-*Number of channels: 15
-*Master clock: 8MHz 
+* Number of channels: 15
+* Master clock: 8MHz 
 
 
 Display: Horizontal
-*Resolution: 320 x 224 pixels
-*Aspect ratio: 4:3
-*Maximum number of sprites on screen: 380
-*Screen refresh rate: 59.1856060 Hz
-*Color pallette: 65,536 colors
+* Resolution: 320 x 224 pixels
+* Aspect ratio: 4:3
+* Maximum number of sprites on screen: 380
+* Screen refresh rate: 59.1856060 Hz
+* Color pallette: 65,536 colors
 
 Controls:
-*Maximum number of players: 2
-*Gameplay: Joint screen 
-*Stick: 8-way
-*Buttons per player: 4 (A,B,C,D)
+* Maximum number of players: 2
+* Gameplay: Joint screen 
+* Stick: 8-way
+* Buttons per player: 4 (A,B,C,D)
 
 ![Neo Geo MVS controls](http://pre05.deviantart.net/c69a/th/pre/i/2017/078/c/b/neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t612.jpg)
 
