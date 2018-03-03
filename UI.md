@@ -58,6 +58,19 @@ Finally, the 1st player is given control of his ship when it appears. If a 2nd p
 ![Press 2P Button](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/8.%20Press_2P.png)
 ![2P Gameplay](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/9.%202P_Gameplay.png)
 
+## Stage Clear
+Once the final boss of a stage is defeated, a "Stage Clear" sign pops up, followed by a "Clear Bonus" that shows how many bonus balls each player has collected through the stage, getting +1000 points for each.
+
+![Stage Clear](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/1.%20Stage_Clear.png)
+![Clear Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/2.%20Clear_Bonus.png)
+![Perfect Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/3.%20Perfect_Bonus.png)
+
+If all 7 are collected it's a perfect bonus, and the player who got the most will receive some power ups. Afterwards, the players leave the stage in a white beam to the next.
+
+![Power Ups](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/4.%20Power_Up.png)
+![Power Ups 2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/5.%20Power_Up_2.png)
+![Exit](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/6.%20Exit.png)
+
 ## Continue?
 While playing, if there are two players and only one of them dies while out of extra lives, he will have an individual 10 second countdown (9->0, 0 included) while the other still plays, which prompts the dead player to join back. If a coin is used at any point after dying, he will revive with 2 extra lives, bonus firepower and the score restarted to 0. Running out of time will show a "Game Over" text for the dead player, but does not limit or affect the revival if it's used out of this time span.
 
@@ -69,11 +82,32 @@ When both players are dead and out of lives (or only one if playing alone), shor
 
 ![Continue](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/4.%20Continue.png)
 
+## Game Over
 If the large "CONTINUE?" timer reaches 0, the stage and game will both quit and a "GAME OVER" message will appear on screen. If any of the two players have a score worth a position on the scoreboard, he will be able to write his initials on a menu before the scoreboard is shown. Then, the title screen loop starts again, specifically with the Visco Games screen followed by one of the 3 possible stages.
 
 ![Game_Over](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/5.%20Game_Over.png)
 ![Name_Insert](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/6.%20Name.png)
 ![Scoreboard](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/7.%20Top_10.png)
+
+## Credits
+After the last boss is defeated, the credits start to roll:
+
+![Credits1](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/1.%20Andro_Dunos.png)
+![Credits2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/2.%20Directors.png)
+![Credits3](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/3.%20Programmer.png)
+![Credits4](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/4.%20Character_Design.png)
+![Credits5](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/5.%20Special_Thanks_1.png)
+![Credits6](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/6.%20Special_Thanks_2.png)
+![Credits7](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/7.%20Presented.png)
+![Credits8](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/8.%20Next_Stage.png)
+
+(*From left to right, 1st row then 2nd row*)
+
+After the credits end, the game starts over again from the first stage.
+
+# HUD Analysis
+
+
 
 - [ ] UI (15%):
 - [ ] Workflow of menus: attract player, high scores, end game, etc.
