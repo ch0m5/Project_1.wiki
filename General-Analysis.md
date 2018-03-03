@@ -3,7 +3,7 @@ Andro Dunos is a shoot'em up, which means that it involves constant movement and
 
 ### Genre History
 
-The origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. it was eventually released on arcades in the 70s.
+The origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. It was eventually released on arcades in the 70s.
 
 ![Spacewars!](http://4.bp.blogspot.com/-KbiY-78DWZw/TyEwp8mplLI/AAAAAAAAAHM/NHsCIPS1G7I/s1600/dec_spacewar.full.jpg)
 
@@ -63,8 +63,7 @@ The market positioning is to define where your product or service is in relation
 A well done market positioning implies that your product is seen as unique.
 
 As we know, the videogame industry strated with Atari by Nolan Bushnell in 1972. Obviously at that time there wasn't a large range of games but as time went by, more and more games were being created.
-When Andro Dunos was launched in 1992 there already existed some important videogames as "Street Figther 2", "Mortal Kombat", Super Mario World", "Sonic the Hedgehog", etc... that's why Ando Dunos hadn't a huge impact, there was a lot of good competitiveness between them and, as we know, we are who determine the market when we have to decide between one game or another!
-
+When Andro Dunos was launched in 1992 there already existed some important videogames as "Street Figther 2", "Mortal Kombat", Super Mario World", "Sonic the Hedgehog", etc... that's why Andro Dunos hadn't a huge impact, there was a lot of hard competitiveness between all of them.
  
 # Technical profile
 ### The Neo Geo
