@@ -101,7 +101,7 @@ After the last boss is defeated, the credits start to roll:
 ![Credits7](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/7.%20Presented.png)
 ![Credits8](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Credits/8.%20Next_Stage.png)
 
-(*From left to right, 1st row then 2nd row*)
+(*From left to right, row by row*)
 
 After the credits end, the game starts over again from the first stage.
 
