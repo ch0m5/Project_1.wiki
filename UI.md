@@ -59,17 +59,21 @@ Finally, the 1st player is given control of his ship when it appears. If a 2nd p
 ![2P Gameplay](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Main_Menu_Screenshots/9.%202P_Gameplay.png)
 
 ## Continue?
-While playing, if there are two players and only one of them dies, he will have an individual 10 second countdown (9->0, 0 included) while the other still plays, if a coin is used he will revive with 2 extra lives, bonus firepower and the score restarted to 0, otherwise if the 10 second timer expires he will be "removed" from the game until he joins again. There is really no difference between reviving within the timer limit or later on.
+While playing, if there are two players and only one of them dies while out of extra lives, he will have an individual 10 second countdown (9->0, 0 included) while the other still plays, which prompts the dead player to join back. If a coin is used at any point after dying, he will revive with 2 extra lives, bonus firepower and the score restarted to 0. Running out of time will show a "Game Over" text for the dead player, but does not limit or affect the revival if it's used out of this time span.
 
-
+![Continue](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/1.%20Individual_Continue.png)
+![Revive](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/2.%20Revive_Bonus.png)
+![GameOver](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/3.%20Individual_Game_Over.png)
 
 When both players are dead and out of lives (or only one if playing alone), shortly after dying the game will freeze and display a large "CONTINUE?" text with a 10 second countdown below, which can be skipped by 1 second for every time you press the fire button. If a coin is used for the 1st or 2nd player, the game resumes with the player which button has been pressed with the reviving bonuses (unless it's the 2nd player joining for the first time).
 
-
+![Continue](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/4.%20Continue.png)
 
 If the large "CONTINUE?" timer reaches 0, the stage and game will both quit and a "GAME OVER" message will appear on screen. If any of the two players have a score worth a position on the scoreboard, he will be able to write his initials on a menu before the scoreboard is shown. Then, the title screen loop starts again, specifically with the Visco Games screen followed by one of the 3 possible stages.
 
-
+![Game_Over](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/5.%20Game_Over.png)
+![Name_Insert](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/6.%20Name.png)
+![Scoreboard](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Continue_Screenshots/7.%20Top_10.png)
 
 - [ ] UI (15%):
 - [ ] Workflow of menus: attract player, high scores, end game, etc.
