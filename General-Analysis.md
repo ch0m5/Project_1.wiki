@@ -66,17 +66,50 @@ As we know, the videogame industry was "launched" with Atari by Nolan Bushnell i
 When Andro Dunos was launched.. 
 
 # Technical profile
-### Machines that run Andro Dunos
-Andro Dunos was developed for both MVS and AES versions of the NeoGeo, a machine to run games developed by SNK.
-It's important to note that the NeoGeo MVS (Multi Video System) was the Arcade version and that the NeoGeo AES (Advanced Entertainment System) was a console to play at home those games that were run in the NeoGeo Arcades.
+### The Neo Geo
+Andro Dunos was developed for both MVS and AES versions of the NeoGeo, which is an Arcade machine developed by SNK. Shortly after the release of the Arcade cabinets, SNK developed the Neo Geo home console Neo Geo AES.
+It's important to note that the NeoGeo MVS (Multi Video System) was the Arcade version and that the NeoGeo AES (Advanced Entertainment System) was a console to play at home those games that were made for the NeoGeo Arcades.
+
+The Neo Geo has a 16 bit architecture, both in the Arcade and home console versions.
+As the console version of the Neo Geo had almost the same hardware as the Arcade version, the console had the same capacity as many other Arcade cabinets in the market, making the Neo Geo the most powerful (and expensive) console of its generation.
+
+### Technical Specs
+As we will be making a tribute of the Andro Dunos Arcade version, here are the hardware specifications of the Neo geo MVS.
+
+![Neo Geo MVS Arcade cabinet top](https://www.arcadeworks.net/image/cache/data/neo_geo_mvs_carts-700x258.jpg)
+
+CPU: Motorola 680000
+*Bit instructions: 16/32 bits
+*Clockrate: 12MHz
+
+Coprocessor: 8-bit Zilog-80A
+*Clockrate: 2.5MHz
+
+RAM: 
+*Total RAM: 84 KB
+	Main VRAM: 64 KB
+	Pallette Memory: 16 KB
+	Fast Video sprite RAM: 4 KB
+
+Sound chip: Yamaha YM2610
+*Number of channels: 15
+*Master clock: 8MHz 
 
 
+Display: Horizontal
+*Resolution: 320 x 224 pixels
+*Aspect ratio: 4:3
+*Maximum number of sprites on screen: 380
+*Screen refresh rate: 59.1856060 Hz
+*Color pallette: 65,536 colors
 
+Controls:
+*Maximum number of players: 2
+*Gameplay: Joint screen 
+*Stick: 8-way
+*Buttons per player: 4 (A,B,C,D)
 
-
-por lo que he visto de los ejemplos que ha dicho rick, tenemos que dar aspectos tecnicos de la consola y juego por lo que he visto. como esta para arcade y para consola he puesto aqui enlaces de ambas cosas.
-
-the neo-geo was a very powerfull console with an arcade like capacity. it had an 16-bits capacity, allowing games to had better hardware and hence better graphic, sound, etc. 
+![Neo Geo MVS controls](http://pre05.deviantart.net/c69a/th/pre/i/2017/078/c/b/neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t612.jpg)
 
 info [here](https://wiki.neogeodev.org/index.php?title=Andro_Dunos)
 
