@@ -107,7 +107,10 @@ After the credits end, the game starts over again from the first stage.
 
 # HUD Analysis
 
+![test](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/1_HUD.png)
 
+![test](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/2_HUD.png)
+![test](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/HUD_Analysis/2_HUD.png)
 
 - [ ] UI (15%):
 - [ ] Workflow of menus: attract player, high scores, end game, etc.
