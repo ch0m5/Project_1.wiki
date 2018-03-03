@@ -87,9 +87,9 @@ Coprocessor: 8-bit Zilog-80A
 
 RAM: 
 * Total RAM: 84 KB
-	Main VRAM: 64 KB
-	Pallette Memory: 16 KB
-	Fast Video sprite RAM: 4 KB
+	* Main VRAM: 64 KB
+	* Pallette Memory: 16 KB
+	* Fast Video sprite RAM: 4 KB
 
 Sound chip: Yamaha YM2610
 * Number of channels: 15
