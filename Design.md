@@ -144,7 +144,7 @@ after gathering at least 2 powerups and at the begging of each new game entry, t
 
 - [ ] Design (30%):
 - [X] Narrative structure: Description of the background storyline for the game
-- [X] Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
+- [ ] Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
 - [ ] Gameplay : Describe the mechanics of how the player actually plays the game. What rules
 does the game implement? What objects need to be defined, what events need to be raised,
 and what actions are fired for each event? It may be useful to break the objects down into
