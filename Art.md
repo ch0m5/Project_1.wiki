@@ -8,7 +8,7 @@ In terms of art, the concept of the field of view is really important in video g
 The field of view can be roughly divided in emotional areas based on the physical way we human perveice the world. Things on top of the field of view are sensed as sky, unknown, and risk, as the bottom is felt as home, ground and stable.
 The right side is felt as the forward going of the time, and the left one is the past or the beginning of something. Just based on that simple rules an element placed-on or looking-at inside the field of view will unavoidably express something relating to that perception.
 
-![StrTell](Project_1/jhnkjn.PNG)
+(Project_1/jhnkjn.PNG)
 
 Appplying this concepts to Andro Dunos Moreover, in a horizontally shoot 'em up
 
