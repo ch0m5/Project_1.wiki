@@ -78,26 +78,26 @@
 * Extra_Life_Pick_Up 
 * HighScore_Name_Entry_Letter_PASS 
 * HighScore_Name_Entry_Letter_SELECT 
-* Intro cinematic both ships Start ENGINES 
-* Laser SHot Type-4 (Main Ships) 
-* Laser Shot Type CHANGE 
-* Laser Shot Type-2 (Main Ships) 
-* Laser Shot Type-3 (Main Ships) 
-* Laser Special Attack Type-1 (Main Ships) 
-* Laser Special Attack Type-2 (Main Ships) 
-* Laser Special Attack Type-3 (Main Ships) 
-* Laser Special Attack Type-4 (Main Ships) 
-* Laser shot Type-1 (Main Ships) 
-* Level Exit Ship jumping Speed of Light 
-* Level Exit after Succes (Speed of light)
-* Main Ships Ally BOMB hit 
-* Main Ships Ally missile EXPLOSION 
-* Main Ships Protective Units DESTROYED 
-* Midboss lvl2 UNTIL DEATH toloop 
-* Player Death Explosion 
-* Power Up Picked 
-* Power Up UNIT SHIELDS EQUIPPED 
-* Power Up UNIT SHIELDS EQUIPPING 
+* Intro_cinematic_both_ships_Start_ENGINES 
+* Laser_Shot_Type_CHANGE 
+* Laser_Shot_Type-1_(Main Ships) 
+* Laser_Shot_Type-2_(Main Ships) 
+* Laser_Shot_Type-3_(Main Ships)
+* Laser_Shot_Type-4_(Main Ships) 
+* Laser_Special_Attack_Type-1_(Main Ships) 
+* Laser_Special_Attack_Type-2_(Main Ships) 
+* Laser_Special_Attack_Type-3_(Main Ships) 
+* Laser_Special_Attack_Type-4_(Main Ships) 
+* Level_Exit_Ship_jumping_Speed_of_Light 
+* Level_Exit_after_Succes_(Speed_of_light)
+* Main_Ships_Ally_BOMB_hit 
+* Main_Ships_Ally_missile_EXPLOSION 
+* Main_Ships_Protective_Units_DESTROYED 
+* Midboss_lvl2_UNTIL_DEATH_toloop 
+* Player_Death_Explosion 
+* Power_Up_Picked 
+* Power_Up_UNIT_SHIELDS_EQUIPPED 
+* Power_Up_UNIT_SHIELDS_EQUIPPING 
 
 
 
