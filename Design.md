@@ -1,10 +1,8 @@
 ## Narrative Structure 
 
-In close future mankind has developed the sufficient technology to conquer space. Even tough humans have developed such advanced pieces of tecnology the future of mankind is in great danger, as the Earth has been attacked by a misterious alien force. To finally end this war, humans develop the two most advanced spaceships with the most powerful weapons ever created in a hope to repel the alien threat forever. 
+In close future mankind has developed the sufficient technology to conquer space. Even tough humans have developed such advanced pieces of technology the future of mankind is in great danger, as the Earth has been attacked by a mysterious alien force. To finally end this war, humans develop the two most advanced spaceships with the most powerful weapons ever created in a hope to repel the alien threat forever. 
 
-
-
-## Levels
+## Level Analysis
 
 In all levels the player encounters score bonuses and power-ups. The ship losses a life if it touches an enemy projectile, enemy ship or the level walls.
 
@@ -67,6 +65,10 @@ The player encounters ... enemies.
 
 ## Gameplay 
 
+### Movement
+
+### Shooting
+
 ### Enemies
 Name should be the photo or sprite
 
@@ -128,7 +130,11 @@ Name should be the photo or sprite
 |Boss 4 drone|Groups|Floats and Charges to player|No|Spinning gears|---|
 |Tarin boss lvl 4| Alone| Forward and Backwards| Fire launcher, lasers| Wheels, aiming turret and opening hatch, laser thrower|  throws enemy drones and fire at enemy ship, hatch turret and ship suffer damage. after destruction, must target Laser launcher|
 
-## Controls
+### Items
+
+### Map
+
+### Controls
 the player may move the ship in all directions using the required keys to go up, down, left or right. the controls allows to the ship to also move in diagonal directions.
 one assigned button is set to fire normal proyectiles while the other button is to change between weapons. the are **four main type of weapons** 
 * foward horizontal fire
