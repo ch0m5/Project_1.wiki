@@ -1,4 +1,4 @@
-You can find the UI imatges in our [repository](). -> Link not yet added
+You can find the UI images in our [repository](). -> Link not yet added
 
 # Menu Workflow
 
