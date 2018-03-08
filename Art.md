@@ -9,6 +9,7 @@ The field of view can be roughly divided in emotional areas based on the physica
 The right side is felt as the forward going of the time, and the left one is the past or the beginning of something. Just based on that simple rules an element placed-on or looking-at inside the field of view will unavoidably express something relating to that perception.
 
 ![Storytelling](https://github.com/ch0m5/Project_1/blob/gh-pages/jhnkjn.PNG)
+![StoryTelling2](https://github.com/ch0m5/Project_1/blob/gh-pages/kjhk.PNG)
 
 Appplying this concepts to Andro Dunos Moreover, in a horizontally shoot 'em up
 
