@@ -66,7 +66,7 @@ Once the final boss of a stage is defeated, a "Stage Clear" sign pops up, follow
 ![Clear Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/2.%20Clear_Bonus.png)
 ![Perfect Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/3.%20Perfect_Bonus.png)
 
-If all 7 are collected it's a perfect bonus, and the player who got the most will receive some power ups. Afterwards, the players leave the stage in a white beam to the next, where the correspondent stage screen will appear.
+If all 7 are collected it's a perfect bonus, and the player who got the most will receive some power ups. Afterwards, the players leave the stage in a white beam to the next, where the correspondent stage screen will appear. An exception for this is the last level, where after defeating the stage boss and going through the "Stage Clear" procedure the player is taken through a tunnel to the game's final boss.
 
 ![Power Ups](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/4.%20Power_Up.png)
 ![Power Ups 2](https://raw.githubusercontent.com/ch0m5/Project_1/UI-Media/Stage_Clear/5.%20Power_Up_2.png)
