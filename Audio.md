@@ -1,6 +1,7 @@
 # Audio
 
 ### Music 
+Some of the songs from Andro Dunos are divided into an intro and a loop. This is due to the way the music is played in the game, as some songs have a 3 to 10 seconds intro and then the song is a loop of about 30 to 60 seconds that plays all the time until the next song has to be played.
 
 |          Song Name          |          Place where it's played          | Other places where it is played|
 |-----------------------------|-------------------------------------------|--------------------------------|
