@@ -68,6 +68,13 @@ The player encounters ... enemies.
 ## Movement
 
 ## Shooting
+The ship has 4 different *powers* and a different variant of 3 of them in each power set known as "type". Each power can level up to be stronger
+
+#Powers
+Blue: Main weapon type, will fire every time you press the fire button and is the player's main offensive tool.
+Orange: Secondary weapon type, used to damage enemies above and/or below the player's ship (diagonally too).
+Yellow: Automated seeking missiles, it spawns...    .
+Green: Shields positions and movements.
 
 ## Enemies
 Name should be the photo or sprite
