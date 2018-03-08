@@ -4,9 +4,9 @@
 
 |          Song Name          |          Place where it's played          |          Link           |
 |-----------------------------|-------------------------------------------|-------------------------|
-| Neo Geo Theme               |                                           |                         |
+| Neo Geo Theme               | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun000.png)                                          |                         |
 | Andro Dunos Title           |                                           |                         |
-| Take Off                    |                                           |                         |
+| Take Off                    | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun002.png)                                          |                         |
 | The Moon (Loop)             |                                           |                         |
 | Boss 1 & Boss 5 Intro       |                                           |                         |
 | Boss 1 & Boss 5 (Loop)      |                                           |                         |
@@ -26,7 +26,7 @@
 | Core (Loop)                 |                                           |                         |
 | Boss 7 and Final Boss  (Loop)|                                           |                         |
 | Escape (Loop)               |                                           |                         |
-| Creadits                    |                                           |                         |
+| Credits                     |                                           |                         |
 | Game Over                   |                                           |                         |
 | Name Entry (Loop)           |                                           |                         |
 
