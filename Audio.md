@@ -24,11 +24,11 @@
 | Secret Base Intro           |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun053.png)                                           |                         |
 | Secret Base (Loop)          |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun053.png)                                           |                         |
 | Core (Loop)                 |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun069.png)                                         |                         |
-| Boss 4,7 and Final Boss  (Loop)|![]()                                           |                         |
-| Escape (Loop)               |![]()                                           |                         |
-| Credits                     |![]()                                           |                         |
-| Game Over                   |![]()                                           |                         |
-| Name Entry (Loop)           |![]()                                           |                         |
+| Boss 4,7 and Final Boss  (Loop)|![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun033.png)                                           |                         |
+| Escape (Loop)               |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun070.png)                                           |                         |
+| Credits                     |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun084.png)                                           |                         |
+| Game Over                   |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun098.png)                                           |                         |
+| Name Entry (Loop)           |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun100.png)                                           |                         |
 
 
 ***
