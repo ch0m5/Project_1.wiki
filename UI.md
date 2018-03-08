@@ -1,4 +1,4 @@
-# UI
+# Assets
 You can find the UI images in our [repository](). -> Link not yet added
 
 # Menu Workflow
