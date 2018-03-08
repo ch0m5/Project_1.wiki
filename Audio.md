@@ -14,6 +14,17 @@
 | Mechanized Unit Intro       |                                           |                         |
 | Mechanized Unit (Loop)      |                                           |                         |
 | Boss 2 & Boss 4 (Loop)      |                                           |                         |
+| Alien Intro                 |                                           |                         |
+| Alien (Loop)                |                                           |                         |
+| Boss 3 & Boss 6 Intro       |                                           |                         |
+| Boss 3 & Boss 6 (Loop)      |                                           |                         |
+| Caven Intro                 |                                           |                         |
+| Caven (Loop)                |                                           |                         |
+| Meteorite (Loop)            |                                           |                         |
+| Secret Base Intro           |                                           |                         |
+| Secret Base (Loop)          |                                           |                         |
+| Core (Loop)                 |                                           |                         |
+|                             |                                           |                         |
 |                             |                                           |                         |
 |                             |                                           |                         |
 
