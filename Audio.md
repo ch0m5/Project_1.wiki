@@ -2,33 +2,33 @@
 
 ### Music 
 
-|          Song Name          |          Place where it's played          |          Link           |
-|-----------------------------|-------------------------------------------|-------------------------|
+|          Song Name          |          Place where it's played          | Other places where it is played|
+|-----------------------------|-------------------------------------------|--------------------------------|
 | Neo Geo Theme               | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun000.png)                                          |                         |
-| Andro Dunos Title           |                                           |                         |
+| Andro Dunos Title           | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun104.png)                                          |                         |
 | Take Off                    | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun002.png)                                          |                         |
-| The Moon (Loop)             |                                           |                         |
-| Boss 1 & Boss 5 Intro       |                                           |                         |
-| Boss 1 & Boss 5 (Loop)      |                                           |                         |
-| Stage Clear!                |                                           |                         |
-| Mechanized Unit Intro       |                                           |                         |
-| Mechanized Unit (Loop)      |                                           |                         |
-| Boss 2 & Boss 4 (Loop)      |                                           |                         |
-| Alien Intro                 |                                           |                         |
-| Alien (Loop)                |                                           |                         |
-| Boss 3 & Boss 6 Intro       |                                           |                         |
-| Boss 3 & Boss 6 (Loop)      |                                           |                         |
-| Caven Intro                 |                                           |                         |
-| Caven (Loop)                |                                           |                         |
-| Meteorite (Loop)            |                                           |                         |
-| Secret Base Intro           |                                           |                         |
-| Secret Base (Loop)          |                                           |                         |
-| Core (Loop)                 |                                           |                         |
-| Boss 7 and Final Boss  (Loop)|                                           |                         |
-| Escape (Loop)               |                                           |                         |
-| Credits                     |                                           |                         |
-| Game Over                   |                                           |                         |
-| Name Entry (Loop)           |                                           |                         |
+| The Moon (Loop)             |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun003.png)                                           |                         |
+| Boss 1 & Boss 5 Intro       | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun005.png)                                          |                         |
+| Boss 1 & Boss 5 (Loop)      | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun005.png)                                          |                         |
+| Stage Clear!                | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun028.png)                                          |                         |
+| Mechanized Unit Intro       |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun012.png)                                           |                         |
+| Mechanized Unit (Loop)      |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun013.png)                                           |                         |
+| Boss 2 & Boss 4 (Loop)      |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun015.png)                                           |                         |
+| Alien Intro                 |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun020.png)                                           |                         |
+| Alien (Loop)                |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun020.png)                                          |                         |
+| Boss 3 & Boss 6 Intro       |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun024.png)                                           |                         |
+| Boss 3 & Boss 6 (Loop)      |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun024.png)                                          |                         |
+| Caven Intro                 |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun032.png)                                           |                         |
+| Caven (Loop)                |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun032.png)                                          |                         |
+| Meteorite (Loop)            |![]()                                           |                         |
+| Secret Base Intro           |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun053.png)                                           |                         |
+| Secret Base (Loop)          |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun053.png)                                           |                         |
+| Core (Loop)                 |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun069.png)                                         |                         |
+| Boss 4,7 and Final Boss  (Loop)|![]()                                           |                         |
+| Escape (Loop)               |![]()                                           |                         |
+| Credits                     |![]()                                           |                         |
+| Game Over                   |![]()                                           |                         |
+| Name Entry (Loop)           |![]()                                           |                         |
 
 
 ***
