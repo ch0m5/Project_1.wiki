@@ -1,6 +1,4 @@
-# Art
-
-### Mood Analysis
+## Mood Analysis
 
 Andro Dunos is a pixel art game. We can observe that is a science-fiction game because of the sort of enemies you find along the gameplay as spaceships, missiles, turrets... and we must also take into account where takes place the action as on the Moon, in an allien's mouth, in a meteorite...
 
@@ -13,9 +11,9 @@ The right side is felt as the forward going of the time, and the left one is the
 
 Applying these concepts to Andro Dunos we arrive to the conclusion that what Visco Corporation developers were looking for is to make you feel that you are immersed in an adventure and it's impossible to go back, so take strength and end up what you have started! 
 
-### Sprites
+## Sprites
 
-### Level art
+## Level art
 
 - [ ] Art (25%):
 - [ ] Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
