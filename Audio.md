@@ -110,7 +110,7 @@ The name of each sound effect is a reference to when it plays. You will see that
 * Main_Ships_Protective_Units_DESTROYED
 * Player_Death_Explosion 
 
-**UI and Power Up related Sounds**
+**UI and Power Up related sounds**
 
 * Bonus_PickUp
 * COIN_inserted 
