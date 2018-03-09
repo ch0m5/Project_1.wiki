@@ -86,16 +86,16 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Green (Rolling):** The shields circle around the player, each at the opposite side of the other.
 
-**Special Attack Weapon:** A barrage of blue bullets that covers and damages a big rectangle shaped area in front (right) of the player's ship.
+**Special Attack Weapon:** Two blue balls move vertically from the current position of the player's ship, one upwards and the other downwards, each shooting a giant blue bullet, that moves horizontally to the right, 3 times before stopping and disappearing. The giant bullets damage enemies on impact, and a total of 6 balls appear (3 firing cycles with a short time interval between them).
 
 ### Type-2
-**Blue (Reverse):** Orange bullets that are shot on a straight line both to the right and to the left (a single bullet has one movement or the other). **Level Up:** More bullets and changes on bullet direction.
+**Blue (Reverse):** Orange bullets that are shot on a straight line both to the rear (left) of the ship and the front(right). **Level Up:** More bullets and changes on bullet direction.
 
 **Orange (Hawk):** Bombs that move in a straight line above and/or below the player's ship. **Level Up:** More bombs or more damage per bomb.
 
 **Green (Side):** The shields defend the top and bottom of the player's ship in a vertical formation
 
-**Special Attack Weapon:** 
+**Special Attack Weapon:** A barrage of bullets that fire to two different directions: to the rear (left) of the player covering a cone-shaped area and to the front (right) following two diagonal straight lines, damaging all enemies that the bullets hit.
 
 ### Type-3
 **Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. **Level Up:** More beams and changing firing direction.
@@ -113,7 +113,7 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Green (Rear):** The shields defend the back (left) of the player's ship in a vertical formation.
 
-**Special Attack Weapon:** Two consecutive bursts of explosions that damage all enemies on hit in a cone-shaped area in front (right) of the player's ship.
+**Special Attack Weapon:** Two consecutive bursts of short explosions that start on the player's ship and continue to the front (right), damaging all enemies on hit in a cone-shaped area.
 
 ## Enemies
 Name should be the photo or sprite
