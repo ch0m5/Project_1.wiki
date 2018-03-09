@@ -66,6 +66,8 @@ The player encounters ... enemies.
 # Gameplay 
 
 ## Movement
+The camera (game's screen) moves through the map pushing the player with it, horizontally to the right most of the time.
+Inside the camera area the player has free movement in all directions, except, of course, for the areas occupied by obstacles, enemies, or enemy attacks, which would result in death.
 
 ## Shooting
 The ship has 4 different *powers* and a different variant of 3 of them (yellow power doesn't change) in each of the 4 power sets known as "types". Powers can level up to be stronger. Each type has an special attack known as "Weapon" that can be charged and shot, wasting 1 blue power level on activation (if possible). Dying decreases all power levels by 1, but with a minimum level of 0 for all powers, except for blue which is 1.
@@ -82,7 +84,7 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-1
 **Blue (Normal):** Blue bullets that move horizontally to the right. **Level Up:** More bullets or more damage per bullet, both slightly increase the effect area.
 
-**Orange (Fintael):** Missiles stay close above and/or below the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. **Level Up:** Adds more missiles, more trajectories (upwards and downwards) are added with each level.
+**Orange (Fintael):** Missiles stay close above or below the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. **Level Up:** Adds more missiles, 1 per level with a new trajectory (upwards and downwards) each.
 
 **Green (Rolling):** The shields circle around the player, each at the opposite side of the other.
 
@@ -91,25 +93,25 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-2
 **Blue (Reverse):** Orange bullets that are shot on a straight line both to the rear (left) of the ship and the front (right). **Level Up:** More bullets and slighlty increased effect area, added diagonal paths to the rear ones with enough level.
 
-**Orange (Hawk):** Bombs that move in a straight line above and/or below the player's ship, vertically or diagonally (to the right). **Level Up:** More bombs, added diagonal paths to the front with enough level.
+**Orange (Hawk):** Bombs that move in a straight line above or below the player's ship, vertically or diagonally to the right. **Level Up:** Adds more bombs, 1 per level with a new trajectory (vertical or diagonal) each.
 
 **Green (Side):** The shields defend the top and bottom of the player's ship in a vertical formation.
 
 **Special Attack Weapon:** A barrage of bullets that fire to two different directions: to the rear (left) of the player covering a cone-shaped area and to the front (right) following two diagonal straight lines, damaging all enemies that the bullets hit.
 
 ### Type-3
-**Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. **Level Up:** More beams or more damage per beam, and changes or additions in firing direction.
+**Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. **Level Up:** Adds more beams, more damage per beam, and/or changes the firing directions or adds new ones.
 
-**Orange (Normal):** Bombs that . **Level Up:**  .
+**Orange (Normal):** Bombs that move up or down from the player's ship with a curved trajectory. **Level Up:** Adds more bombs, 1 per level with a new trajectory (upwards or downwards and right or left) each.
 
 **Green (Front):** The shields defend the front (right) of the player's ship in a vertical formation.
 
 **Special Attack Weapon:** Three green straight-lined thunderbolts that spin within a radius around the player, damaging any enemy they touch.
 
 ### Type-4
-**Blue (Way):** White bullets that move to the right within a cone shape. **Level Up:** More bullets.
+**Blue (Way):** White bullets that move to the right within a cone shape. **Level Up:** Adds more bullets.
 
-**Orange (Laser):** Green short laser beans that move on a straight line. **Level Up:** .
+**Orange (Laser):** Green short laser beams that move on a straight line upwards or diagonally to the rear (left) from the player's ship. **Level Up:** .
 
 **Green (Rear):** The shields defend the back (left) of the player's ship in a vertical formation.
 
