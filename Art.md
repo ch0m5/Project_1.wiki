@@ -1,6 +1,5 @@
 ## Mood Analysis
-
-Andro Dunos is a pixel art game. We can observe that is a science-fiction game because of the sort of enemies you find along the gameplay as spaceships, missiles, turrets... and we must also take into account where takes place the action as on the Moon, in an allien's mouth, in a meteorite...
+Andro Dunos is a pixel art game, where can observe that it's theme is science-fiction because of the sort of enemies you find along the gameplay as spaceships, missiles, turrets... and we must also take into account where takes place the action as on the Moon, in an allien's mouth, in a meteorite...
 
 In terms of art, the concept of the field of view is really important in video games. 
 The field of view can be roughly divided in emotional areas based on the physical way we human perveice the world. Things on top of the field of view are sensed as sky, unknown, and risk, as the bottom is felt as home, ground and stable.
