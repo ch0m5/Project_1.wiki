@@ -1,7 +1,7 @@
 # Genre
 Andro Dunos is a shoot'em up, which means that it involves constant movement and fast-paced action. The player must advance through different scenarios while firing at enemies and dodging obstacles. It requires high reflexes and hand coordination, as the number of foes can result overwhelming at times, even with the power-ups that you can acquire along the levels that upgrade your combat capacities.
 
-### Genre History
+## Genre History
 
 The origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. It was eventually released on arcades in the 70s.
 
@@ -16,7 +16,7 @@ Later on, games like  Space Invaders (1978) and Asteroids (1979) became viral po
 _Space Invaders arcade_
 
 
-### Similar Games
+## Similar Games
 The genre was very popular at the time. Some similar games were:
 
 * **Asteroids (1979)**
@@ -58,13 +58,13 @@ The genre was very popular at the time. Some similar games were:
 ![Tengai ](https://lh3.googleusercontent.com/-SNFwAmKs3EiAvAEwyg9HdoTkXADxjFlv9ngwYveJ_sbiNfPfQJZ2pzwUACyLIaECI-I=h900)
 
 
-### Market positioning
+## Market positioning
 The market positioning is to define where your product or service is in relation to others that offer similar items or services in the market.
 A well done market positioning implies that your product is seen as unique.
 
 As we know, the videogame industry started with Atari by Nolan Bushnell in 1972. Obviously at that time there wasn't a large range of games but as time went by, more and more games were being created.
 When Andro Dunos was launched in 1992 there already existed some important videogames as "Street Figther 2", "Mortal Kombat", Super Mario World", "Sonic the Hedgehog", etc... that's why Andro Dunos hadn't a huge impact, there was a lot of hard competitiveness between all of them.
- 
+
 # Technical profile
 ### The Neo Geo
 Andro Dunos was developed for both MVS and AES versions of the NeoGeo, which is an Arcade machine developed by SNK. Shortly after the release of the Arcade cabinets, SNK developed the Neo Geo home console Neo Geo AES.
