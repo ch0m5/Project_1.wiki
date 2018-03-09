@@ -1,41 +1,40 @@
 Some of the songs from Andro Dunos are divided into an intro and a loop. This is due to the way the music is played in the game, as some songs have a 3 to 10 seconds intro and then the song is a loop of about 30 to 60 seconds that plays all the time until the next song has to be played.
 
-In the following links you'll access the music(ogg format) and the sound effects(wav format):
+In the following links you'll access the music and the sound effects:
                                                                           
-[Music](https://github.com/ch0m5/Project_1/tree/soundtrack/Andro%20Dunos%20Audio%20Files/Music)
+[Music in OGG format](https://github.com/ch0m5/Project_1/tree/soundtrack/Andro%20Dunos%20Audio%20Files/Music)
 
-[Sound Effects](https://github.com/ch0m5/Project_1/tree/soundtrack/Andro%20Dunos%20Audio%20Files/Sound%20FX)
+[Sound Effects in WAV format](https://github.com/ch0m5/Project_1/tree/soundtrack/Andro%20Dunos%20Audio%20Files/Sound%20FX)
 
-***
 
 ## Music 
 |          Song Name          |          Place where it's played          | Other places where it is played|
 |-----------------------------|-------------------------------------------|--------------------------------|
-| Neo Geo Theme               | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun000.png)                                          |                         |
-| Andro Dunos Title           | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun104.png)                                          |                         |
-| Take Off                    | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun002.png)                                          |                         |
-| The Moon (Loop)             |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun003.png)                                           |                         |
-| Boss 1 & Boss 5 Intro       | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun005.png)                                          | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun044.png)                        |
-| Boss 1 & Boss 5 (Loop)      | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun005.png)                                          | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun044.png)                        |
-| Stage Clear!                | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun028.png)                                          |                         |
-| Mechanized Unit Intro       |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun012.png)                                           |                         |
-| Mechanized Unit (Loop)      |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun013.png)                                           |                         |
-| Boss 2 & Boss 4 (Loop)      |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun015.png)                                           | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun033.png)                                        |
-| Alien Intro                 |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun020.png)                                           |                         |
-| Alien (Loop)                |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun020.png)                                          |                         |
-| Boss 3 & Boss 6 Intro       |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun024.png)                                           | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun059.png)                        |
-| Boss 3 & Boss 6 (Loop)      |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun024.png)                                          |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun059.png)                         |
-| Caven Intro                 |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun032.png)                                           |                         |
-| Caven (Loop)                |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun032.png)                                          |                         |
-| Meteorite (Loop)            |![](https://github.com/ch0m5/Project_1/blob/master/androdunos%20mateor%20level.jpg)                                           |                         |
-| Secret Base Intro           |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun053.png)                                           |                         |
-| Secret Base (Loop)          |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun053.png)                                           |                         |
-| Core (Loop)                 |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun066.png)                                         |                         |
-| Boss 7 and Final Boss  (Loop)| ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun069.png)                          | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun075.png)                        |
-| Escape (Loop)               |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun070.png)                                           |                         |
-| Credits                     |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun084.png)                                           | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun001.png)                        |
-| Game Over                   |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun098.png)                                           |                         |
-| Name Entry (Loop)           |![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun100.png)                                           |                         |
+| Neo Geo Theme               | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun000.png)                                          |                         |
+| Andro Dunos Title           | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun104.png)                                          |                         |
+| Take Off                    | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun002.png)                                          |                         |
+| The Moon (Loop)             |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun003.png)                                           |                         |
+| Boss 1 & Boss 5 Intro       | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun005.png)                                          | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun044.png)                        |
+| Boss 1 & Boss 5 (Loop)      | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun005.png)                                          | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun044.png)                        |
+| Stage Clear!                | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun028.png)                                          |                         |
+| Mechanized Unit Intro       |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun012.png)                                           |                         |
+| Mechanized Unit (Loop)      |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun013.png)                                           |                         |
+| Boss 2 & Boss 4 (Loop)      |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun015.png)                                           | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun033.png)                                        |
+| Alien Intro                 |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun020.png)                                           |                         |
+| Alien (Loop)                |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun020.png)                                          |                         |
+| Boss 3 & Boss 6 Intro       |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun024.png)                                           | ![](https://github.com/ch0m5/Project_1/blob/master/Images%20for%20Sound%20levels/androdun059.png)                        |
+| Boss 3 & Boss 6 (Loop)      |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun024.png)                                          |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun059.png)                         |
+| Caven Intro                 |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun032.png)                                           |                         |
+| Caven (Loop)                |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun032.png)                                          |                         |
+| Meteorite (Loop)            |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdunos%20mateor%20level.jpg)                                           |                         |
+| Secret Base Intro           |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun053.png)                                           |                         |
+| Secret Base (Loop)          |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun053.png)                                           |                         |
+| Core (Loop)                 |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun066.png)                                         |                         |
+| Boss 7 and Final Boss  (Loop)| ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun069.png)                          | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun075.png)                        |
+| Escape (Loop)               |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun070.png)                                           |                         |
+| Credits                     |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun084.png)                                           | ![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun001.png)                        |
+| Game Over                   |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun098.png)                                           |                         |
+| Name Entry (Loop)           |![](https://github.com/ch0m5/Project_1/blob/Wiki-Audio-Support-Media/Images%20for%20Sound%20levels/androdun100.png)                                           |                         |
 
 ***
 
