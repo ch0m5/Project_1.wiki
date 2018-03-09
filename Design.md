@@ -84,16 +84,16 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-1
 **Blue (Normal):** Blue bullets that move horizontally to the right. Level Up: More bullets or more damage per bullet, both lightly increase the effect area.
 
-**Orange (Fintael):** Missiles the stay close to the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. Level Up: Adds more missiles.
+**Orange (Fintael):** Missiles stay close to the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. Level Up: Adds more missiles.
 
 **Green (Rolling):** The shields circle around the player, each at the opposite side of the other.
 
-**Special Attack Weapon:** 
+**Special Attack Weapon:** A barrage of blue bullets that covers and damages a big rectangle shaped area in front (right) of the player's ship.
 
 ### Type-2
 **Blue (Reverse):** Orange bullets that are shot on a straight line both to the right and to the left (a single bullet has one movement or the other). Level Up: More bullets and changes on bullet direction.
 
-**Orange (Hawk):** Bombs that move vertically. Level Up: More bombs or more damage per bomb.
+**Orange (Hawk):** Bombs that move in a straight line above and/or below the player's ship. Level Up: More bombs or more damage per bomb.
 
 **Green (Side):** The shields defend the top and bottom of the player's ship in a vertical formation
 
@@ -102,13 +102,11 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-3
 **Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. Level Up: More beams and changing firing direction.
 
-**Orange (Normal):** 
+**Orange (Normal):** Bombs that move diagonally.
 
 **Green (Front):** The shields defend the front (right) of the player's ship in a vertical formation.
 
-**Weapon:** 
-
-**Special Attack Weapon:** 
+**Special Attack Weapon:** Three green straight-lined thunderbolts that spin within a radius around the player, damaging any enemy they touch.
 
 ### Type-4
 **Blue (Way):** White bullets that move to the right within a cone shape. Level Up: More bullets.
