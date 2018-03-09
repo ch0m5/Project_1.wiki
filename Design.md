@@ -68,10 +68,10 @@ The player encounters ... enemies.
 ## Movement
 
 ## Shooting
-The ship has 4 different *powers* and a different variant of 3 of them (yellow power doesn't change) in each of the 4 power sets known as "types". Powers can level up to be stronger. Each type has an special attack known as "Weapon" that can be charged and shot, wasting 1 blue power level on activation, meaning that it can't fire if the level has a value of 1.
+The ship has 4 different *powers* and a different variant of 3 of them (yellow power doesn't change) in each of the 4 power sets known as "types". Powers can level up to be stronger. Each type has an special attack known as "Weapon" that can be charged and shot, wasting 1 blue power level on activation (if possible). Dying decreases all power levels by 1, but with a minimum level of 0 for all powers, except for blue which is 1.
 
 ### Powers
-**Blue (Max lvl: 7):** Main weapon type, will fire every time you press the fire button and is the player's main offensive tool.
+**Blue (Max lvl: 7):** Main weapon type, always avalible and will fire every time you press the fire button and is the player's main offensive tool.
 
 **Orange (Max lvl: 5):** Secondary weapon type, mainly used to damage enemies above and/or below the player's ship (diagonally too). It's not a shot per button press, so it has less fire rate than the blue power.
 
@@ -80,25 +80,25 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 **Green (Max lvl: 4):** Shields positions and movements, they stop incoming damage. **Level Up:** Each level grants 5 damage points to resist. A damage point can be either a bullet (1 point) or an enemy (the same points as life enemy has left)
 
 ### Type-1
-**Blue (Normal):** Blue bullets that move horizontally to the right. **Level Up:** More bullets or more damage per bullet, both lightly increase the effect area.
+**Blue (Normal):** Blue bullets that move horizontally to the right. **Level Up:** More bullets or more damage per bullet, both slightly increase the effect area.
 
-**Orange (Fintael):** Missiles stay close to the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. **Level Up:** Adds more missiles.
+**Orange (Fintael):** Missiles stay close above and/or below the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. **Level Up:** Adds more missiles, more trajectories (upwards and downwards) are added with each level.
 
 **Green (Rolling):** The shields circle around the player, each at the opposite side of the other.
 
 **Special Attack Weapon:** Two blue balls move vertically from the current position of the player's ship, one upwards and the other downwards, each shooting a giant blue bullet, that moves horizontally to the right, 3 times before stopping and disappearing. The giant bullets damage enemies on impact, and a total of 6 balls appear (3 firing cycles with a short time interval between them).
 
 ### Type-2
-**Blue (Reverse):** Orange bullets that are shot on a straight line both to the rear (left) of the ship and the front(right). **Level Up:** More bullets and changes on bullet direction.
+**Blue (Reverse):** Orange bullets that are shot on a straight line both to the rear (left) of the ship and the front (right). **Level Up:** More bullets and slighlty increased effect area, added diagonal paths to the rear ones with enough level.
 
-**Orange (Hawk):** Bombs that move in a straight line above and/or below the player's ship. **Level Up:** More bombs or more damage per bomb.
+**Orange (Hawk):** Bombs that move in a straight line above and/or below the player's ship, vertically or diagonally (to the right). **Level Up:** More bombs, added diagonal paths to the front with enough level.
 
-**Green (Side):** The shields defend the top and bottom of the player's ship in a vertical formation
+**Green (Side):** The shields defend the top and bottom of the player's ship in a vertical formation.
 
 **Special Attack Weapon:** A barrage of bullets that fire to two different directions: to the rear (left) of the player covering a cone-shaped area and to the front (right) following two diagonal straight lines, damaging all enemies that the bullets hit.
 
 ### Type-3
-**Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. **Level Up:** More beams and changing firing direction.
+**Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. **Level Up:** More beams or more damage per beam, and changes or additions in firing direction.
 
 **Orange (Normal):** Bombs that . **Level Up:**  .
 
