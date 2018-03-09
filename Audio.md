@@ -6,6 +6,8 @@ In the following links you'll access the music(ogg format) and the sound effects
 
 [Sound Effects](https://github.com/ch0m5/Project_1/tree/soundtrack/Andro%20Dunos%20Audio%20Files/Sound%20FX)
 
+***
+
 ## Music 
 |          Song Name          |          Place where it's played          | Other places where it is played|
 |-----------------------------|-------------------------------------------|--------------------------------|
