@@ -41,7 +41,8 @@ In the following links you'll access the music(ogg format) and the sound effects
 
 ## FX
 
-* Boss related sounds
+* Boss related sounds:
+
 * * Boss_1_PADS_DEATTACH
 * * Boss_1_Pads_ATTACH_to_core 
 * * Boss_1_Shooting_sound 
@@ -61,6 +62,8 @@ In the following links you'll access the music(ogg format) and the sound effects
 * * Boss_Final_Thug_Shot 
 * * Boss_Final_pre_explosion_Explosion_sound 
 * * Boss_Midboss_preDeath_EXPLOSION 
+
+
 * * COIN_inserted 
 * * Charged_Special_Attack_Loop 
 * * Charging_Special_Attack 
@@ -86,6 +89,9 @@ In the following links you'll access the music(ogg format) and the sound effects
 * * HighScore_Name_Entry_Letter_PASS 
 * * HighScore_Name_Entry_Letter_SELECT 
 * * Intro_cinematic_both_ships_Start_ENGINES 
+
+Main Ships related sounds
+
 * * Laser_Shot_Type_CHANGE 
 * * Laser_Shot_Type-1_(Main Ships) 
 * * Laser_Shot_Type-2_(Main Ships) 
