@@ -77,13 +77,21 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Orange (Max lvl: 5):** Secondary weapon type, mainly used to damage enemies above and/or below the player's ship (diagonally too). It's not a shot per button press, so it has less fire rate than the blue power.
 
-**Yellow (Max lvl: 8):** Automated seeking missiles, it fires missiles that automatically track enemies.
+**Yellow (Max lvl: 8):** Automated seeking missiles, it fires missiles that automatically track enemies, there can only be 3 on the air at the same time.
 
-**Level Up:** Missiles deal more damage.
+**Level Up:** Missiles deal more damage. This upgrade appear at level 3 and 5.
+
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.3.1.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.3.3.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.3.5.gif)
 
 **Green (Max lvl: 8):** Shields positions and movements, they stop incoming damage.
 
-**Level Up:** Each level grants 5 damage points to resist. A damage point can be either a bullet (1 point) or an enemy (the same points as life enemy has left)
+**Level Up:** Each level grants 5 damage points to resist. A damage point can be either a bullet (1 point) or an enemy (the same points as life enemy has left).
+
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.5.gif)
 
 ### Type-1
 **Blue (Normal):** Blue bullets that move horizontally to the right.
