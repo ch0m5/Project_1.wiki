@@ -179,7 +179,7 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-4
 **Blue (Way):** White bullets that move to the right within a cone shape.
 
-**Level Up:** Adds more bullets or more damage per bullet (bigger bullet), both increase the effect area.
+**Level Up:** Adds more bullets or more damage per bullet (curved bullet), both increase the effect area.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.2.gif)
