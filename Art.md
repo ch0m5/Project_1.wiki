@@ -19,9 +19,17 @@ When the main menu appears we see that the background is a kind of a huge mechan
 After this interface, the game takes us to a little tutorial of how to play. Then appears a cinematic in which the the spaceship takes off, what this cinematic really wants to transmit to the player is that the adventure is ready to start and transports us emotionally to the place and emotion of the main character.
 (These parts are described in UI part)
 
-Andro Dunos has 7 different levels, each one is set in a specific place.
+Andro Dunos has 7 different levels.
+* STAGE 1: THE MOON
+As the name suggests, this stage is set in the Moon. We can see that the level is divided in two differents backgrounds. The first one seems to be the surface of the Moon and some planets, in which we observe the contrast between the darkness of colors used and the enemies.
+There is a part where we get into a a cave where we notice a very important aspect, now the path is not regular and you can find rocks that you must avoid.
 
+PHOTO HERE
 
+* STAGE 2: MECHANIZED UNIT
+This level makes reference to the technology
+
+ 
 
 
 
