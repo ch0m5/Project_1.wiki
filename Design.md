@@ -81,13 +81,15 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Level Up:** Missiles deal more damage. This upgrade appear at level 3 and 5.
 
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.3.1.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.3.3.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.3.5.gif)
+
 **Green (Max lvl: 8):** Shields positions and movements, they stop incoming damage.
 
 **Level Up:** Each level grants 5 damage points to resist. A damage point can be either a bullet (1 point) or an enemy (the same points as life enemy has left).
 
-![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
-![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
-![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.5.gif)
+
 
 ### Type-1
 **Blue (Normal):** Blue bullets that move horizontally to the right.
