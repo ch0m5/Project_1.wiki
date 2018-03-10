@@ -108,16 +108,18 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Special Attack Weapon:** Two blue balls move vertically from the current position of the player's ship, one upwards and the other downwards, each shooting a giant blue bullet, that moves horizontally to the right, 3 times before stopping and disappearing. The giant bullets damage enemies on impact, and a total of 6 balls appear (3 firing cycles with a short time interval between them).
 
+![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.gif)
+
 ### Type-2
 **Blue (Reverse):** Orange bullets that are shot on a straight line both to the rear (left) of the ship and the front (right). **Level Up:** More bullets and slighlty increased effect area, added diagonal paths to the rear ones with enough level.
 
-![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
-![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.2.gif)
-![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
-![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.4.gif)
-![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.5.gif)
-![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.6.gif)
-![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.7.gif)
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.7.gif)
 
 **Orange (Hawk):** Bombs that move in a straight line above or below the player's ship, vertically or diagonally to the right. **Level Up:** Adds more bombs, 1 per level with a new trajectory (vertical or diagonal) each.
 
@@ -133,16 +135,18 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Special Attack Weapon:** A barrage of bullets that fire to two different directions: to the rear (left) of the player covering a cone-shaped area and to the front (right) following two diagonal straight lines, damaging all enemies that the bullets hit.
 
+![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.gif)
+
 ### Type-3
 **Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. **Level Up:** Adds more beams, more damage per beam, and/or changes the firing directions or adds new ones.
 
-![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
-![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.2.gif)
-![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
-![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.4.gif)
-![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.5.gif)
-![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.6.gif)
-![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.7.gif)
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.7.gif)
 
 **Orange (Normal):** Bombs that move up or down from the player's ship with a curved trajectory. **Level Up:** Adds more bombs, 1 per level with a new trajectory (upwards or downwards and right or left) each.
 
@@ -158,16 +162,18 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Special Attack Weapon:** Three green straight-lined thunderbolts that spin within a radius around the player, damaging any enemy they touch.
 
+![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.3.gif)
+
 ### Type-4
 **Blue (Way):** White bullets that move to the right within a cone shape. **Level Up:** Adds more bullets.
 
-![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
-![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.2.gif)
-![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
-![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.4.gif)
-![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.5.gif)
-![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.6.gif)
-![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.7.gif)
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.7.gif)
 
 **Orange (Laser):** Green short laser beams that move on a straight line upwards or diagonally to the rear (left) from the player's ship. **Level Up:** .
 
@@ -182,6 +188,8 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 **Green (Rear):** The shields defend the back (left) of the player's ship in a vertical formation.
 
 **Special Attack Weapon:** Two consecutive bursts of short explosions that start on the player's ship and continue to the front (right), damaging all enemies on hit in a cone-shaped area.
+
+![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.4.gif)
 
 ## Enemies
 Name should be the photo or sprite
