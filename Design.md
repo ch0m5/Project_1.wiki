@@ -77,9 +77,13 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Orange (Max lvl: 5):** Secondary weapon type, mainly used to damage enemies above and/or below the player's ship (diagonally too). It's not a shot per button press, so it has less fire rate than the blue power.
 
-**Yellow (Max lvl: 5):** Automated seeking missiles, it fires missiles that automatically track enemies. **Level Up:** Missiles deal more damage.
+**Yellow (Max lvl: 8):** Automated seeking missiles, it fires missiles that automatically track enemies.
 
-**Green (Max lvl: 4):** Shields positions and movements, they stop incoming damage. **Level Up:** Each level grants 5 damage points to resist. A damage point can be either a bullet (1 point) or an enemy (the same points as life enemy has left)
+**Level Up:** Missiles deal more damage.
+
+**Green (Max lvl: 8):** Shields positions and movements, they stop incoming damage.
+
+**Level Up:** Each level grants 5 damage points to resist. A damage point can be either a bullet (1 point) or an enemy (the same points as life enemy has left)
 
 ### Type-1
 **Blue (Normal):** Blue bullets that move horizontally to the right. **Level Up:** More bullets or more damage per bullet, both slightly increase the effect area.
