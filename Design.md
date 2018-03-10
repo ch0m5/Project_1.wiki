@@ -73,21 +73,21 @@ Inside the camera area the player has free movement in all directions, except, o
 The ship has 4 different *powers* and a different variant of 3 of them (yellow power doesn't change) in each of the 4 power sets known as "types". Powers can level up to be stronger. Each type has an special attack known as "Weapon" that can be charged and shot, wasting 1 blue power level on activation (if possible). Dying decreases all power levels by 1, but with a minimum level of 0 for all powers, except for blue which is 1.
 
 ### Powers
-**Blue (Max lvl: 7):** Main weapon type, always avalible and will fire every time you press the fire button and is the player's main offensive tool.
+**Blue (Max level: 7):** Main weapon type, always available and will fire every time you press the fire button and is the player's main offensive tool. All shots from this power start their trajectory from the player ship's cabin (front).
 
-**Orange (Max lvl: 5):** Secondary weapon type, mainly used to damage enemies above and/or below the player's ship (diagonally too). It's not a shot per button press, so it has less fire rate than the blue power.
+**Orange (Max level: 5):** Secondary weapon type, mainly used to damage enemies above and/or below the player's ship (diagonally too). It's not a shot per button press, so it has less fire rate than the blue power. All shots from this power start their trajectory from the player ship's center.
 
-**Yellow (Max lvl: 8):** Automated seeking missiles, it fires missiles that automatically track enemies, there can only be 3 on the air at the same time.
+**Yellow (Max level: 8):** Automated seeking missiles, it fires missiles that automatically track enemies, there can only be 3 on the air at the same time. All shots from this power start their trajectory from the player ship's center.
 
-**Level Up:** Missiles deal more damage. This upgrade appear at level 3 and 5.
+**Level Up:** Missiles deal more damage. This upgrade appears at level 3 and 5.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.3.1.gif)
 ![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.3.3.gif)
 ![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.3.5.gif)
 
-**Green (Max lvl: 8):** Shields positions and movements, they stop incoming damage.
+**Green (Max level: 8):** Shields positions and movements, they follow the player's ship (with a slight delay) and stop incoming damage. 
 
-**Level Up:** Each level grants 5 damage points to resist. A damage point can be either a bullet (1 point) or an enemy (the same points as life enemy has left).
+**Level Up:** Each level grants 5 damage points to resist before a level is lost. Damage points can be projectiles and enemies (on contact), and their damage equivalent would be the life points they have left. This upgrade appears on all levels, but the shields start as color red, change to green at level 2, to yellow at level 4, and back to green at level 6. When gaining the first level, the shields will appear and do a large spin animation around the player's ship before getting into their positions depending on the current type equipped.
 
 
 
