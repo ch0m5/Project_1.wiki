@@ -88,6 +88,14 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-1
 **Blue (Normal):** Blue bullets that move horizontally to the right. **Level Up:** More bullets or more damage per bullet, both slightly increase the effect area.
 
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.7.gif)
+
 **Orange (Fintael):** Missiles stay close above or below the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. **Level Up:** Adds more missiles, 1 per level with a new trajectory (upwards and downwards) each.
 
 **Green (Rolling):** The shields circle around the player, each at the opposite side of the other.
