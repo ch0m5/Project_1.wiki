@@ -100,7 +100,7 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Orange (Fintael):** Missiles stay close above or below the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards.
 
-**Level Up:** Adds more missiles, 1 per level with a new trajectory (upwards and downwards) each.
+**Level Up:** Adds more missiles. One moving diagonally down at level 1, one added moving up at level 2, and 1 added both above and below at level 4.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
 ![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
@@ -127,7 +127,7 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Orange (Hawk):** Bombs that move in a straight line above or below the player's ship, vertically or diagonally to the right.
 
-**Level Up:** Adds more bombs, 1 per level with a new trajectory (vertical or diagonal) each.
+**Level Up:** Adds more bombs. One moving vertically down at level 1, one added moving up at level 2, and 1 added both above and below at level 4 moving diagonally forwards (to the right).
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.2.1.gif)
 ![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.2.3.gif)
@@ -154,7 +154,7 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Orange (Normal):** Bombs that move up or down from the player's ship with a curved trajectory.
 
-**Level Up:** Adds more bombs, 1 per level with a new trajectory (upwards or downwards and right or left) each.
+**Level Up:** Adds more bombs. One moving down forwards (right) at level 1, one added moving up forwards at level 2, and 1 added both above and below moving backwards (left) at level 4.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.2.1.gif)
 ![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.2.3.gif)
@@ -181,7 +181,7 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Orange (Laser):** Green short laser beams that move on a straight line upwards or diagonally to the rear (left) from the player's ship.
 
-**Level Up:** NO FUCKING CLUE (YET).
+**Level Up:** Adds more lasers. Two, one moving vertically up and the other down at level 1, two more added moving diagonally backwards at level 2.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.2.1.gif)
 ![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.2.3.gif)
