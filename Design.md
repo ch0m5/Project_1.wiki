@@ -86,7 +86,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 **Level Up:** Each level grants 5 damage points to resist. A damage point can be either a bullet (1 point) or an enemy (the same points as life enemy has left)
 
 ### Type-1
-**Blue (Normal):** Blue bullets that move horizontally to the right. **Level Up:** More bullets or more damage per bullet, both slightly increase the effect area.
+**Blue (Normal):** Blue bullets that move horizontally to the right.
+
+**Level Up:** Adds more bullets or more damage per bullet (bigger bullet), both increase the effect area.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
@@ -96,7 +98,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.6.gif)
 ![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.7.gif)
 
-**Orange (Fintael):** Missiles stay close above or below the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. **Level Up:** Adds more missiles, 1 per level with a new trajectory (upwards and downwards) each.
+**Orange (Fintael):** Missiles stay close above or below the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards.
+
+**Level Up:** Adds more missiles, 1 per level with a new trajectory (upwards and downwards) each.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
@@ -111,7 +115,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.5.gif)
 
 ### Type-2
-**Blue (Reverse):** Orange bullets that are shot on a straight line both to the rear (left) of the ship and the front (right). **Level Up:** More bullets and slighlty increased effect area, added diagonal paths to the rear ones with enough level.
+**Blue (Reverse):** Orange bullets that are shot on a straight line both to the rear (left) of the ship and the front (right).
+
+**Level Up:** Adds more bullets or more damage per bullet (bigger bullet), added new paths to the rear (left) with enough level.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.2.gif)
@@ -121,7 +127,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.6.gif)
 ![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.1.7.gif)
 
-**Orange (Hawk):** Bombs that move in a straight line above or below the player's ship, vertically or diagonally to the right. **Level Up:** Adds more bombs, 1 per level with a new trajectory (vertical or diagonal) each.
+**Orange (Hawk):** Bombs that move in a straight line above or below the player's ship, vertically or diagonally to the right.
+
+**Level Up:** Adds more bombs, 1 per level with a new trajectory (vertical or diagonal) each.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
@@ -138,7 +146,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.5.gif)
 
 ### Type-3
-**Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. **Level Up:** Adds more beams, more damage per beam, and/or changes the firing directions or adds new ones.
+**Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level.
+
+**Level Up:** Adds more beams or more damage per beam (bigger/thicker beam), some levels add or change firing paths.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.2.gif)
@@ -148,7 +158,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.6.gif)
 ![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.7.gif)
 
-**Orange (Normal):** Bombs that move up or down from the player's ship with a curved trajectory. **Level Up:** Adds more bombs, 1 per level with a new trajectory (upwards or downwards and right or left) each.
+**Orange (Normal):** Bombs that move up or down from the player's ship with a curved trajectory.
+
+**Level Up:** Adds more bombs, 1 per level with a new trajectory (upwards or downwards and right or left) each.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
@@ -165,7 +177,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.5.gif)
 
 ### Type-4
-**Blue (Way):** White bullets that move to the right within a cone shape. **Level Up:** Adds more bullets.
+**Blue (Way):** White bullets that move to the right within a cone shape.
+
+**Level Up:** Adds more bullets or more damage per bullet (bigger bullet), both increase the effect area.
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.2.gif)
@@ -175,7 +189,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.6.gif)
 ![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.1.7.gif)
 
-**Orange (Laser):** Green short laser beams that move on a straight line upwards or diagonally to the rear (left) from the player's ship. **Level Up:** .
+**Orange (Laser):** Green short laser beams that move on a straight line upwards or diagonally to the rear (left) from the player's ship.
+
+**Level Up:** NO FUCKING CLUE (YET).
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
