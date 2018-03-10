@@ -98,6 +98,12 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Orange (Fintael):** Missiles stay close above or below the player's ship for a brief moment, then launch to the right making a diagonal trajectory downwards or upwards. **Level Up:** Adds more missiles, 1 per level with a new trajectory (upwards and downwards) each.
 
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.5.gif)
+
 **Green (Rolling):** The shields circle around the player, each at the opposite side of the other.
 
 **Special Attack Weapon:** Two blue balls move vertically from the current position of the player's ship, one upwards and the other downwards, each shooting a giant blue bullet, that moves horizontally to the right, 3 times before stopping and disappearing. The giant bullets damage enemies on impact, and a total of 6 balls appear (3 firing cycles with a short time interval between them).
@@ -105,7 +111,23 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-2
 **Blue (Reverse):** Orange bullets that are shot on a straight line both to the rear (left) of the ship and the front (right). **Level Up:** More bullets and slighlty increased effect area, added diagonal paths to the rear ones with enough level.
 
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.7.gif)
+
 **Orange (Hawk):** Bombs that move in a straight line above or below the player's ship, vertically or diagonally to the right. **Level Up:** Adds more bombs, 1 per level with a new trajectory (vertical or diagonal) each.
+
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.7.gif)
 
 **Green (Side):** The shields defend the top and bottom of the player's ship in a vertical formation.
 
@@ -114,7 +136,23 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-3
 **Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level. **Level Up:** Adds more beams, more damage per beam, and/or changes the firing directions or adds new ones.
 
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.7.gif)
+
 **Orange (Normal):** Bombs that move up or down from the player's ship with a curved trajectory. **Level Up:** Adds more bombs, 1 per level with a new trajectory (upwards or downwards and right or left) each.
+
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.7.gif)
 
 **Green (Front):** The shields defend the front (right) of the player's ship in a vertical formation.
 
@@ -123,7 +161,23 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 ### Type-4
 **Blue (Way):** White bullets that move to the right within a cone shape. **Level Up:** Adds more bullets.
 
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.2.7.gif)
+
 **Orange (Laser):** Green short laser beams that move on a straight line upwards or diagonally to the rear (left) from the player's ship. **Level Up:** .
+
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.2.gif)
+![lvl3](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.3.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.4.gif)
+![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.5.gif)
+![lvl6](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.6.gif)
+![lvl7](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.1.7.gif)
 
 **Green (Rear):** The shields defend the back (left) of the player's ship in a vertical formation.
 
