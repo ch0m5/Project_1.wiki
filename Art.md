@@ -13,6 +13,11 @@ Applying these concepts to Andro Dunos we arrive to the conclusion that what Vis
 ## Sprites
 
 ## Level art
+MAIN MENU AND TUTORIAL
+Analysing deeply both graphic parts of the game we get to a conclusion.
+When the main menu appears we see that the background is a kind of a huge mechanism. This leads us to think that the game is about technology, machines and some other related things.
+After this interface, the game
+
 
 - [ ] Art (25%):
 - [ ] Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
