@@ -89,9 +89,9 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Level Up:** Each level grants 5 damage points to resist before a level is lost. Damage points can be projectiles and enemies (on contact), and their damage equivalent would be the life points they have left. This upgrade appears on all levels, but the shields start as color red, change to green at level 2, to yellow at level 4, and back to green at level 6.
 
-![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.1.gif)
-![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.2.gif)
-![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.4.gif)
+![red](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.1.gif)
+![green](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.2.gif)
+![yellow](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.4.gif)
 
 When gaining the first level, the shields will appear and do a large spin animation around the player's ship before getting into their positions depending on the current type equipped.
 
@@ -120,6 +120,8 @@ When gaining the first level, the shields will appear and do a large spin animat
 
 **Green (Rolling):** The shields circle around the player, each at the opposite side of the other.
 
+![Rolling](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.4.gif)
+
 **Special Attack Weapon:** Two blue balls move vertically from the current position of the player's ship, one upwards and the other downwards, each shooting a giant blue bullet, that moves horizontally to the right, 3 times before stopping and disappearing. The giant bullets damage enemies on impact, and a total of 6 balls appear (3 firing cycles with a short time interval between them).
 
 ![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/1.5.gif)
@@ -146,6 +148,8 @@ When gaining the first level, the shields will appear and do a large spin animat
 ![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.2.5.gif)
 
 **Green (Side):** The shields defend the top and bottom of the player's ship in a vertical formation.
+
+![Side](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/2.4.gif)
 
 **Special Attack Weapon:** A barrage of bullets that fire to two different directions: to the rear (left) of the player covering a cone-shaped area and to the front (right) following two diagonal straight lines, damaging all enemies that the bullets hit.
 
@@ -174,6 +178,8 @@ When gaining the first level, the shields will appear and do a large spin animat
 
 **Green (Front):** The shields defend the front (right) of the player's ship in a vertical formation.
 
+![Front](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.4.gif)
+
 **Special Attack Weapon:** Three green straight-lined thunderbolts that spin within a radius around the player, damaging any enemy they touch.
 
 ![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.5.gif)
@@ -200,6 +206,8 @@ When gaining the first level, the shields will appear and do a large spin animat
 ![lvl5](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.2.5.gif)
 
 **Green (Rear):** The shields defend the back (left) of the player's ship in a vertical formation.
+
+![Rear](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.4.gif)
 
 **Special Attack Weapon:** Two consecutive bursts of short explosions that start on the player's ship and continue to the front (right), damaging all enemies on hit in a cone-shaped area.
 
