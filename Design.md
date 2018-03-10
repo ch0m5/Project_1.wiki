@@ -87,9 +87,15 @@ The ship has 4 different *powers* and a different variant of 3 of them (yellow p
 
 **Green (Max level: 8):** Shields positions and movements, they follow the player's ship (with a slight delay) and stop incoming damage. 
 
-**Level Up:** Each level grants 5 damage points to resist before a level is lost. Damage points can be projectiles and enemies (on contact), and their damage equivalent would be the life points they have left. This upgrade appears on all levels, but the shields start as color red, change to green at level 2, to yellow at level 4, and back to green at level 6. When gaining the first level, the shields will appear and do a large spin animation around the player's ship before getting into their positions depending on the current type equipped.
+**Level Up:** Each level grants 5 damage points to resist before a level is lost. Damage points can be projectiles and enemies (on contact), and their damage equivalent would be the life points they have left. This upgrade appears on all levels, but the shields start as color red, change to green at level 2, to yellow at level 4, and back to green at level 6.
 
+![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.1.gif)
+![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.2.gif)
+![lvl4](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.4.gif)
 
+When gaining the first level, the shields will appear and do a large spin animation around the player's ship before getting into their positions depending on the current type equipped.
+
+![spin](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/x.4.spin.gif)
 
 ### Type-1
 **Blue (Normal):** Blue bullets that move horizontally to the right.
