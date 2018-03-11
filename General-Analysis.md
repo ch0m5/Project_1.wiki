@@ -58,13 +58,24 @@ The genre was very popular at the time. Some similar games were:
 ![Tengai ](https://lh3.googleusercontent.com/-SNFwAmKs3EiAvAEwyg9HdoTkXADxjFlv9ngwYveJ_sbiNfPfQJZ2pzwUACyLIaECI-I=h900)
 
 
-## Market positioning
-The market positioning is to define where your product or service is in relation to others that offer similar items or services in the market.
-A well done market positioning implies that your product is seen as unique.
+## Market positioning 
 
-As we know, the videogame industry started with Atari by Nolan Bushnell in 1972. Obviously at that time there wasn't a large range of games but as time went by, more and more games were being created.
-When Andro Dunos was launched in 1992 there already existed some important videogames as "Street Figther 2", "Mortal Kombat", Super Mario World", "Sonic the Hedgehog", etc... that's why Andro Dunos hadn't a huge impact, there was a lot of hard competitiveness between all of them.
-
+As we know, the videogame industry started with Atari by Nolan Bushnell in 1972. When Andro Dunos was launched in 1992, shoot'em up games were really popular.
+Arcades were popular at the time. compared with home consoles specs, arcades where far more powerful, which leads to beter graphics, sounds and more complex games. 
+Andro Dunos was originally realeased for the arcade machines, but was later on published in the NEO_GEO home console system. Sadly the Console didnt sell too mucho because of the price.
+Various versions of the game were released in different versions and places.
+Some versions were:
+* Europe MVS vr.1
+* Europe MVS vr.2
+* US MVS vr.1
+* US MVS vr.2
+* Asia MVS vr.1
+* Japan MVS vr.1
+* Japan MVS vr.2
+* Japan MVS vr.3
+* NEO_MVS
+* Japanese Hotels
+ 
 # Technical profile
 ### The Neo Geo
 Andro Dunos was developed for both MVS and AES versions of the NeoGeo, which is an Arcade machine developed by SNK. Shortly after the release of the Arcade cabinets, SNK developed the Neo Geo home console Neo Geo AES.
@@ -115,20 +126,6 @@ Interesting facts:
 * Andro Dunos is one of the smallest games in terms of memory (thirty-four megabits only)
 * Andro Dunos is by far the tinyest shooting game ever made for the system of SNK.
 
-info [here](https://wiki.neogeodev.org/index.php?title=Andro_Dunos)
-
-technology about neo-geo [here ](https://wiki.neogeodev.org/index.php?title=Main_Page)
-
- neogeo mvs info [here ](https://wiki.arcadeotaku.com/w/Beginners_Guide_To_SNK_Neo_Geo_MVS)
-
-[another ](https://en.wikipedia.org/wiki/Neo_Geo_(system))
-
-[game specs](http://video-games.wikia.com/wiki/Andro_Dunos)
-
-[Video de mvs](https://www.youtube.com/watch?v=FtG0LD6iKho)
-
-[basic info about game](https://www.arcade-history.com/?page=detail&id=82)
-
 
 # History of the game 
 Andro Dunos was developed by Japanese software company Visco Corporation and published in 1992 by SNK Corporation. 
@@ -148,14 +145,6 @@ Andro Dunos was released both for the Neo Geo MVS (Arcade version) on 15/6/1992 
 Version of release: 7.17.92
 
 Date of Release: July 17, 1992.
-
-
-
--General analysis (15%):
-- [X] Genre, similar games.
-- [ ] market positioning.
-- [X] Technical profile: hardware used (spu, memory), original resolution, fps, etc.
-- [X] History of the game: Original creators, date of release, hardware, history of versions, etc.
 
 Go [Back](https://github.com/ch0m5/Project_1/wiki)
 
