@@ -2,9 +2,9 @@ Some of the songs from Andro Dunos are divided into an intro and a loop. This is
 
 In the following links you'll access the music and the sound effects:
                                                                           
-[Music in OGG format](https://github.com/ch0m5/Project_1/tree/soundtrack/Andro%20Dunos%20Audio%20Files/Music)
+[Music in OGG format](https://github.com/ch0m5/Project_1/tree/master/Audio%20Files/Music)
 
-[Sound Effects in WAV format](https://github.com/ch0m5/Project_1/tree/soundtrack/Andro%20Dunos%20Audio%20Files/Sound%20FX)
+[Sound Effects in WAV format](https://github.com/ch0m5/Project_1/tree/master/Audio%20Files/Sound%20FX)
 
 
 ## Music 
