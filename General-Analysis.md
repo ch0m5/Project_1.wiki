@@ -1,15 +1,15 @@
 # Genre
-Andro Dunos is a shoot'em up, which means that it involves constant movement and fast-paced action. The player must advance through different scenarios while firing at enemies and dodging obstacles. It requires high reflexes and hand coordination, as the number of foes can result overwhelming at times, even with the power-ups that you can acquire along the levels that upgrade your combat capacities.
+Andro Dunos is a shoot'em up, which means that it involves constant movement and fast-paced action. The player must advance through different scenarios while firing at enemies and dodging obstacles. It requires high reflexes and hand-eye coordination, as the number of foes can result overwhelming at times, even with the power-ups that you can acquire along the levels that upgrade your combat capacities.
 
 ## Genre History
 
-The origins of Shoot'em up genre comes back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. It was eventually released on arcades in the 70s.
+The origins of the Shoot'em up genre dates back to 1962 with **Spacewar!**. the game was developed by Steve Russell and other MIT students in a PDP-1. It was eventually released on arcades in the 70s.
 
 ![Spacewars!](http://4.bp.blogspot.com/-KbiY-78DWZw/TyEwp8mplLI/AAAAAAAAAHM/NHsCIPS1G7I/s1600/dec_spacewar.full.jpg)
 
 _Spacewars!_
 
-Later on, games like  Space Invaders (1978) and Asteroids (1979) became viral popularicing the genre. By the 80s and the 90s this genre became popular encouraging developers to create a huge variety of  shoot'em up games, specially in Japan.
+Later on, games like  Space Invaders (1978) and Asteroids (1979) became viral popularizing the genre. By the 80s and the 90s this genre became popular encouraging developers to create a huge variety of  shoot'em up games, specially in Japan.
 
 ![Space Invaders](http://www.retrokroker.com/wp-content/uploads/2016/04/Space-invaders-1024x768.jpg)
 
@@ -111,7 +111,7 @@ Controls:
 
 ![Neo Geo MVS controls](http://pre05.deviantart.net/c69a/th/pre/i/2017/078/c/b/neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t612.jpg)
 
-Curiosities:
+Interesting facts:
 * Andro Dunos is one of the smallest games in terms of memory (thirty-four megabits only)
 * Andro Dunos is by far the tinyest shooting game ever made for the system of SNK.
 
@@ -135,14 +135,15 @@ Andro Dunos was developed by Japanese software company Visco Corporation and pub
 Visco was founded by Tetsuo Akiyama in 1982. The company originally developed various games for Arcade machines developed by Taito and other platforms such as NES, Nintendo 64 or NeoGeo.
 Nowadays Visco manufactures gambling electronic devices such as Slot machines.
 
-Andro Dunos was released both for the Neo Geo MVS (Arcade version) on 15/6/1992 and the Neo Geo AES (home console version) on 17/7/1992. The game was released at the same time both in Japan and USA. For more info about MVS and AES, check the Technical Profile point of this Wiki page.
+Andro Dunos was released both for the Neo Geo MVS (Arcade version) on 15/6/1992 and the Neo Geo AES (home console version) on 17/7/1992. The game was released at the same time both in Japan and USA. For more info about MVS and AES, check the technical profile point of this Wiki page.
 
 ### Original Development Team
 * Producer: Tetsuo Akyiama
 * Director: Don Gabacho
 * Assistant Director:Keisuke Usami
-* Programmer: R.Mutoh (Danna City)
+* Programmer: R.Mutoh,Danna City
 * Character design: Yuji Masuda, Tel.Y Yasushi
+* Sound Composer: Ken'ichi Kamio
 
 Version of release: 7.17.92
 
