@@ -15,12 +15,15 @@ The game consists of 7 levels:
 
 The space ships travel through the moon surface, entering one of its craters and going out to fight the boss. The moon is an easy level that helps getting used to the controls and the game mechanics. Enemies projectile and ship movement requires that the player moves continuously in the screen without hitting anything. Enemy ships appear from different positions, encouraging to test all different laser types. The movement of the screen is almost straight helping the player to get use to stay inside the levels boundaries.
 
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%201/Tileset/Floor_all.png) of stage 1.
+
 2. Mechanized unit:
 
 ![Mechanised Unit](http://2.bp.blogspot.com/-N2h9WFRiq58/TotWSMNd0FI/AAAAAAAABu8/K48T_ECNscs/s1600/Andro_Dunos_04.png)
 
 The inside of a machine like scenario. The ship encounters waves of enemy ships and turrets. The camera goes down in an elevator and then faces an enemy sub-boss machine. Continuing until finding the boss. Mechanized unit is a level with an intermediate difficulty, there are more enemies and requires the player to focus and understand the uses of laser types to continue with ease. The level walls start changing, the ship must move to dodge pillars without hitting the level walls.
 
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%202/Tileset/Floor%202.png) of stage 2.
 
 3. Alien: 
 
@@ -28,6 +31,7 @@ The inside of a machine like scenario. The ship encounters waves of enemy ships 
 
 Straight moving level with organic like scenario with parasite enemies and boss. Alien level has a high difficulty. The player must move inside a narrow space, with level walls that change sizes avoiding touching them. Enemies are totally new with unexpected movement and firing patterns.
 
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%203/Tileset/Sub%20bg%20antes%20del%20boss.png) of stage 3.
 
 4. Caven:
 
@@ -35,19 +39,25 @@ Straight moving level with organic like scenario with parasite enemies and boss.
 
 Cavern scenario with regular enemy ships. Flying through the cave, Fighting a big sub-boss enemy ship, until arriving to a train like boss. Caven level has and intermediate level difficulty, with some new enemy ships and new moving patterns for known enemies. Movement is limited by cavern boundaries and rocky spikes.
 
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%204/Tileset/layout4.png) of stage 4.
+
 5. Meteorite
 
 ![Meteorite](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/androdunos%20meteor%20level.jpg?raw=true)
 
 Space scenario with asteroids. Meteorite level has an intermediate difficulty. At this level the player encounters a few new enemies. Ship movement is limited by moving asteroids which the player needs to shoot or dodge.
 
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%205/Tileset/Background/collisionlayout5_1.png) of stage 5 (1).
+
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%205/Tileset/Background/collisionlayout5_2.png) of stage 5 (2).
 
 6. Secret Base
 
-![Secret Base](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/androdunos%20secret%20base%20level.jpg?raw=true)
+![Secret Base](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%206/Tileset/floor%20lvl%206.png)
 
 The ship infiltrates a secret base through a rocky cavern, reaching the base and its boss. Secret base has a high difficulty. Most enemies are known with a new few exceptions that require the player to stay alert. Enemy waves are numerous needing a high skilled pilot. The ships movement is limited by the rocks of the cavern until reaching the secret base where its easier to maneuver. 
 
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%206/Tileset/floor%20lvl%206.png) of stage 6.
 
 7. Core
 
@@ -55,6 +65,9 @@ The ship infiltrates a secret base through a rocky cavern, reaching the base and
 
 Last level, the ship arrives at the enemy base an infiltrates to its center destroying the base core. Later the player evacuates the base and encounters the final boss. Core level has a high difficulty level, that requires the player to have knowledge of enemies, movements and laser types to make his way through waves of enemies, dodging obstacles and projectiles. The movement is really limited and the camera moves around in different directions. Its a long level with difficult sub-boss and boss. This level requires skills and precision.
 
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%207/FINAL%20BOSS/Tileset/Background/Heatmap/Map%20colision%20stage%207.png) of stage 7.
+
+[Collision Layout](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%207/FINAL%20BOSS/Tileset/Background/Heatmap/BackGround_lv8_colision%20map%20(1).png) of the final boss.
 
 # Gameplay 
 
