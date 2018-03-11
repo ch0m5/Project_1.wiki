@@ -291,8 +291,6 @@ All move around the screen in a diagonal pattern.
 | ![Yellow]() | Adds one level to the yellow power | --- | --- |
 | ![Green]() | Adds one level to the green power | --- | --- |
 | ![Bonus]() | Adds 1000 points to the player at the end of the stage | --- | Collecting all 7 on a stage grants a perfect bonus |
-|![power-up ship](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/power-up%20ship.PNG?raw=true)| Alone | Single direction toward player | --- | down, up, and then back| When killed leaves power-up, start in S power-up. Different colors |
-|![long airplanes with gold wings](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/gold%20wings.PNG?raw=true) | Groups in different formations | Straight forward | BLue Spheres| Sprites tilting airplane | --- | 
 
 ## Map
 
