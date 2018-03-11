@@ -1,8 +1,8 @@
 ## Mood Analysis
-We weren't able to find any concept art of the game itself. However, Andro Dunos is a 16 bits game, wit a science-fiction theme. the player can found futuristic sort of enemies along the gameplay such as spaceships, missiles, turrets. The game elapses through different common sci_fy scenarios like the Moon, an allien's mouth and a meteorite belt.
+We weren't able to find any concept art of the game itself. However, Andro Dunos is a 16 bits game, wit a science-fiction theme. the player can found futuristic sort of enemies along the gameplay such as spaceships, missiles, turrets. The game elapses through different common Sci Fi scenarios like the Moon, an alien's mouth and a meteorite belt.
 
 In terms of art, the concept of the field of view is really important in video games. 
-The field of view can be roughly divided in emotional areas based on the physical way we human perveice the world. Things on top of the field of view are sensed as sky, unknown, and risk, as the bottom is felt as home, ground and stable.
+The field of view can be roughly divided in emotional areas based on the physical way we human perceive the world. Things on top of the field of view are sensed as sky, unknown, and risk, as the bottom is felt as home, ground and stable.
 The right side is felt as the forward going of the time, and the left one is the past or the beginning of something. Just based on that simple rules an element placed-on or looking-at inside the field of view will unavoidably express something relating to that perception.
 
 ![Storytelling](https://github.com/ch0m5/Project_1/blob/gh-pages/jhnkjn.PNG)
@@ -11,7 +11,7 @@ The right side is felt as the forward going of the time, and the left one is the
 Applying these concepts to Andro Dunos we arrive to the conclusion that what Visco Corporation developers were looking for is to make you feel that you are immersed in an adventure and it's impossible to go back, so take strength and end up what you have started! 
 
 ## Sprites
-In order to rip the game sprites, the team used [WinkaWax tool](http://www.winkawaks.org/) and Photoshop to clean and export in png formats.
+In order to rip the game sprites, the team used [WinkaWax tool](http://www.winkawaks.org/) and Photoshop to clean and export in .png formats.
 All the sprites can be seen [here](https://github.com/ch0m5/Project_1/tree/master/Sprites).
 
 Sprites are organized by 
@@ -26,7 +26,7 @@ Sprites are organized by
 ## Level art
 * **MAIN MENU AND TUTORIAL**
 
-Analysing deeply both graphic parts of the game we get to a unique conclusion.
+Analyzing deeply both graphic parts of the game we get to a unique conclusion.
 When the main menu appears we see that the background is a kind of a huge mechanism, this leads us to think that the game is about technology, machines and some other related things.
 After this interface, the game takes us to a little tutorial of how to play. Then appears a cinematic in which the the spaceship takes off, what this cinematic really wants to transmit to the player is that the adventure is ready to start and transports us emotionally to the place and emotion of the main character.
 
@@ -34,7 +34,7 @@ After this interface, the game takes us to a little tutorial of how to play. The
 
 * **STAGE 1: THE MOON**
 
-As the name suggests, this stage is set in the Moon. We can see that the level is divided in two differents backgrounds. The first one seems to be the surface of the Moon and some planets, in which we observe the contrast between the darkness of colors used and the enemies.
+As the name suggests, this stage is set in the Moon. We can see that the level is divided in two different backgrounds. The first one seems to be the surface of the Moon and some planets, in which we observe the contrast between the darkness of colors used and the enemies.
 There is a part where we get into a a cave where we notice a very important aspect, now the path is not regular and you can find rocks that you must avoid.
 
 ![The moon](https://github.com/ch0m5/Project_1/blob/gh-pages/moon.PNG)
@@ -54,7 +54,7 @@ Once we arrive to the third level we get into an alien, exactly seems to be the 
 
 * **STAGE 4: CAVEN**
 
-Caven, fourth level of the game. As it's name indicates, is ambiented in a cave mainly done with cold colors blue and green. We can see stalactites and behind them all dark so that the background have a point of depth. Artistically is one of the best levels in the game.
+Caven, fourth level of the game. As it's name indicates, it's set in a cave mainly done with cold colors blue and green. We can see stalactites and behind them all dark so that the background have a point of depth. Artistically is one of the best levels in the game.
 
 ![Caven](https://github.com/ch0m5/Project_1/blob/gh-pages/caven.PNG)
 
@@ -75,7 +75,7 @@ Artistically is one of the best, we can see how the developers played with a lar
 
 * **STAGE 7: CORE + FINAL BOSS**
 
-Core, the last level to get through in order to complete the game. We see how the colors used here are the same as in the Main Menu, purple mechanic background and yellow walls. These details leads us to think that we are in the most important moment. Once we finish the stage we arrive to the last part, the final boss. At this point everything changes, we get out of that tunel and we arrive to a dark place that seems to be the outerspace where we face a boss that seems to be much more powerful than all the others. A nice detail of the boss is that it has a brain, so it's new because all the enemies seen before were simple machines.
+Core, the last level to get through in order to complete the game. We see how the colors used here are the same as in the Main Menu, purple mechanic background and yellow walls. These details leads us to think that we are in the most important moment. Once we finish the stage we arrive to the last part, the final boss. At this point everything changes, we get out of that tunnel and we arrive to a dark place that seems to be the outer space where we face a boss that seems to be much more powerful than all the others. A nice detail of the boss is that it has a brain, so it's new because all the enemies seen before were simple machines.
 
 ![Core](https://github.com/ch0m5/Project_1/blob/gh-pages/7.PNG)
 ![CoreBoss](https://github.com/ch0m5/Project_1/blob/gh-pages/7boss.PNG)
