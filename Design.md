@@ -267,7 +267,6 @@ Name should be the photo or sprite
 | silver destroyer | Alone | Comes from back of the screen, opens arms to fire| Multiple blue spheres in wave movement| open and coses arms and fire| ---|
 |Boss 4 drone|Groups|Floats and Charges to player|No|Spinning gears|---|
 |Tarin boss lvl 4| Alone| Forward and Backwards| Fire launcher, lasers| Wheels, aiming turret and opening hatch, laser thrower|  throws enemy drones and fire at enemy ship, hatch turret and ship suffer damage. after destruction, must target Laser launcher|
-| Image | Groups | Action or Movement| Fire | Sprite movement| Observation | 
 |spikes|Alone|Target player|No|no||
 |Drill| Alone| Moves up and down following player| Green laser| 
 |Spinner|Alone| Spins| No| ---| ---|
@@ -278,8 +277,9 @@ Name should be the photo or sprite
 |green sphere spins| Yes| spins toward player| no|spins|---|
 |teleprompters| yes| charges at player|no|spins|---|
 |mini turrets| spins| spins around green ship| yellow laser| spins|---|
-|Boss Lvl 5| Alone|Open and closes| shot energy circles and ships| open and closes| must hit the center eye while open to deal damage|
+|Green ship|Alone|---| Up and down following player|---|---|
 |mini laser shooter| Yes| shots straight laser at enemy position| laser| spins|---|
+||Boss Lvl 5| Alone|Open and closes| shot energy circles and ships| open and closes| must hit the center eye while open to deal damage|
 
 ## Items
 
