@@ -235,19 +235,19 @@ Name should be the photo or sprite
 |![extendable arm](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/extendable%20arm.PNG?raw=true)| Alone | Up and down| Green laser | Extendable arm up and down| Height of turret follows player position| 
 |![flying turret ](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/flying%20turret.PNG?raw=true)| Alone | --- | Blue circles in “x” shape | Engine spins| --- | 
 |![boss a core surrounded by 4 semi circular pieces](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/First%20Boss.PNG?raw=true) | Alone | Circular moving pattern and then opens the 4 shields | The core start shooting blue spheres while spinning resulting in an in spiral shape fire pattern | Core spins, outer ring spins and opens in 4 parts| Core needs to be hit to damage |
-| double motor | Alone | Forward | --- |Tilts and Turn Back| Come from the background|
-| Ground Moving Turrets | Alone | Fire and Follow the player walking on ground| Blue spheres| Walking and aiming | Walking follows the player |
-| Energy beam | Alone | Energy beam blocker ??| --- | Going up | -- |
-| elevator turrets | No | Fire and aim | Yellow Spheres| Appearing and disappearing | --- |
-| Sub boss lvl 2| Alone | Back and forward | Blue spheres | Gears turns | --- |
-| spawner | Alone | Spawns enemy | No | No | --- | 
-| enemy missile | --- | --- | ---- | ---- | --- |
-| Boss Level2 | Alone | Up and down,  pillar movement,| 2 Laser |  Shakes, gears spinning, up and down movement| Damages applies to main turret|
-| pebbles | Groups | Forward in a wave like motion|No|No|---|
-| parasite | Alone| Forward movement|Yellow spheres| Tail and head movement|---|
-|3 eye worm|Alone|Stays in position |3 fire spheres|Wiggles and open mouth to fire| ---|
-| acaro alienigena | Groups| Straight line forward| No| Opening and moving blades| Appearing in waves|
-| Tumor | Alone| Move up and stays in position | No| Tremble| ---|
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/double%20motor.PNG) | Alone | Forward | --- |Tilts and Turn Back| Come from the background|
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/Ground%20moving%20turet.PNG) | Alone | Fire and Follow the player walking on ground| Blue spheres| Walking and aiming | Walking follows the player |
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/Energy%20beam.PNG) | Alone | Energy beam blocker ??| --- | Going up | -- |
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/elevator%20turrets.PNG) | No | Fire and aim | Yellow Spheres| Appearing and disappearing | --- |
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/sub%20boss%202.PNG)| Alone | Back and forward | Blue spheres | Gears turns | --- |
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/spawner.PNG) | Alone | Spawns enemy | No | No | --- | 
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/enemy%20missile.PNG) | --- | --- | ---- | ---- | --- |
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss2.PNG) | Alone | Up and down,  pillar movement,| 2 Laser |  Shakes, gears spinning, up and down movement| Damages applies to main turret|
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/pebbles.PNG) | Groups | Forward in a wave like motion|No|No|---|
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/parasite.PNG) | Alone| Forward movement|Yellow spheres| Tail and head movement|---|
+|![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/3%20eye%20worm.PNG)|Alone|Stays in position |3 fire spheres|Wiggles and open mouth to fire| ---|
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/acaro%20alienigena.PNG) | Groups| Straight line forward| No| Opening and moving blades| Appearing in waves|
+| ![](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/tumor.PNG) | Alone| Move up and stays in position | No| Tremble| ---|
 | Sperm|| Alone | Straight forward| Red spheres | Head and tail Wiggles| First movement slow, then it goes fast| 
 | flying worm | Alone| Slow movement. Wave like movement up and down| No| Turning around| ---|
 | pupa| Alone | Jumping movement through the screen | No | Wiggle| Comes in waves|
