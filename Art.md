@@ -11,6 +11,17 @@ The right side is felt as the forward going of the time, and the left one is the
 Applying these concepts to Andro Dunos we arrive to the conclusion that what Visco Corporation developers were looking for is to make you feel that you are immersed in an adventure and it's impossible to go back, so take strength and end up what you have started! 
 
 ## Sprites
+In order to rip the game sprites, the team used [WinkaWax tool](http://www.winkawaks.org/) and Photoshop to clean and export in png formats.
+All the sprites can be seen [here](https://github.com/ch0m5/Project_1/tree/master/Sprites)
+
+Sprites are organized by 
+* [UI elements](https://github.com/ch0m5/Project_1/tree/master/Sprites/User_Interface)
+* [Enemies](https://github.com/ch0m5/Project_1/tree/master/Sprites/Enemies%20and%20projectiles)
+* [Levels ](https://github.com/ch0m5/Project_1/tree/master/Sprites/Levels)with respective boss, background and tileset.
+* [Player ship](https://github.com/ch0m5/Project_1/tree/master/Sprites/Players%20Ships)
+* [Cinematics](https://github.com/ch0m5/Project_1/tree/master/Sprites/Cinematics)
+* Common level [elements](https://github.com/ch0m5/Project_1/tree/master/Sprites/Common%20level%20elements)
+
 
 ## Level art
 MAIN MENU AND TUTORIAL
@@ -29,15 +40,6 @@ There is a part where we get into a a cave where we notice a very important aspe
 * STAGE 2: MECHANIZED UNIT
 This level makes reference to the technology
 
- 
-
-
-
-
-- [ ] Art (25%):
-- [ ] Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
-- [ ] Sprites: All spritesheets as png with transparency: characters, items explosions, etc. This
-should include all animations and be ordered correctly (no memory dumps).
 - [ ] Level art: Analysis of each level art and it’s tileset ready to be used as a png.
 
 Go [Back](https://github.com/ch0m5/Project_1/wiki)
