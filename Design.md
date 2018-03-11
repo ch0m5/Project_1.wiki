@@ -282,15 +282,15 @@ Name should be the photo or sprite
 |![Boss Lvl 5](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%205.PNG)| Alone|Open and closes| shot energy circles and ships| open and closes| must hit the center eye while open to deal damage|
 
 ## Items
-All move around the screen in a diagonal pattern.
+All move around the screen in a diagonal pattern and bounce on the screen edges, 25 seconds after spawning they go through them.
 
 | Image | Effect | Sprite movement | Observation | 
 |-------|--------|-----------------|-------------|
-| ![Blue](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Blue.png) | Adds one level to the blue power |---|---|
-| ![Red](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Red.png) | Adds one level to the orange power |---|---|
-| ![Yellow](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Yellow.png) | Adds one level to the yellow power |---|---|
-| ![Green](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Green.png) | Adds one level to the green power |---|---|
-| ![Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Bonus.png) | Adds 1000 points to the player at the end of the stage |---| Collecting all 7 on a stage grants a perfect bonus |
+| ![Blue](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Blue.png) | Adds one level to the blue power | Central part with letter shines for an instant | None |
+| ![Red](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Red.png) | Adds one level to the orange power | Central part with letter shines for an instant | None |
+| ![Yellow](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Yellow.png) | Adds one level to the yellow power | Central part with letter shines for an instant | None |
+| ![Green](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Green.png) | Adds one level to the green power | Central part with letter shines for an instant | None |
+| ![Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Bonus.png) | Adds 1000 points to the player at the end of the stage | Bounces on itself in a bubble-like way | Collecting all 7 on a stage grants a perfect bonus |
 
 # Controls
 The player may move the ship in all directions using the required keys to go up, down, left or right. The controls allow the ship to also move in diagonal directions.
