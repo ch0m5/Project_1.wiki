@@ -282,26 +282,28 @@ Name should be the photo or sprite
 |![Boss Lvl 5](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%205.PNG)| Alone|Open and closes| shot energy circles and ships| open and closes| must hit the center eye while open to deal damage|
 
 ## Items
+All move around the screen in a diagonal pattern.
 
-| Image | Groups | Action or Movement| Fire | Sprite movement| Observation | 
-|------|--------|----------|------|----------------|-------------| 
-|![normal wave moving small one](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/normal%20wave%20moving.PNG?raw=true) | Groups of 4 | Move up and down in wave like motion| Blue spheres| Sprites spins| --- | 
+| Image | Effect | Sprite movement | Observation | 
+|-------|--------|-----------------|-------------|
+| ![Blue]() | Adds one level to the blue power | --- | --- |
+| ![Red]() | Adds one level to the orange power | --- | --- |
+| ![Yellow]() | Adds one level to the yellow power | --- | --- |
+| ![Green]() | Adds one level to the green power | --- | --- |
+| ![Bonus]() | Adds 1000 points to the player at the end of the stage | --- | Collecting all 7 on a stage grants a perfect bonus |
 |![power-up ship](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/power-up%20ship.PNG?raw=true)| Alone | Single direction toward player | --- | down, up, and then back| When killed leaves power-up, start in S power-up. Different colors |
 |![long airplanes with gold wings](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/gold%20wings.PNG?raw=true) | Groups in different formations | Straight forward | BLue Spheres| Sprites tilting airplane | --- | 
 
 ## Map
 
 # Controls
-the player may move the ship in all directions using the required keys to go up, down, left or right. the controls allows to the ship to also move in diagonal directions.
-one assigned button is set to fire normal proyectiles while the other button is to change between weapons. the are **four main type of weapons** 
-* foward horizontal fire
-* both backward and foward horizontal fire 
-* Diagonal fire shooting on angles of 45 degrees 
-* foward diagonal fire
+The player may move the ship in all directions using the required keys to go up, down, left or right. The controls allow the ship to also move in diagonal directions.
 
+One assigned button is set to fire all weapons on every press while the other button is to change between weapon sets (types).
 
-each type changes and become mor powerfull with each powerup you gather.
-after gathering at least 2 powerups and at the begging of each new game entry, there is a charge beam that can be fire leaving the fir button pressen until the ship flahes.
+![Tutorial](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/Tutorial.gif)
+
+If the blue power level is higher than 1, the player can charge an special attack holding the fire button and open fire ,when fully charged, releasing it.
 
 ![controls](http://caesar.logiqx.com/images/marquees/androdun.png)
 
