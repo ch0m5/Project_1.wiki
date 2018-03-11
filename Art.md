@@ -53,9 +53,16 @@ Once we arrive to the third level we get into an alien, exactly seems to be the 
 PHOTO OF THE LEVEL
 
 
-* **STAGE 4: SUB-BASE**
+* **STAGE 4: CAVEN**
+
+Caven, fourth level of the game. As it's name indicates, is ambiented in a cave mainly done with cold colors blue and green. We can see stalactites and behind them all dark so that the background have a point of depth. Artistically is one of the best levels in the game.
+
+PHOTO
 
 
+* **STAGE 5: METEORITE**
+
+After Caven we arrive to Meteorite. In terms of art, the design is very simple because of his repetitive background. But brings a feature of dangerous rocks thrown directly to you that you must avoid.
 
 
 - [ ] Level art: Analysis of each level art and it’s tileset ready to be used as a png.
