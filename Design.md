@@ -294,7 +294,8 @@ In the following grid there's information about each enemy. In order to see what
 |![Boss Lvl 5](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%205.PNG)| Alone|Open and closes| Shot energy circles and ships| Open and closes| Must hit the center eye while open to deal damage|115|40000|
 |![boss lvl 6](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%20lvl%206.PNG?raw=true)| Alone| Moves around the screen| blue lasers| Open an closes | drones come out of the boss. Must hit upper part or down part to damage|345|70000|
 |![boss level 7](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%20lvl%207.PNG?raw=true)| Alone| Open and closes and laser moves| Yellow spheres| Open and closes| Must hit orb  to damage|115|30000|
-|![Final boss](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%20lvl%207.PNG)| Alone| Fires, and charges at player| Shot multiple type of lasers| Blue spheres and lasers| Up and down and turret movement| boss has two stages. hit the red core to damage|230| 200000|
+|![Final boss](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/Final%20boss.PNG?raw=true)| Alone| Fires, and charges at player| Shot multiple type of lasers| Blue spheres and lasers| Up and down and turret movement|230| 200000|
+
 ## Items
 
 All move around the screen in a diagonal pattern and bounce on the screen edges, 25 seconds after spawning they go through them.
@@ -306,6 +307,7 @@ All move around the screen in a diagonal pattern and bounce on the screen edges,
 | ![Yellow](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Yellow.png) | Adds one level to the yellow power | Central part with letter shines for an instant | --- |
 | ![Green](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Green.png) | Adds one level to the green power | Central part with letter shines for an instant | --- |
 | ![Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Bonus.png) | Adds 1000 points to the player at the end of the stage | Bounces on itself in a bubble-like way | Collecting all 7 on a stage grants a perfect bonus |
+| ![Life](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/new%20life.PNG?raw=true) |Add a life | Clear screen spins | --- |
 
 # Controls
 The player may move the ship in all directions using the required keys to go up, down, left or right. The controls allow the ship to also move in diagonal directions.
