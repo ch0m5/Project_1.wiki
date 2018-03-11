@@ -66,7 +66,7 @@ After Caven we arrive to Meteorite. In terms of art, the design is very simple b
 ![Meteorite](https://github.com/ch0m5/Project_1/blob/gh-pages/meteorite.PNG)
 
 
-* **STAGE 6: SUB-BASE**
+* **STAGE 6: SECRET-BASE**
 
 Artistically is one of the best, we can see how the developers played with a larger range of colors than in other levels. It was, without doubt, a good choice for Andro Dunos.
 
