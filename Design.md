@@ -286,11 +286,11 @@ All move around the screen in a diagonal pattern.
 
 | Image | Effect | Sprite movement | Observation | 
 |-------|--------|-----------------|-------------|
-| ![Blue]() | Adds one level to the blue power | --- | --- |
-| ![Red]() | Adds one level to the orange power | --- | --- |
-| ![Yellow]() | Adds one level to the yellow power | --- | --- |
-| ![Green]() | Adds one level to the green power | --- | --- |
-| ![Bonus]() | Adds 1000 points to the player at the end of the stage | --- | Collecting all 7 on a stage grants a perfect bonus |
+| ![Blue](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Blue.png) | Adds one level to the blue power |---|---|
+| ![Red](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Red.png) | Adds one level to the orange power |---|---|
+| ![Yellow](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Yellow.png) | Adds one level to the yellow power |---|---|
+| ![Green](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Green.png) | Adds one level to the green power |---|---|
+| ![Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Bonus.png) | Adds 1000 points to the player at the end of the stage |---| Collecting all 7 on a stage grants a perfect bonus |
 
 ## Map
 
