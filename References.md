@@ -11,6 +11,7 @@ Techn info
 * https://www.emudesc.com/threads/coleccion-completa-neo-geo-cd-iso-multi-idioma-bfs.632338/#lg=_xfUid-1-1518740482&slide=0
 * https://es.wikipedia.org/wiki/Neo-Geo#Aspectos_t%C3%A9cnicos
 * https://www.youtube.com/watch?v=Z2nuugwl0uQ
+* http://lightlink.co.jp/kamio/english/
 
 History
 * https://es.wikipedia.org/wiki/SNK
