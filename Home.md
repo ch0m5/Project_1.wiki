@@ -1,5 +1,5 @@
 # Crispy Crunch: The Andro Dunos Project
-![Crispy crunch](http://thisweekfordinner.com/wp-content/uploads/2012/09/crispy-crunch-chocolate-chips-cookies-1-web.jpg)
+![Crispy crunch](https://raw.githubusercontent.com/ch0m5/Project_1/master/Crispy_Crunch_Logo.png)
 
 _Crispy Crunch Logo_
 
