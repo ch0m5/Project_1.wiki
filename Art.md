@@ -24,11 +24,13 @@ Sprites are organized by
 
 
 ## Level art
-MAIN MENU AND TUTORIAL
+* **MAIN MENU AND TUTORIAL**
+
 Analysing deeply both graphic parts of the game we get to a conclusion.
-When the main menu appears we see that the background is a kind of a huge mechanism. This leads us to think that the game is about technology, machines and some other related things.
+When the main menu appears we see that the background is a kind of a huge mechanism, this leads us to think that the game is about technology, machines and some other related things.
 After this interface, the game takes us to a little tutorial of how to play. Then appears a cinematic in which the the spaceship takes off, what this cinematic really wants to transmit to the player is that the adventure is ready to start and transports us emotionally to the place and emotion of the main character.
 (These parts are described in UI part)
+
 
 Andro Dunos has 7 different levels.
 * **STAGE 1: THE MOON**
