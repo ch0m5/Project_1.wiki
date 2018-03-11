@@ -280,6 +280,80 @@ In the following grid there's information about each enemy. In order to see what
 |![mini laser shooter](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/mini%20laser%20shooter.PNG)| Yes| shots straight laser at enemy position| laser| spins|---|8|150|
 |![Boss Lvl 5](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%205.PNG)| Alone|Open and closes| shot energy circles and ships| open and closes| must hit the center eye while open to deal damage|115|40000|
 
+
+TEST:
+
+| Image | Groups | Action or Movement| Fire | Sprite movement| Observation | Health Points|Points|
+|NoneNone|NoneNone--|NoneNoneNone-|NoneNone|NoneNoneNoneNoneNone-|NoneNoneNoneNone-|NoneNoneNone--|NoneNoneNone| 
+|![normal wave moving small one](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/normal%20wave%20moving.PNG?raw=true) | Groups of 4 | Move up and down in wave like motion| Blue spheres| Sprites spins| None | 1 |100|
+|![power-up ship](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/power-up%20ship.PNG?raw=true)| Alone | Moves left, then diagonal up, diagonal down, and reaches the middle of the screen, returns to original position. This cycle happens 3 times, then it moves in a straight line to the left | None | down, up, and then back| When killed leaves power-up. Different colors |1|100|
+|![long airplanes with gold wings](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/gold%20wings.PNG?raw=true) | Groups in different formations | Straight forward | BLue Spheres| Sprites tilting airplane | None |1|150|
+|![green spawner](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/green%20spawner.PNG?raw=true)| Alone | Spams 4 green flies | None | Sprite open and close | None | 4|450|
+|![green flies](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/green%20flies.PNG?raw=true)| Group of 4 | Moves straight forward, at the end of the screen they turn back | Blue Spheres | Turning back | The last one moves first and so on |2|150|
+|![round turrets](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/round%20turrets.PNG?raw=true)| Alone | Open to fire | 4 yellow sphere projectiles, up and sideways | Open and closes|None|5|400|
+|![silver spaceships with blue and red motor ](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/spaceship%20red%20motor.PNG?raw=true)| Groups of 4| Moves forward | Blue spheres| Spins| None | 2| 200|
+|![yellow little flies](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/yellow%20little%20flies.PNG?raw=true)| Groups of 4 | Up, down with a loop move and then forward| Blue Spheres| Spins | None | 1|100|
+|![sphere like spaceships ](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/sphere%20like%20spaceship.PNG?raw=true)| Alone | Slow movement toward the player | 1 blue ball, the fire goes in the direction of the player | Fire on the motor turns off and on | None | 5|150|
+|![ground tanks](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/ground%20tank.PNG?raw=true)| Alone | Moves in the ground | 3 red spheres | Top turret spins | None | 7|400|
+|![missile launching airplanes ](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/missile%20launching%20airplanes.PNG?raw=true)| Groups of 2 or 3 ships, perfectly aligned | forward, launches missiles and then turns back | First missile then fires second one | Sprites turns back | Ships moves on different directions |2|250| 
+|![circular shape ships](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/circular%20shape%20ships.PNG?raw=true)| Groups of 5 | Move forward and turn back| Blue spheres| None| None | 2|100|
+|![lunar worms](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/lunar%20worm.PNG?raw=true)| Alone | Wiggles ups, then spits 3 balls, wiggles down| Fires 3 balls, one up and two sideways| Moves up and wiggle| Projectiles are different and spins| 15 |500|
+|![green airplanes](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/green%20airplanes.PNG?raw=true)| Group of 3 | Moves a bit up and down| Blue Spheres | Tilts| None | 2|100|
+|![small turrets](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/small%20turrets.PNG?raw=true) | None | Aims at you | fire None| Aiming| None | 2|200|
+|![big turrets](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/big%20turrets.PNG?raw=true)| Alone | No | Fires single laser | No| None | 10|800|
+|![red stripes ships](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/red%20stripes%20ship.PNG?raw=true)| Group # | Wave like motion |None | None | None | 2|200|
+|![mother ships spawner](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/mother%20ships%20spawner.PNG?raw=true)| Alone | Straight line movement in different directions| Single green laser| Open and closes hatch | Spawns 6 enemy flying drones|55|2000|
+|![child circular and blue lines (drones)](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/child%20drones.PNG?raw=true)| Group of 6 | Circular motion around mother ship | None | Tilts | None | 4|100|
+|![red dot launcher](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/red%20dot%20launcher.PNG?raw=true) | Alone | Rides on the ground | Fires multiple red dots up, they fall down | Cannon on back moves | None | 15|1200|
+|![extendable arm](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/extendable%20arm.PNG?raw=true)| Alone | Up and down| Green laser | Extendable arm up and down| Height of turret follows player position| 4 |300|
+|![flying turret ](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/flying%20turret.PNG?raw=true)| Alone | None | Blue circles in “x” shape | Engine spins| None | 10 |250|
+|![boss a core surrounded by 4 semi circular pieces](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/First%20Boss.PNG?raw=true) | Alone | Circular moving pattern and then opens the 4 shields | The core start shooting blue spheres while spinning resulting in an in spiral shape fire pattern | Core spins, outer ring spins and opens in 4 parts| Core needs to be hit to damage | 115|20000|
+| ![double motor](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/double%20motor.PNG) | Alone | Forward | None |Tilts and Turn Back| Come from the background| 4|400|
+| ![ground moving turret](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/Ground%20moving%20turet.PNG) | Alone | Fire and Follow the player walking on ground| Blue spheres| Walking and aiming | Walking follows the player |10|250|
+| ![energy beam](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/Energy%20beam.PNG) | Alone | Energy beam blocker ??| None | Going up | -- |12|350|
+| ![elevator turrets](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/elevator%20turrets.PNG) | No | Fire and aim | Yellow Spheres| Appearing and disappearing | None |4|0|
+| ![sub boss 2](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/sub%20boss%202.PNG)| Alone | Back and forward | Blue spheres | Gears turns | None |115|15000|
+| ![spawner](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/spawner.PNG) | Alone | Spawns enemy | No | No | None | 5|200|
+| ![enemy missile](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/enemy%20missile.PNG) | None | None | None- | None- | None | 1|0|
+| ![boss 2](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss2.PNG) | Alone | Up and down,  pillar movement,| 2 Laser |  Shakes, gears spinning, up and down movement| Damages applies to main turret| 115|40000|
+| ![pebbles](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/pebbles.PNG) | Groups | Forward in a wave like motion|No|No|None|1|100|
+| ![parasite](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/parasite.PNG) |Alone| Forward movement|Yellow spheres| Tail and head movement|None|5|250|
+|![eye worm](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/3%20eye%20worm.PNG)|Alone|Stays in position |3 fire spheres|Wiggles and open mouth to fire| None|15|500|
+| ![acaro alienigena](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/acaro%20alienigena.PNG) | Groups| Straight line forward| No| Opening and moving blades| Appearing in waves|13|200|
+| ![tumor](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/tumor.PNG) |Alone| Move up and stays in position | No| Tremble|None|1|200|
+| ![sperm](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/sperm.PNG)| Alone | Straight forward| Red spheres | Head and tail Wiggles| First movement slow, then it goes fast|5|150|
+| ![flying worm](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/flying%20worm.PNG) | Alone| Slow movement. Wave like movement up and down| No| Turning around| None|48|1000|
+| ![pupa](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/pupa.PNG)| Alone | Jumping movement through the screen | No | Wiggle| Comes in waves|5|150|
+| ![mosquito](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/mosquito.PNG)| Alone | Forward in wave like movement| Extends tongue| Wings, head and tongue out | Stops near player to extend tongue| 12|100|
+| ![piajo](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/piajo.PNG) | Alone | Moves diagonally| No | Tail and Mouth| comes in waves|8|200|
+|![sphere alien](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/sphere%20alien.PNG)| Alone | Forward to middle screen and the goes back| Groups of 3 red spheres 3, 3 shots| Yes??? | Comes in Waves|11|400|
+|![libelula alien](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/libelula%20alien.PNG)| Alone | Short movement to player| 8 Yellow spheres, circular shot| Opening fire hatch| Comes in waves|10|320|
+|![brown tumor](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/brown%20tumor.PNG)| Groups| Shots| Fire 1 Yellow laser| Opens Hatch| None|12|100
+|![regular ship in alien form](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/regular%20ship%20in%20alien%20form.PNG)| Groups | Straight line and Circular Motion| No | Changing direction| --|2|200|
+| ![bees](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/bees.PNG) | Alone| Fall from above, charge at you | No | Wiggle| Comes in Waves|10|200|
+| ![green swim](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/green%20swim.PNG)| Groups| Swimming motion up| No| Legs move like swimming| Comes in Waves|2|100| 
+| ![Boss 3](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%203.PNG) | Alone | Mostly static, Arms stretch, up and down | Yellow Spheres with gravity | Eyes closes, Heart beat, Head opens|  First Head must be shot to damage, arms aims at players ship. Head opens and start shooting projectiles|230|30000|
+![Minning Drone](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/minning%20drone.PNG)| Circular Motion | Blue lasers | Open and closes| None|None|15|600| 
+| ![sub boss 4](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/sub%20boss%204.PNG)| Alone | Up and Down, forward| Green laser and blue spheres| Opens hatch, and gears| hit to damage the different parts that may fall of|115|10000|
+|![Fish Enemy](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/fish%20enemy.PNG)| Alone | Jumps from water | No | Turning down | None |4|100|
+| ![Missile turret](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/missile%20turret.PNG)| Alone | Firing missiles| targeting Missiles| loading missiles|None|15|850|
+|![silver destroyer](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/silver%20destroyer.PNG) | Alone | Comes from back of the screen, opens arms to fire| Multiple blue spheres in wave movement| open and coses arms and fire| None|26|800|
+|![Boss 4 drone](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss4%20drone.PNG)|Groups|Floats and Charges to player|No|Spinning gears|None|5|100|
+|![Tarin boss lvl 4](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%204.PNG)| Alone| Forward and Backwards| Fire launcher, lasers| Wheels, aiming turret and opening hatch, laser thrower|  throws enemy drones and fire at enemy ship, hatch turret and ship suffer damage. after destruction, must target Laser launcher|230|40000|
+|![spikes](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/spikes.PNG)|Alone|Target player|No|no||3|150|
+|![Drill](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/drill.PNG)| Alone| Moves up and down following player| Green laser|None|None|5|200| 
+|![Spinner](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/spinner.PNG)|Alone| Spins| No| None| None|14|250|
+|![Meteoroid](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/meteroroid.PNG)|Alone| Charge at player position| Yellow spheres|None|None|3|250|
+|![Big drills](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/big%20drills.PNG)| Alone| Spins and move forward| 3 Blue dots|spins|None |22|100|
+|![asteroid](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/asteroid.PNG)| Alone| Up and down following player|2 blue rays| open and closes| sub boss|115|20000|
+|![Laser shooter](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/laser%20shooter.PNG)|Alone|Yellow laser|up and down|None|None|60|1000|
+|![green sphere spins](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/green%20sphere%20spins.PNG)| Yes| spins toward player| no|spins|None|9|150|
+|![teleprompters](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/teleprompter.PNG)| yes| charges at player|no|spins|None|2|50|150|
+|![mini turrets](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/mini%20turrets.PNG)| spins| spins around green ship| yellow laser| spins|None|15|200|
+|![Green ship](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/green%20ship.PNG)|Alone|None| Up and down following player|None|None|115|2000|
+|![mini laser shooter](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/mini%20laser%20shooter.PNG)| Yes| shots straight laser at enemy position| laser| spins|None|8|150|
+|![Boss Lvl 5](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%205.PNG)| Alone|Open and closes| shot energy circles and ships| open and closes| must hit the center eye while open to deal damage|115|40000|
+
 ## Items
 All move around the screen in a diagonal pattern and bounce on the screen edges, 25 seconds after spawning they go through them.
 
