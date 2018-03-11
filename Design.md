@@ -292,8 +292,6 @@ All move around the screen in a diagonal pattern.
 | ![Green](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Green.png) | Adds one level to the green power |---|---|
 | ![Bonus](https://raw.githubusercontent.com/ch0m5/Project_1/Items/Bonus.png) | Adds 1000 points to the player at the end of the stage |---| Collecting all 7 on a stage grants a perfect bonus |
 
-## Map
-
 # Controls
 The player may move the ship in all directions using the required keys to go up, down, left or right. The controls allow the ship to also move in diagonal directions.
 
