@@ -12,7 +12,7 @@ Applying these concepts to Andro Dunos we arrive to the conclusion that what Vis
 
 ## Sprites
 In order to rip the game sprites, the team used [WinkaWax tool](http://www.winkawaks.org/) and Photoshop to clean and export in png formats.
-All the sprites can be seen [here](https://github.com/ch0m5/Project_1/tree/master/Sprites)
+All the sprites can be seen [here](https://github.com/ch0m5/Project_1/tree/master/Sprites).
 
 Sprites are organized by 
 * [UI elements](https://github.com/ch0m5/Project_1/tree/master/Sprites/User_Interface)
