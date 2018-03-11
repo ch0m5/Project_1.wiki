@@ -66,10 +66,3 @@ _Neo Geo AES Console_
 ![Neo Geo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/800px-Neo_Geo_full_on.png)
 _4-slot MVS Arcade Cabinet_
 
-
-- [X] (Landing page) Welcome page (5%):
-- [X] Game title and a short description with a screenshot.
-- [X] The students involved (names and github accounts) and their responsibilities.
-- [X] And the index of sections (right bar does not count).
-- [X] Team photo.
-- [X] pie de pagina sobre derechos de autor
