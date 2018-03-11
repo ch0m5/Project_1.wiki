@@ -283,6 +283,12 @@ Name should be the photo or sprite
 
 ## Items
 
+| Image | Groups | Action or Movement| Fire | Sprite movement| Observation | 
+|------|--------|----------|------|----------------|-------------| 
+|![normal wave moving small one](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/normal%20wave%20moving.PNG?raw=true) | Groups of 4 | Move up and down in wave like motion| Blue spheres| Sprites spins| --- | 
+|![power-up ship](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/power-up%20ship.PNG?raw=true)| Alone | Single direction toward player | --- | down, up, and then back| When killed leaves power-up, start in S power-up. Different colors |
+|![long airplanes with gold wings](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/gold%20wings.PNG?raw=true) | Groups in different formations | Straight forward | BLue Spheres| Sprites tilting airplane | --- | 
+
 ## Map
 
 # Controls
