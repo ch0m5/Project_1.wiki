@@ -40,7 +40,21 @@ There is a part where we get into a a cave where we notice a very important aspe
 
 * **STAGE 2: MECHANIZED UNIT**
 
-This level makes reference to the technology
+This level makes reference to the technology. We can see that the whole map is full of mechanic items that you must avoid in order to continue going on. The enemies in this stage are also mechanized, so you will find more robots and turrets than other levels.
+
+PHOTO
+
+* **STAGE 3: ALIEN**
+
+Once we arrive to the third level we get into an alien, exactly seems to be the throat. This level is basically colored with red and pink tones. The design of most of the enemies is oriented to microorganisms we have in our body as cells, bacteria...
+
+PHOTO OF THE LEVEL
+
+
+* **STAGE 4: SUB-BASE**
+
+
+
 
 - [ ] Level art: Analysis of each level art and it’s tileset ready to be used as a png.
 
