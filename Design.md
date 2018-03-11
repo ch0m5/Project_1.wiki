@@ -207,8 +207,7 @@ When gaining the first level, the shields will appear and do a large spin animat
 ![Weapon](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/4.5.gif)
 
 ## Enemies
-Name should be the photo or sprite
-¡NEEDS POINTS GAINED BY ENEMY TYPE KILLED AND ENEMY HIT POINTS!
+In the following grid there's information about each enemy. In order to see what the score that each enemy awards the player, there is a bar at the end of the grid, with which you can scroll through all the different columns.
 
 | Image | Groups | Action or Movement| Fire | Sprite movement| Observation | Health Points|Points|
 |------|--------|----------|------|----------------|-------------|-----------|---------| 
