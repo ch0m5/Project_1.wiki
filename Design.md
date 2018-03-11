@@ -53,7 +53,7 @@ Space scenario with asteroids. Meteorite level has an intermediate difficulty. A
 
 6. Secret Base
 
-![Secret Base](https://github.com/ch0m5/Project_1/blob/master/Sprites/Levels/STAGE%206/Tileset/floor%20lvl%206.png)
+![Secret Base](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/androdunos%20secret%20base%20level.jpg)
 
 The ship infiltrates a secret base through a rocky cavern, reaching the base and its boss. Secret base has a high difficulty. Most enemies are known with a new few exceptions that require the player to stay alert. Enemy waves are numerous needing a high skilled pilot. The ships movement is limited by the rocks of the cavern until reaching the secret base where its easier to maneuver. 
 
