@@ -41,7 +41,7 @@ The player encounters ... enemies.
 
 5. Meteorite
 
-![Meteorite](https://github.com/ch0m5/Project_1/blob/master/androdunos%20mateor%20level.jpg?raw=true)
+![Meteorite](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/androdunos%20meteor%20level.jpg?raw=true)
 
 Space scenario with asteroids. Meteorite level has an intermediate difficulty. At this level the player encounters a few new enemies. Ship movement is limited by moving asteroids which the player needs to shoot or dodge.
 
@@ -49,7 +49,7 @@ The player encounters ... enemies.
 
 6. Secret Base
 
-![Secret Base](https://github.com/ch0m5/Project_1/blob/master/androdunos%20secret%20base%20level.jpg?raw=true)
+![Secret Base](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/androdunos%20secret%20base%20level.jpg?raw=true)
 
 The ship infiltrates a secret base through a rocky cavern, reaching the base and its boss. Secret base has a high difficulty. Most enemies are known with a new few exceptions that require the player to stay alert. Enemy waves are numerous needing a high skilled pilot. The ships movement is limited by the rocks of the cavern until reaching the secret base where its easier to maneuver. 
 
@@ -57,7 +57,7 @@ The player encounters ... enemies.
 
 7. Core
 
-![Core level](https://github.com/ch0m5/Project_1/blob/master/androdunos%20Core%20level.jpg?raw=true)
+![Core level](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/androdunos%20Core%20level.jpg?raw=true)
 
 Last level, the ship arrives at the enemy base an infiltrates to its center destroying the base core. Later the player evacuates the base and encounters the final boss. Core level has a high difficulty level, that requires the player to have knowledge of enemies, movements and laser types to make his way through waves of enemies, dodging obstacles and projectiles. The movement is really limited and the camera moves around in different directions. Its a long level with difficult sub-boss and boss. This level requires skills and precision.
 
