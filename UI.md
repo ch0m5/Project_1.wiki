@@ -1,5 +1,5 @@
 # Assets
-You can find the UI images in our [repository](). -> Link not yet added
+You can find the UI images in our [repository](https://github.com/ch0m5/Project_1/tree/master/Sprites/User_Interface). 
 
 # Menu Workflow
 
