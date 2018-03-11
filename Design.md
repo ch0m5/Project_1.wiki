@@ -151,7 +151,7 @@ When gaining the first level, the shields will appear and do a large spin animat
 ### Type-3
 **Blue (Laser):** Green short laser beams that move on a straight line, but which direction and amount changes depending on the level.
 
-**Level Up:** Adds more beams or more damage per beam (bigger/thicker beam), some levels add or change firing paths.
+**Level Up:** Adds more beams or more damage per beam (bigger/thicker beam), some levels add or change firing paths. The level 1 beam does 2 damage points, but is reduced to 1 per beam at level 2 (until it increases with more levels).
 
 ![lvl1](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.1.gif)
 ![lvl2](https://raw.githubusercontent.com/ch0m5/Project_1/Gameplay-gifs/3.1.2.gif)
