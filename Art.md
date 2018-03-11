@@ -31,13 +31,15 @@ After this interface, the game takes us to a little tutorial of how to play. The
 (These parts are described in UI part)
 
 Andro Dunos has 7 different levels.
-* STAGE 1: THE MOON
+* **STAGE 1: THE MOON**
+
 As the name suggests, this stage is set in the Moon. We can see that the level is divided in two differents backgrounds. The first one seems to be the surface of the Moon and some planets, in which we observe the contrast between the darkness of colors used and the enemies.
 There is a part where we get into a a cave where we notice a very important aspect, now the path is not regular and you can find rocks that you must avoid.
 
 ![The moon](https://www.arcadeicons.com/media/djcatalog2/images/item/1/androdun1a_f.png)
 
-* STAGE 2: MECHANIZED UNIT
+* **STAGE 2: MECHANIZED UNIT**
+
 This level makes reference to the technology
 
 - [ ] Level art: Analysis of each level art and it’s tileset ready to be used as a png.
