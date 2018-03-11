@@ -290,9 +290,9 @@ In the following grid there's information about each enemy. In order to see what
 |![teleprompters](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/teleprompter.PNG)| yes| charges at player|no|spins|---|2|50|150|
 |![mini turrets](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/mini%20turrets.PNG)| spins| spins around green ship| yellow laser| spins|---|15|200|
 |![Green ship](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/green%20ship.PNG)|Alone|---| Up and down following player|---|---|115|2000|
-|![mini laser shooter](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/mini%20laser%20shooter.PNG)| Yes| shots straight laser at enemy position| laser| spins|---|8|150|
+|![mini laser shooter](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/mini%20laser%20shooter.PNG)| Yes| Shots straight laser at enemy position| Laser| Spins|---|8|150|
 |![Boss Lvl 5](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%205.PNG)| Alone|Open and closes| Shot energy circles and ships| Open and closes| Must hit the center eye while open to deal damage|115|40000|
-|![boss lvl 6](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%20lvl%206.PNG?raw=true)| Alone| Moves around the screen| blue lasers| Open an closes | drones come out of the boss. Must hit upper part or down part to damage|345|70000|
+|![boss lvl 6](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%20lvl%206.PNG?raw=true)| Alone| Moves around the screen| blue lasers| Open an closes | Drones come out of the boss. Must hit upper part or down part to damage|345|70000|
 |![boss level 7](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/boss%20lvl%207.PNG?raw=true)| Alone| Open and closes and laser moves| Yellow spheres| Open and closes| Must hit orb  to damage|115|30000|
 |![Final boss](https://github.com/ch0m5/Project_1/blob/master/Wiki%20Material/enemies%20img/Final%20boss.PNG?raw=true)| Alone| Fires, and charges at player| Shot multiple type of lasers| Blue spheres and lasers| Up and down and turret movement|230| 200000|
 
