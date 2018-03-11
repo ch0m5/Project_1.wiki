@@ -267,6 +267,19 @@ Name should be the photo or sprite
 | silver destroyer | Alone | Comes from back of the screen, opens arms to fire| Multiple blue spheres in wave movement| open and coses arms and fire| ---|
 |Boss 4 drone|Groups|Floats and Charges to player|No|Spinning gears|---|
 |Tarin boss lvl 4| Alone| Forward and Backwards| Fire launcher, lasers| Wheels, aiming turret and opening hatch, laser thrower|  throws enemy drones and fire at enemy ship, hatch turret and ship suffer damage. after destruction, must target Laser launcher|
+| Image | Groups | Action or Movement| Fire | Sprite movement| Observation | 
+|spikes|Alone|Target player|No|no||
+|Drill| Alone| Moves up and down following player| Green laser| 
+|Spinner|Alone| Spins| No| ---| ---|
+|Meteoroid|Alone| Charge at player position| Yellow spheres
+|Big drills| Alone| Spins and move forward| 3 Blue dots|spins|--- |
+|asteroid| Alone| Up and down following player|2 blue rays| open and closes| sub boss|
+|Laser shooter|Alone|Yellow laser|up and down|--|
+|green sphere spins| Yes| spins toward player| no|spins|---|
+|teleprompters| yes| charges at player|no|spins|---|
+|mini turrets| spins| spins around green ship| yellow laser| spins|---|
+|Boss Lvl 5| Alone|Open and closes| shot energy circles and ships| open and closes| must hit the center eye while open to deal damage|
+|mini laser shooter| Yes| shots straight laser at enemy position| laser| spins|---|
 
 ## Items
 
@@ -288,8 +301,6 @@ after gathering at least 2 powerups and at the begging of each new game entry, t
 
 [basic info about game](https://www.arcade-history.com/?page=detail&id=82)
 
-- [ ] Design (30%):
-- [X] Narrative structure: Description of the background storyline for the game
 - [ ] Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
 - [ ] Gameplay : Describe the mechanics of how the player actually plays the game. What rules
 does the game implement? What objects need to be defined, what events need to be raised,
@@ -297,8 +308,6 @@ and what actions are fired for each event? It may be useful to break the objects
 subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
 (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
 objects etc.
-- [X] Controls : Describe the user controls and how these relate to user actions
-(keyboard/mouse/gamepad)
 
 
 Go [Back](https://github.com/ch0m5/Project_1/wiki)
