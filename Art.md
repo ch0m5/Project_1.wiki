@@ -1,5 +1,5 @@
 ## Mood Analysis
-We weren't able to find any concept art of the game itself. However, we can see that Andro Dunos is a 16 bits game, where we can observe that it's theme is science-fiction because of the sort of enemies you find along the gameplay as spaceships, missiles, turrets... and we must also take into account where takes place the action as on the Moon, in an allien's mouth, in a meteorite...
+We weren't able to find any concept art of the game itself. However, Andro Dunos is a 16 bits game, wit a science-fiction theme. the player can found futuristic sort of enemies along the gameplay such as spaceships, missiles, turrets. The game elapses through different common sci_fy scenarios like the Moon, an allien's mouth and a meteorite belt.
 
 In terms of art, the concept of the field of view is really important in video games. 
 The field of view can be roughly divided in emotional areas based on the physical way we human perveice the world. Things on top of the field of view are sensed as sky, unknown, and risk, as the bottom is felt as home, ground and stable.
