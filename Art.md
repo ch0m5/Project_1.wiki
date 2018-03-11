@@ -62,9 +62,24 @@ PHOTO
 
 * **STAGE 5: METEORITE**
 
-After Caven we arrive to Meteorite. In terms of art, the design is very simple because of his repetitive background. But brings a feature of dangerous rocks thrown directly to you that you must avoid.
+After Caven we arrive to Meteorite. In terms of art, the design is very simple because of his repetitive background. But brings a feature of dangerous little meteorites thrown directly to you that you must avoid. The final boss is a huge machine with a stone protection that fits perfectly with the theme of the level.
+
+PHOTO
 
 
-- [ ] Level art: Analysis of each level art and it’s tileset ready to be used as a png.
+* **STAGE 6: SUB-BASE**
+
+Artistically is one of the best, we can see how the developers played with a larger range of colors than in other levels. It was, without doubt, a good choice for Andro Dunos.
+
+PHOTO
+
+
+* **STAGE 7: CORE + FINAL BOSS**
+
+Core, the last level to get through in order to complete the game. We see how the colors used here are the same as in the Main Menu, purple mechanic background and yellow walls. These details leads us to think that we are in the most important moment. Once we finish the stage we arrive to the last part, the final boss. At this point everything changes, we get out of that tunel and we arrive to a dark place that seems to be the outerspace where we face a boss that seems to be much more powerful than all the others. A nice detail of the boss is that it has a brain, so it's new because all the enemies seen before were simple machines.
+
+PHOTO
+
+
 
 Go [Back](https://github.com/ch0m5/Project_1/wiki)
