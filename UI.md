@@ -132,11 +132,4 @@ After the credits end, the game starts over again from the first stage.
 
 * Type: Each type is a different variance of powers.
 
-- [ ] UI (15%):
-- [x] Workflow of menus: attract player, high scores, end game, etc.
-- [x] HUD Analysis: each area of the ingame UI explained.
-- [ ] Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
-
-
-
 Go [Back](https://github.com/ch0m5/Project_1/wiki)
