@@ -49,7 +49,7 @@ _Team Photo_
 * [Art](https://github.com/ch0m5/Project_1/wiki/Art)
 
 
-### The team does not own any intelectual property or any informatiopn regarding the game. This wiki is made with the objective of creating the basis of the game. All the information about the game is owned by Visco. Every content has non-comercial intentions.
+### The team does not own any intellectual property or any informatiopn regarding the game. This wiki is made with the objective of creating the basis of the game. All the information about the game is owned by Visco. Every content has non-comercial intentions.
 
 
 ### Box Art Front
