@@ -30,7 +30,7 @@ _Screenshot of Andro Dunos_
   * Role: Code
   * Github: [ch0m5](https://github.com/ch0m5)
 
-* Didac Romero
+* Dídac Romero
   * Role: QA
   * Github: [DidacRomero](https://github.com/DidacRomero)
 
