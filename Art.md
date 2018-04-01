@@ -5,8 +5,8 @@ In terms of art, the concept of the field of view is really important in video g
 The field of view can be roughly divided in emotional areas based on the physical way we human perceive the world. Things on top of the field of view are sensed as sky, unknown, and risk, as the bottom is felt as home, ground and stable.
 The right side is felt as the forward going of the time, and the left one is the past or the beginning of something. Just based on that simple rules an element placed-on or looking-at inside the field of view will unavoidably express something relating to that perception.
 
-![Storytelling](https://github.com/ch0m5/Project_1/blob/gh-pages/jhnkjn.PNG)
-![StoryTelling2](https://github.com/ch0m5/Project_1/blob/gh-pages/kjhk.PNG) 
+![Storytelling1](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Mood_Analysis/Mood1.PNG)
+![StoryTelling2](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Mood_Analysis/Mood2.PNG) 
 
 Applying these concepts to Andro Dunos we arrive to the conclusion that what Visco Corporation developers were looking for is to make you feel that you are immersed in an adventure and it's impossible to go back, so take strength and end up what you have started! 
 
