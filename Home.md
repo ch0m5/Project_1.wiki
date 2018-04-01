@@ -1,5 +1,5 @@
 # Crispy Crunch: The Andro Dunos Project
-![Crispy crunch](https://raw.githubusercontent.com/ch0m5/Project_1/master/Crispy_Crunch_Logo.png)
+![Crispy crunch](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Logo_%26_Team/Crispy_Crunch_Logo.png)
 
 _Crispy Crunch Logo_
 
@@ -36,7 +36,7 @@ _Screenshot of Andro Dunos_
 
 TRELLO LINK: (https://trello.com/b/qgcU26tf)
 
-![Team Photo](https://github.com/ch0m5/Project_1/blob/master/Team_Photo.jpeg)
+![Team Photo]https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Logo_%26_Team/Team_Photo.jpeg)
 
 _Team Photo_
 
