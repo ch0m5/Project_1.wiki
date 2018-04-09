@@ -37,48 +37,48 @@ After this interface, the game takes us to a little tutorial of how to play. The
 As the name suggests, this stage is set in the Moon. We can see that the level is divided in two different backgrounds. The first one seems to be the surface of the Moon and some planets, in which we observe the contrast between the darkness of colors used and the enemies.
 There is a part where we get into a a cave where we notice a very important aspect, now the path is not regular and you can find rocks that you must avoid.
 
-![The moon](https://github.com/ch0m5/Project_1/blob/gh-pages/moon.PNG)
+![The moon](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Andres_Concept_Art/moon.PNG)
 
 * **STAGE 2: MECHANIZED UNIT**
 
 This level makes reference to the technology. We can see that the whole map is full of mechanic items that you must avoid in order to continue going on. The enemies in this stage are also mechanized, so you will find more robots and turrets than other levels.
 
-![Mech unit](https://github.com/ch0m5/Project_1/blob/gh-pages/2.PNG)
+![Mech unit](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Andres_Concept_Art/2.PNG)
 
 * **STAGE 3: ALIEN**
 
 Once we arrive to the third level we get into an alien, exactly seems to be the throat. This level is basically colored with red and pink tones. The design of most of the enemies is oriented to microorganisms we have in our body as cells, bacteria...
 
-![Alien](https://github.com/ch0m5/Project_1/blob/gh-pages/alien.PNG)
+![Alien](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Andres_Concept_Art/alien.PNG)
 
 
 * **STAGE 4: CAVEN**
 
 Caven, fourth level of the game. As it's name indicates, it's set in a cave mainly done with cold colors blue and green. We can see stalactites and behind them all dark so that the background have a point of depth. Artistically is one of the best levels in the game.
 
-![Caven](https://github.com/ch0m5/Project_1/blob/gh-pages/caven.PNG)
+![Caven](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Andres_Concept_Art/caven.PNG)
 
 
 * **STAGE 5: METEORITE**
 
 After Caven we arrive to Meteorite. In terms of art, the design is very simple because of his repetitive background. But brings a feature of dangerous little meteorites thrown directly to you that you must avoid. The final boss is a huge machine with a stone protection that fits perfectly with the theme of the level.
 
-![Meteorite](https://github.com/ch0m5/Project_1/blob/gh-pages/meteorite.PNG)
+![Meteorite](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Andres_Concept_Art/meteorite.PNG)
 
 
 * **STAGE 6: SECRET-BASE**
 
 Artistically is one of the best, we can see how the developers played with a larger range of colors than in other levels. It was, without doubt, a good choice for Andro Dunos.
 
-![Sub-Base](https://github.com/ch0m5/Project_1/blob/gh-pages/6.PNG)
+![Sub-Base](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Andres_Concept_Art/6.PNG)
 
 
 * **STAGE 7: CORE + FINAL BOSS**
 
 Core, the last level to get through in order to complete the game. We see how the colors used here are the same as in the Main Menu, purple mechanic background and yellow walls. These details leads us to think that we are in the most important moment. Once we finish the stage we arrive to the last part, the final boss. At this point everything changes, we get out of that tunnel and we arrive to a dark place that seems to be the outer space where we face a boss that seems to be much more powerful than all the others. A nice detail of the boss is that it has a brain, so it's new because all the enemies seen before were simple machines.
 
-![Core](https://github.com/ch0m5/Project_1/blob/gh-pages/7.PNG)
-![CoreBoss](https://github.com/ch0m5/Project_1/blob/gh-pages/7boss.PNG)
+![Core](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Andres_Concept_Art/7.PNG)
+![CoreBoss](https://raw.githubusercontent.com/ch0m5/Project_1/master/Wiki%20Material/Andres_Concept_Art/7boss.PNG)
 
 
 Go [Back](https://github.com/ch0m5/Project_1/wiki)
